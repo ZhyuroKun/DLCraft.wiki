@@ -1,4 +1,4 @@
-### Classes:
+## Classes:
 
 **Each classes has their own unique set of starter equipments & skills that will be received upon confirming your selection.**
 
@@ -7,9 +7,9 @@
 
 Here, let's break down each classes including their unique set of starter equipments & skills!
 
-# 
+### Knight:
 <details>
-<summary>Knight</summary>
+<summary>[Expand]</summary>
 
 - Equipments:
   - Weapon: `Wooden Sabre`
@@ -29,8 +29,11 @@ Here, let's break down each classes including their unique set of starter equipm
   - Weaponry: `2`
 </details>
 
+#
+
+### Magician:
 <details>
-<summary>Magician</summary>
+<summary>[Expand]</summary>
 
 - Equipments:
   - Weapon: `Wooden Bo`
@@ -50,8 +53,11 @@ Here, let's break down each classes including their unique set of starter equipm
   - Weaponry: `0`
 </details>
 
+#
+
+### Barbarian:
 <details>
-<summary>Barbarian</summary>
+<summary>[Expand]</summary>
 
 - Equipments:
   - Weapon: `Studded Club`
@@ -71,8 +77,11 @@ Here, let's break down each classes including their unique set of starter equipm
   - Weaponry: `0`
 </details>
 
+#
+
+### Hunter:
 <details>
-<summary>Hunter</summary>
+<summary>[Expand]</summary>
 
 - Equipments:
   - Weapon: `Wooden Battleaxe`
@@ -92,9 +101,11 @@ Here, let's break down each classes including their unique set of starter equipm
   - Weaponry: `8`
 </details>
 
+#
 
+### Solder:
 <details>
-<summary>Soldier</summary>
+<summary>[Expand]</summary>
 
 - Equipments:
   - Weapon: `Wooden Sabre`
@@ -113,4 +124,3 @@ Here, let's break down each classes including their unique set of starter equipm
   - Ender: `0`
   - Weaponry: `0`
 </details>
-
