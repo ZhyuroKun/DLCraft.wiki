@@ -1,2 +1,1 @@
-Y
-
+Be prepared for the suffering.
