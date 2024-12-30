@@ -1,10 +1,13 @@
-Each classes has their own unique set of starter equipments & skills that will be received upon confirmed selection.
+### Classes:
 
-`So you can start your journey with the unique set of starter equipments & skills provided by the class you chose.`
+**Each classes has their own unique set of starter equipments & skills that will be received upon confirming your selection.**
 
-Here, let's break down each classes including their unique set of starter equipments & skills!
+`So you can start your journey with the unique set of equipments & skills given by the class you chose.`
 ***
 
+Here, let's break down each classes including their unique set of starter equipments & skills!
+
+# 
 <details>
 <summary>Knight</summary>
 
