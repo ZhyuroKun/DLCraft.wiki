@@ -4,16 +4,16 @@
 `You can unlock those locked equipments & blocks by levelling up your skills by comsuming certain amount of experience levels.`
 ***
 
-## Attention!
-**We highly don't recommend you to scroll up & down this page to find the locked equipments/blocks that you're looking for!**
+# 
+
+## ATTENTION!!
+**Considering the length of the list below, we highly don't recommend you to scroll up & down this page to find the locked equipments/blocks that you're looking for!**
 
 We instead recommended you to utilize the "Find in Page" feature in your web browser (If available)!
 
 `If you're a Chrome user, you can find the feature in the "More" menu that you can open by interacting with the "⋮" button on the top-right-corner of your screen.`
 ***
 
-Here, let's break down each locked equipments & blocks including their skill level requirements!
-
-# 
+Now, let's break down each locked equipments & blocks including their skill level requirements!
 
 # Hello
