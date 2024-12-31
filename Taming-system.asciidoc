@@ -6,23 +6,33 @@ There are currently 3 types of
 
  Pyre Drake,
  Frost Drake,
- and
- Wretch Drake
+ Wretch Drake,
 
 If you want to tame them then the 
  following items:
 
  1. Reinforced Saddle.
- 2. Drake Bones.
+ 2. Drake Bones and shards.
 
 Firstly you need to knock down the 
-drake you want to tame to a reasonable amount of health. Then you should quickly feed them the drake bone for a chance for it to be tamed. After being tamed you can ride them using a reinforced saddle.
+drake which you want to. Then you should quickly feed them their corresponding drake bone or shard for a chance for it to be tamed.
 
-Special note: we are not responsible for you're lack of spelling!
+!Pyre Drake will need Pyre Shards
+ Wretch will need Galva Shards and
+ Glacis Drake will need Glacis 
+ Shards.
+
+ After being tamed you can ride them using a reinforced saddle.
+
+Special note: we are not responsible for you're lack of taming effort!
 
 ### Horse:
 
-You can tame horses the same way as you do in vanilla, buy one thing changed has about it- that is whistles. By using a whistle u can summon your horse anywhere you are, so long as you complete the following steps:
-1. Dye the wistle
-2. Interact the horse with the whistle
-3. Interact the whistle again to tp it to your location.
+You can tame horses the same way as you do in vanilla, but one thing changed has about it- that is whistles. By using a whistle u can summon your tamed horse anywhere you are, so long as you complete the following steps:
+1. Dye the wistle 
+2. Interact the horse with the 
+   whistle
+3. Interact the whistle again to tp 
+   it to your location.
+
+Special note:stop horsing around!
