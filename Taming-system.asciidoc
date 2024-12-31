@@ -2,24 +2,27 @@
 
 
 There are currently 3 types of 
- dragons the modpack:
+ dragons the addonpack:
 
- pyre Drake.
- frost drake.
- wretch drake.
+ Pyre Drake,
+ Frost Drake,
+ and
+ Wretch Drake
 
 If you want to tame them then the 
  following items:
 
- 1. reinforced saddle.
- 2. Drake bones.
+ 1. Reinforced Saddle.
+ 2. Drake Bones.
 
-Firstly u need to knock down the 
-drake u want to tame then u should quickly feed them the drake bones and there will be chance for it to be tame.after being tamed u can ride them using the reinforced saddle.
+Firstly you need to knock down the 
+drake you want to tame to a reasonable amount of health. Then you should quickly feed them the drake bone for a chance for it to be tamed. After being tamed you can ride them using a reinforced saddle.
 
-Special note:we are not responsible for ur lack of skill!
+Special note: we are not responsible for you're lack of spelling!
 
 ### Horse:
 
-U can tame horses the same way as u do in vanilla but u have one certain thing changed about it that is ’whistle'by using a wishlist u can summon ur horse anywhere u are. 
-(No more horses like zoro)!
+You can tame horses the same way as you do in vanilla, buy one thing changed has about it- that is whistles. By using a whistle u can summon your horse anywhere you are, so long as you complete the following steps:
+1. Dye the wistle
+2. Interact the horse with the whistle
+3. Interact the whistle again to tp it to your location.
