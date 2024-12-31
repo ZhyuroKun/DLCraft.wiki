@@ -84,7 +84,7 @@ Here, let's break down each classes including their unique set of starter equipm
 <summary>[Expand]</summary>
 
 - Equipments:
-  - Weapon: `Wooden Battleaxe`
+  - Weapon: `Wooden Battle Axe`
   - Armor:
     - Helmet: `N/A`
     - Chestplate: `Leather Chestplate`
