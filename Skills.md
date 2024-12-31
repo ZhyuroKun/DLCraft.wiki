@@ -16,38 +16,485 @@ We instead recommended you to utilize the "Find in Page" feature in your web bro
 
 Now, let's break down each locked equipments & blocks including their skill level requirements!
 
+# 
+
+### Weapons:
+
 <details>
 <summary>[Expand]</summary>
 
-- Weaponry: `2`
-  - Wooden Sabre
-  - Stone Sabre
+- Bow:
+  - Weaponry: `4`
 
-- Weaponry: `3`
-  - Wooden Rapier
-  - Stone Rapier
+- Crossbow:
+  - Weaponry: `8`
 
-- Weaponry: `4`
-  - Wooden Glaive
-  - Stone Glaive
-  - Bow
+- Golden Sword:
+  - Combat: `4`
+  - Ender: `4`
 
-- Weaponry: `6`
-  - Wooden Longsword
-  - Stone Longsword
+- Iron Sword:
+  - Combat: `8`
 
-- Weaponry: `8`
-  - Wooden Battle Axe
-  - Stone Battle Axe
-  - Crossbow
+- Diamond Sword:
+  - Combat: `16`
 
-- Weaponry: `10`
-  - Wooden Battle Hammer
-  - Stone Battle Hammer
+- Netherite Sword:
+  - Combat: `20`
 
-- Weaponry: `12`
-  - Wooden Battle Claymore
-  - Stone Battle Claymore
+- Argent Sword:
+  - Combat: `18`
+
+- Wrought Claymore:
+  - Combat: `22`
+
+- Mithril Sword:
+  - Combat: `22`
+
+- Neptunium Sword:
+  - Combat: `22`
+
+- Drake Bone Greatsword:
+  - Combat: `24`
+
+- Blood Broadsword:
+  - Ender: `8`
+
+- Orc Ringleader Axe:
+  - Combat: `16`
+
+- Blade of the Fallen Knight:
+  - Combat: `22`
+
+- Lich Hand Ability:
+  - Ender: `16`
+
+- Orc Warlord Sword:
+  - Combat: `16`
+
+- Hero's Bane:
+  - Combat: `12`
+
+- Trident:
+  - Combat: `20`
+
+- Copper Bo:
+  - Combat: `6`
+
+- Copper Battle Axe:
+  - Combat: `6`
+  - Weaponry: `8`
+
+- Copper Claymore:
+  - Combat: `6`
+  - Weaponry: `12`
+
+- Copper Dagger:
+  - Combat: `6`
+
+- Copper Glaive:
+  - Combat: `6`
+  - Weaponry: `4`
+
+- Copper Battle Hammer:
+  - Combat: `6`
+  - Weaponry: `10`
+
+- Copper Katana:
+  - Combat: `6`
+
+- Copper Longsword:
+  - Combat: `6`
+  - Weaponry: `6`
+
+- Copper Nunchaku:
+  - Combat: `6`
+
+- Copper Rapier:
+  - Combat: `6`
+  - Weaponry: `3`
+
+- Copper Sabre:
+  - Combat: `6`
+  - Weaponry: `2`
+
+- Copper Sword:
+  - Combat: `6`
+
+- Diamond Battle Axe:
+  - Combat: `16`
+  - Weaponry: `8`
+
+- Diamond Bo:
+  - Combat: `16`
+
+- Diamond Claymore:
+  - Combat: `16`
+  - Weaponry: `12`
+
+- Diamond Dagger:
+  - Combat: `16`
+
+- Diamond Glaive:
+  - Combat: `16`
+  - Weaponry: `4`
+
+- Diamond Battle Hammer:
+  - Combat: `16`
+  - Weaponry: `10`
+
+- Diamond Katana:
+  - Combat: `16`
+
+- Diamond Longsword:
+  - Combat: `16`
+  - Weaponry: `6`
+
+- Diamond Nunchaku:
+  - Combat: `16`
+
+- Diamond Rapier:
+  - Combat: `16`
+  - Weaponry: `3`
+
+- Diamond Sabre:
+  - Combat: `16`
+  - Weaponry: `2`
+
+- Golden Battle Axe:
+  - Combat: `4`
+  - Ender: `4`
+  - Weaponry: `8`
+
+- Golden Bo:
+  - Combat: `4`
+  - Ender: `4`
+
+- Golden Claymore:
+  - Combat: `4`
+  - Ender: `4`
+  - Weaponry: `12`
+
+- Golden Dagger:
+  - Combat: `4`
+  - Ender: `4`
+
+- Golden Glaive:
+  - Combat: `4`
+  - Ender: `4`
+  - Weaponry: `4`
+
+- Golden Battle Hammer:
+  - Combat: `4`
+  - Ender: `4`
+  - Weaponry: `10`
+
+- Golden Katana:
+  - Combat: `4`
+  - Ender: `4`
+
+- Golden Longsword:
+  - Combat: `4`
+  - Ender: `4`
+  - Weaponry: `6`
+
+- Golden Nunchaku:
+  - Combat: `4`
+  - Ender: `4`
+
+- Golden Rapier:
+  - Combat: `4`
+  - Ender: `4`
+  - Weaponry: `3`
+
+- Golden Sabre:
+  - Combat: `4`
+  - Ender: `4`
+  - Weaponry: `2`
+
+- Iron Battle Axe:
+  - Combat: `8`
+  - Weaponry: `8`
+
+- Iron Bo:
+  - Combat: `8`
+
+- Iron Claymore:
+  - Combat: `8`
+  - Weaponry: `12`
+
+- Iron Dagger:
+  - Combat: `8`
+
+- Iron Glaive:
+  - Combat: `8`
+  - Weaponry: `4`
+
+- Iron Battle Hammer:
+  - Combat: `8`
+  - Weaponry: `10`
+
+- Iron Katana:
+  - Combat: `8`
+
+- Iron Longsword:
+  - Combat: `8`
+  - Weaponry: `6`
+
+- Iron Nunchaku:
+  - Combat: `8`
+
+- Iron Rapier:
+  - Combat: `8`
+  - Weaponry: `3`
+
+- Iron Sabre:
+  - Combat: `8`
+  - Weaponry: `2`
+
+- Netherite Battle Axe:
+  - Combat: `20`
+  - Weaponry: `8`
+
+- Netherite Bo:
+  - Combat: `20`
+
+- Netherite Claymore:
+  - Combat: `20`
+  - Weaponry: `12`
+
+- Netherite Dagger:
+  - Combat: `20`
+
+- Netherite Glaive:
+  - Combat: `20`
+  - Weaponry: `4`
+
+- Netherite Battle Hammer:
+  - Combat: `20`
+  - Weaponry: `10`
+
+- Netherite Katana:
+  - Combat: `20`
+
+- Netherite Longsword:
+  - Combat: `20`
+  - Weaponry: `6`
+
+- Netherite Nunchaku:
+  - Combat: `20`
+
+- Netherite Rapier:
+  - Combat: `20`
+  - Weaponry: `3`
+
+- Netherite Sabre:
+  - Combat: `20`
+  - Weaponry: `2`
+
+- Stone Battle Axe:
+  - Weaponry: `8`
+
+- Stone Claymore:
+  - Weaponry: `12`
+
+- Stone Glaive:
+  - Weaponry: `4`
+
+- Stone Battle Hammer:
+  - Weaponry: `10`
+
+- Stone Longsword:
+  - Weaponry: `6`
+
+- Stone Rapier:
+  - Weaponry: `3`
+
+- Stone Sabre:
+  - Weaponry: `2`
+
+- Wooden Battle Axe:
+  - Weaponry: `8`
+
+- Wooden Claymore:
+  - Weaponry: `12`
+
+- Wooden Glaive:
+  - Weaponry: `4`
+
+- Wooden Battle Hammer:
+  - Weaponry: `10`
+
+- Wooden Longsword:
+  - Weaponry: `6`
+
+- Wooden Rapier:
+  - Weaponry: `3`
+
+- Wooden Sabre:
+  - Weaponry: `2`
+
+- Neptunium Battle Axe:
+  - Combat: `22`
+  - Weaponry: `8`
+
+- Neptunium Bo:
+  - Combat: `22`
+
+- Neptunium Claymore:
+  - Combat: `22`
+  - Weaponry: `12`
+
+- Neptunium Dagger:
+  - Combat: `22`
+
+- Neptunium Glaive:
+  - Combat: `22`
+  - Weaponry: `4`
+
+- Neptunium Battle Hammer:
+  - Combat: `22`
+  - Weaponry: `10`
+
+- Neptunium Katana:
+  - Combat: `22`
+
+- Neptunium Longsword:
+  - Combat: `22`
+  - Weaponry: `6`
+
+- Neptunium Nunchaku:
+  - Combat: `22`
+
+- Neptunium Rapier:
+  - Combat: `22`
+  - Weaponry: `3`
+
+- Neptunium Sabre:
+  - Combat: `22`
+  - Weaponry: `2`
+
+</details>
+
+# 
+
+### Tools:
+
+<details>
+<summary>[Expand]</summary>
+
+- Golden Pickaxe:
+  - Mining: `4`
+  - Ender: `4`
+
+- Copper Pickaxe:
+  - Mining: `6`
+
+- Iron Pickaxe:
+  - Mining: `8`
+
+- Diamond Pickaxe:
+  - Mining: `16`
+
+- Netherite Pickaxe:
+  - Mining: `20`
+
+- Mithril Pickaxe:
+  - Mining: `22`
+
+- Silver Pickaxe:
+  - Mining: `7`
+
+- Ebony Pickaxe:
+  - Mining: `22`
+
+- Neptunium Pickaxe:
+  - Mining: `22`
+
+- Golden Shovel:
+  - Mining: `4`
+  - Ender: `4`
+
+- Copper Shovel:
+  - Mining: `6`
+
+- Iron Shovel:
+  - Mining: `8`
+
+- Diamond Shovel:
+  - Mining: `16`
+
+- Netherite Shovel:
+  - Mining: `20`
+
+- Mithril Shovel:
+  - Mining: `22`
+
+- Silver Shovel:
+  - Mining: `7`
+
+- Ebony Shovel:
+  - Mining: `22`
+
+- Neptunium Shovel:
+  - Mining: `22`
+
+- Golden Axe:
+  - Husbandry: `4`
+  - Ender: `4`
+
+- Copper Axe:
+  - Husbandry: `6`
+
+- Iron Axe:
+  - Husbandry: `8`
+
+- Diamond Axe:
+  - Husbandry: `16`
+
+- Netherite Axe:
+  - Husbandry: `20`
+
+- Mithril Axe:
+  - Husbandry: `22`
+
+- Silver Axe:
+  - Husbandry: `7`
+
+- Ebony Axe:
+  - Husbandry: `22`
+
+- Neptunium Axe:
+  - Husbandry: `22`
+
+- Golden Hoe:
+  - Husbandry: `4`
+  - Ender: `4`
+
+- Copper Hoe:
+  - Husbandry: `6`
+
+- Iron Hoe:
+  - Husbandry: `8`
+
+- Diamond Hoe:
+  - Husbandry: `16`
+
+- Netherite Hoe:
+  - Husbandry: `20`
+
+- Mithril Hoe:
+  - Husbandry: `22`
+
+- Silver Hoe:
+  - Husbandry: `7`
+
+- Ebony Hoe:
+  - Husbandry: `22`
+
+- Neptunium Hoe:
+  - Husbandry: `22`
+
 </details>
 
 # 
@@ -259,6 +706,84 @@ Now, let's break down each locked equipments & blocks including their skill leve
 
 - Shield:
   - Defense: `12`
+</details>
+
+# 
+
+### Items:
+
+<details>
+<summary>[Expand]</summary>
+
+- Ender Pearl:
+  - Ender: `16`
+
+- Eye of Ender:
+  - Ender: `20`
+
+- Enchanted Medkit:
+  - Ender: `16`
+
+- Staff of Druid:
+  - Ender: `16`
+
+- Staff of Fireball:
+  - Ender: `16`
+
+- Staff of Frostbringer:
+  - Ender: `16`
+
+- Staff of Thunderstrike:
+  - Ender: `16`
+
+- Tome of Ochi Nekros:
+  - Ender: `12`
+
+- Tome of Nekros Colossus:
+  - Ender: `12`
+
+- Tome of Arachnid:
+  - Ender: `4`
+
+- Tome of Decay:
+  - Ender: `4`
+
+- Tome of Ember:
+  - Ender: `4`
+
+- Tome of Marrow:
+  - Ender: `4`
+
+- Tome of Frost:
+  - Ender: `4`
+
+- Tome of Soulbinding:
+  - Ender: `4`
+
+- Tome of Ochi Nekros:
+  - Ender: `4`
+
+- Tome of Nekros Colossus:
+  - Ender: `4`
+
+- Scroll of Webfire:
+  - Ender: `8`
+
+- Scroll of Thunder:
+  - Ender: `8`
+
+- Scroll of Soulburst:
+  - Ender: `8`
+
+- Scroll of Soaring:
+  - Ender: `8`
+
+- Scroll of Frostbringer:
+  - Ender: `8`
+
+- Scroll of Fireball:
+  - Ender: `8`
+
 </details>
 
 # 
