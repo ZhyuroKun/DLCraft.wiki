@@ -20,12 +20,12 @@ Now, let's break down each locked equipments & blocks including their skill leve
 <summary>[Expand]</summary>
 
 - Weaponry: `2`
- - Wooden Sabre
- - Stone Sabre
+  - Wooden Sabre
+  - Stone Sabre
 
 - Weaponry: `3`
- - Wooden Rapier
- - Stone Rapier
+  - Wooden Rapier
+  - Stone Rapier
 
 - Weaponry: `4`
   - Wooden Glaive
@@ -33,8 +33,8 @@ Now, let's break down each locked equipments & blocks including their skill leve
   - Bow
 
 - Weaponry: `6`
- - Wooden Longsword
- - Stone Longsword
+  - Wooden Longsword
+  - Stone Longsword
 
 - Weaponry: `8`
   - Wooden Battle Axe
