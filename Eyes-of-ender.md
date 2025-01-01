@@ -5,7 +5,7 @@
 
 "Once belonged to the god of desert"
 
-Can be found in Desert Temple!
+* Can be found in Desert Temple!
 
  
 
@@ -15,7 +15,7 @@ Can be found in Desert Temple!
 
 "Evidence of an ancient civilization with modern technology"
 
-Can be found in Jungle Temple!
+* Can be found in Jungle Temple!
 
  
 
@@ -25,7 +25,7 @@ Can be found in Jungle Temple!
 
 "Once buried in thousands of years old ice"
 
-Can be found in Igloo!
+* Can be found in Igloo!
 
  
 
@@ -35,7 +35,7 @@ Can be found in Igloo!
 
 "Only few could endure it's terrible gaze"
 
-Can be found in Nether Fortress!
+* Can be found in Nether Fortress!
 
  
 
@@ -45,7 +45,7 @@ Can be found in Nether Fortress!
 
 "The devastation has been brought to an end"
 
-Can be obtained by killing the Wither!
+* Can be obtained by killing the Wither!
 
  
 
@@ -55,7 +55,7 @@ Can be obtained by killing the Wither!
 
 "It's tears can froze an entire sea of lava"
 
-Can be found in Bastion Remnant!
+* Can be found in Bastion Remnant!
 
  
 
@@ -65,7 +65,7 @@ Can be found in Bastion Remnant!
 
 "Remains of a monster that once lived in the sea depths"
 
-Can be found in Buried Treasure!
+* Can be found in Buried Treasure!
 
  
 
@@ -75,7 +75,7 @@ Can be found in Buried Treasure!
 
 "Still emits portions of it's laser"
 
-Can be obtained by killing the Elder Guardian!
+* Can be obtained by killing the Elder Guardian!
 
  
 
@@ -85,11 +85,15 @@ Can be obtained by killing the Elder Guardian!
 
 "Better to keep this away from the owner"
 
-Can be found in Ancient City!
+* Can be found in Ancient City!
 
  
 
 Once every eyes has been obtained/found, combine them into Eye of Ender...
+***
+
+
+![eyes-o-world_12](https://github.com/user-attachments/assets/e739a1d3-6c1e-4c2d-898d-6527d8475f70)
 
 Then use it to locate the stronghold & open the end portal!
 
