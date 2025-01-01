@@ -3,7 +3,7 @@
 An event that only triggers at night which spawns groups of hostile mobs at random locations
 
 ## Event Chance:
-Each nights there's an 1/100 chance that this event will trigger
+Each nights there's an `1/100` chance that this event will trigger
 
 #
 
