@@ -57,26 +57,40 @@ there is a mysterious creature that presents different attacks when disturbed, r
 
 ## Nekros Colossus:
 
-![the-forgotten-legends_5](https://github.com/user-attachments/assets/4d2fccdf-879b-472d-ab0a-0bc44452471d)
+![IMG_20250101_195613](https://github.com/user-attachments/assets/ceec23f9-8333-4204-98ea-b82ba9a4c06f)
 
 An abomination of Bones that came to “life” they are considered as mini-bosses, so, be very careful when you find one in the darkest caves of Minecraft.
 
 ## Wither Colossus:
 
+![the-forgotten-legends_6](https://github.com/user-attachments/assets/6aa2f1bc-512b-4d9c-864d-17e44c59da3d)
+
 
 ## Amalgam:
+
+![IMG_20250101_195751](https://github.com/user-attachments/assets/2ef083e5-0741-48c3-88ad-66695f9e0d6a)
 
 
 ## Lich:
 
+![IMG_20250101_195709](https://github.com/user-attachments/assets/b7061a4e-a9f8-4703-add3-a4bbef72ab4a)
 
-## Warboss:
+
+## Orc Warlord:
+
+![IMG_20250101_195517](https://github.com/user-attachments/assets/e7638142-69d5-454a-8080-32c5e000cc56)
 
 
 ## Flaming Centurion:
 
+![IMG_20250101_195859](https://github.com/user-attachments/assets/60354e28-5fa2-4c9a-8aa6-832eb5b0ed55)
 
 ## Aornis Knight:
 
+![the-forgotten-legends-aornis-knight](https://github.com/user-attachments/assets/ffbcff8d-b86a-4ca1-9359-0034f0274201)
+
 
 ## Blood Troll:
+
+![the-forgotten-legends-blood-troll](https://github.com/user-attachments/assets/0eeb8fa6-3953-4f13-b846-459eacd5e9f7)
+
