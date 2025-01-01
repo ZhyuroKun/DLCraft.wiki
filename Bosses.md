@@ -2,22 +2,20 @@
 
 ![image-31](https://github.com/user-attachments/assets/638828a6-1560-4855-9f88-42eb2351d601)
 
-
 He's an alien zombie hybrid that escaped his planet as it was destroyed alongside his species, and now seeks revenge on any planet he lands on. Are you ready for the challenge?
 
 **Information - General**
 
--Spawn location - Spawns in an 
- asteroid in Mesa or Desert biomes, 
- extremely rare.
+Type - Boss
+Health point - 2,000 health
+Spawns in an steroid in Mesa or Desert biomes, extremely rare.
+
  (All attacks by Warden or Iron 
  Golem will be decreased by 70%
  100% knockback resistance)
-
--Health - 2,000 health
- (Has music
- Will set time to night and red fog, 
- until you defeat him)
+ (Has music and Will set time to 
+ night and red fog, until you defeat 
+ him)
 
 **Information - Asteroid**
 
@@ -28,6 +26,7 @@ Has music until the Oberon appears out of it
 Causes a chunk of damage when it lands
 Lots of particles
 
+
 ## Wrought Sentry:
 
 ![spry-conquest-draconic-update_21](https://github.com/user-attachments/assets/6a8e6c8a-25e9-40fa-8edc-18bdc3cd8e2c)
@@ -36,24 +35,23 @@ Neither man nor machine, these hulking beings clad in argent armor are a force t
 
 **Information - General**
 
--Spawn Location - Overworld certain 
- dungeon.
+Type - mini boss
+Health point - 300
+Spawns in a certain overworld dungeon 
 
--Health - 300
 
 ## Haunted Armor
 
 ![IMG_20250101_185339](https://github.com/user-attachments/assets/72291846-db74-4dbe-a805-13608ab9fd3a)
 
-
 there is a mysterious creature that presents different attacks when disturbed, requiring a certain skill to be faced, the knight also has a lot of life and causes a lot of damage.
 
 **Information - General**
 
--Spawn location - A briefly buried 
- structure in lowland biomes.
+Type - mini boss
+Health point- 380
+Spawns in a briefly buried  structure in lowland biomes.
 
--Health - 380
 
 ## Nekros Colossus:
 
@@ -67,6 +65,7 @@ Type - Mini Boss
 Heath Point - 200
 Spawns in underground
 
+
 ## Wither Colossus:
 
 ![the-forgotten-legends_6](https://github.com/user-attachments/assets/6aa2f1bc-512b-4d9c-864d-17e44c59da3d)
@@ -77,17 +76,19 @@ Type - Mini Boss
 Heath Point - 300
 Can not be found in survival yet```
 
+
 ## Amalgam:
 
 ![IMG_20250101_195751](https://github.com/user-attachments/assets/2ef083e5-0741-48c3-88ad-66695f9e0d6a)
 
-A disgusting creature consisting of bones and gore flesh lurking in underground.
+A disgusting gore creature consisting of bones and flesh lurking in underground.
 
 **Information - General**
 
 Type - Mini Boss
 Heath Point - 250
 Spawns in underground
+
 
 ## Lich:
 
@@ -100,6 +101,7 @@ An abominable summoner who calls out the wretched souls from the grave
 Type - Boss
 Heath Point - 350
 Can be found in plains biome in thier structure (very rare)
+
 
 ## Orc Warlord:
 
@@ -114,17 +116,40 @@ Type - Boss
 Heath Point - 300
 Can be found in savanna biome in thier structure
 
+
 ## Flaming Centurion:
 
 ![IMG_20250101_195859](https://github.com/user-attachments/assets/60354e28-5fa2-4c9a-8aa6-832eb5b0ed55)
 
+The mighty warrior of the hellish flames.none shall pass.
+
+**Information - General**
+
+Type - Boss
+Heath Point - 300
+Can be found in nether dimension in thier structure (very rare)
+
+
 ## Aornis Knight:
 
 ![the-forgotten-legends-aornis-knight](https://github.com/user-attachments/assets/ffbcff8d-b86a-4ca1-9359-0034f0274201)
+
+A 
 
 
 ## Blood Troll:
 
 ![IMG_20250101_200456](https://github.com/user-attachments/assets/247e3d7e-40fa-43c7-98a8-ace684bf2eae)
 
+
 ## Juggernaut:
+
+![IMG_20250101_210726](https://github.com/user-attachments/assets/55375bb8-1ad2-40a2-8b6b-5d121e184511)
+
+A monster made out of flesh and blood, spawns in the deepest caves by the moment.
+
+**Information - General**
+
+Type - Mini Boss
+Heath Point - 175
+Can not be found in survival yet
