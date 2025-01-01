@@ -134,12 +134,26 @@ Can be found in nether dimension in thier structure (very rare)
 
 ![the-forgotten-legends-aornis-knight](https://github.com/user-attachments/assets/ffbcff8d-b86a-4ca1-9359-0034f0274201)
 
-A 
+A legendary knight groomed in draconic armour looking for a worthy adverserry.Do you think you are worthy?
+
+**Information - General**
+
+Type - Boss
+Heath Point - 1000
+Can be found near 1400 ~ 1700
 
 
 ## Blood Troll:
 
 ![IMG_20250101_200456](https://github.com/user-attachments/assets/247e3d7e-40fa-43c7-98a8-ace684bf2eae)
+
+The pure embodiment of horror and disgust.
+
+**Information - General**
+
+Type - Mini Boss
+Heath Point - 150
+Spawns in nether dimension, mostly in near crimson forests.
 
 
 ## Juggernaut:
