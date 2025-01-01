@@ -61,25 +61,58 @@ there is a mysterious creature that presents different attacks when disturbed, r
 
 An abomination of Bones that came to “life” they are considered as mini-bosses, so, be very careful when you find one in the darkest caves of Minecraft.
 
+**Information - General**
+
+Type - Mini Boss
+Heath Point - 200
+Spawns in underground
+
 ## Wither Colossus:
 
 ![the-forgotten-legends_6](https://github.com/user-attachments/assets/6aa2f1bc-512b-4d9c-864d-17e44c59da3d)
 
+An withering skull giant scorching anything in its path.
+
+Type - Mini Boss
+Heath Point - 300
+Can not be found in survival yet```
 
 ## Amalgam:
 
 ![IMG_20250101_195751](https://github.com/user-attachments/assets/2ef083e5-0741-48c3-88ad-66695f9e0d6a)
 
+A disgusting creature consisting of bones and gore flesh lurking in underground.
+
+**Information - General**
+
+Type - Mini Boss
+Heath Point - 250
+Spawns in underground
 
 ## Lich:
 
 ![IMG_20250101_195709](https://github.com/user-attachments/assets/b7061a4e-a9f8-4703-add3-a4bbef72ab4a)
 
+An abominable summoner who calls out the wretched souls from the grave 
+
+**Information - General**
+
+Type - Boss
+Heath Point - 350
+Can be found in plains biome in thier structure (very rare)
 
 ## Orc Warlord:
 
 ![IMG_20250101_195517](https://github.com/user-attachments/assets/e7638142-69d5-454a-8080-32c5e000cc56)
 
+The greatest brute.The leader of the race of bruts also known as orcs.
+Can anyone even survive after facing its brutal attacks?
+
+**Information - General**
+
+Type - Boss
+Heath Point - 300
+Can be found in savanna biome in thier structure
 
 ## Flaming Centurion:
 
@@ -93,3 +126,5 @@ An abomination of Bones that came to “life” they are considered as mini-boss
 ## Blood Troll:
 
 ![IMG_20250101_200456](https://github.com/user-attachments/assets/247e3d7e-40fa-43c7-98a8-ace684bf2eae)
+
+## Juggernaut:
