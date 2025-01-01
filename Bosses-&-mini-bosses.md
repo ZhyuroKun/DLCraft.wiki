@@ -48,7 +48,7 @@ Neither man nor machine, these hulking beings clad in argent armor are a force t
 
 ## Haunted Armor
 
-![IMG_20250101_185339](https://github.com/user-attachments/assets/72291846-db74-4dbe-a805-13608ab9fd3a)
+![IMG_20250101_215212](https://github.com/user-attachments/assets/e2d7bc22-a3a3-4499-8ada-870c8e3868f7)
 
 there is a mysterious creature that presents different attacks when disturbed, requiring a certain skill to be faced, the knight also has a lot of life and causes a lot of damage.
 
