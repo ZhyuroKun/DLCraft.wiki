@@ -36,7 +36,8 @@ Neither man nor machine, these hulking beings clad in argent armor are a force t
 
 **Information - General**
 
--Spawn Location - Overworld
+-Spawn Location - Overworld certain 
+ dungeon.
 
 -Health - 300
 
@@ -45,11 +46,26 @@ Neither man nor machine, these hulking beings clad in argent armor are a force t
 ![IMG_20250101_185339](https://github.com/user-attachments/assets/72291846-db74-4dbe-a805-13608ab9fd3a)
 
 
-there is a mysterious creature that presents different attacks when disturbed, requiring a certain skill to be faced, the knight also has a lot of life and causes a lot of damage.The Haunted Armor.
+there is a mysterious creature that presents different attacks when disturbed, requiring a certain skill to be faced, the knight also has a lot of life and causes a lot of damage.
 
 **Information - General**
 
--Spawn location - briefly buried 
+-Spawn location - A briefly buried 
  structure in lowland biomes.
 
 -Health - 380
+
+## Nekros Colossus:
+
+
+## Wither Colossus:
+
+
+## Amalgam:
+
+
+## Lich:
+
+
+## Warboss:
+
