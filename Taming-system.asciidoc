@@ -4,14 +4,11 @@
 There are currently 3 types of 
  dragons the addonpack:
 
- Pyre Drake,
-![image](https://github.com/user-attachments/assets/004efb58-b9b7-413d-8a93-5b72d6c4aca9)
+ 1.Pyre Drake,
 
- Frost Drake,
-![image](https://github.com/user-attachments/assets/488bc73c-23c1-4125-9f5f-3e6bbd479085)
+ 2.Frost Drake,
 
- Wretch Drake,
-![image](https://github.com/user-attachments/assets/8b0f13b6-85ca-42f9-9226-39610271a5d6)
+ 3.Wretch Drake,
 
 
 If you want to tame them then the 
@@ -23,30 +20,35 @@ If you want to tame them then the
 Firstly you need to knock down the 
 drake which you want to. Then you should quickly feed them their corresponding drake bone or shard for a chance for it to be tamed.
 
- Pyre Drake will need Pyre Shards
+ (Pyre Drake will need Pyre Shards
  Wretch will need Galva Shards and
  Glacis Drake will need Glacis 
- Shards.
+ Shards)
 
- After being tamed you can ride them using a reinforced saddle.
+After being tamed you can ride them using a reinforced saddle.
 
-Special note: we are not responsible for you're lack of taming effort!
+!We are not responsible for you're lack of taming effort!
 
 ### Horse:
 
 You can tame horses the same way as you do in vanilla, but one thing changed has about it- that is whistles. By using a whistle u can summon your tamed horse anywhere you are, so long as you complete the following steps:
-1. Dye the wistle 
+
+1. Dye the wistle.
 2. Interact the horse with the 
-   whistle
+   whistle.
 3. Interact the whistle again to tp 
    it to your location.
 
-Special note:stop horsing around!
+!stop horsing around!
 
 ## Oakenstag:
-![image](https://github.com/user-attachments/assets/772a779d-2fee-4587-b857-28a8669991c9)
-
 
 These shy creatures roam the forests of the overworld, avoiding any outsiders they may encounter. If you're lucky, you may be able to ride it.they do not require saddles to be ridden.
 
-Special note: peakabo!
+!peakabo.
+
+## Dire Wolf:
+
+Similar to their smaller cousins, Dire Wolves spend their time hunting as a pack. You can tame them with a bone, and they will protect you until the end. Depending on what temperature they spawn in, they will either have white fur or brown fur. 
+
+!You aren't the only one who thought dire wolfs can be ridden and then found out u were wrong.
