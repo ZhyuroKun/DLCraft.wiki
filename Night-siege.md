@@ -22,7 +22,7 @@ Each nights there's an 1/100 chance that this event will trigger
 
 ## Event Location:
 
-This event only triggers aboveground. It doesn't occur underground
+> This event only triggers aboveground. It doesn't occur underground
 
 #
 
