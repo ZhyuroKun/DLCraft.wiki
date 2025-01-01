@@ -7,7 +7,9 @@ He's an alien zombie hybrid that escaped his planet as it was destroyed alongsid
 **Information - General**
 
 Type - Boss 
+
 Health point - 2,000 health 
+
 Spawns in an steroid in Mesa or Desert biomes, extremely rare.
 
  (All attacks by Warden or Iron 
@@ -36,7 +38,9 @@ Neither man nor machine, these hulking beings clad in argent armor are a force t
 **Information - General**
 
 Type - mini boss
+
 Health point - 300
+
 Spawns in a certain overworld dungeon 
 
 
@@ -49,7 +53,9 @@ there is a mysterious creature that presents different attacks when disturbed, r
 **Information - General**
 
 Type - mini boss
+
 Health point- 380
+
 Spawns in a briefly buried  structure in lowland biomes.
 
 
@@ -62,7 +68,9 @@ An abomination of Bones that came to “life” they are considered as mini-boss
 **Information - General**
 
 Type - Mini Boss
+
 Heath Point - 200
+
 Spawns in underground
 
 
@@ -73,7 +81,9 @@ Spawns in underground
 An withering skull giant scorching anything in its path.
 
 Type - Mini Boss
+
 Heath Point - 300
+
 Can not be found in survival yet```
 
 
@@ -86,7 +96,9 @@ A disgusting gore creature consisting of bones and flesh lurking in underground.
 **Information - General**
 
 Type - Mini Boss
+
 Heath Point - 250
+
 Spawns in underground
 
 
@@ -99,7 +111,9 @@ An abominable summoner who calls out the wretched souls from the grave
 **Information - General**
 
 Type - Boss
+
 Heath Point - 350
+
 Can be found in plains biome in thier structure (very rare)
 
 
@@ -113,7 +127,9 @@ Can anyone even survive after facing its brutal attacks?
 **Information - General**
 
 Type - Boss
+
 Heath Point - 300
+
 Can be found in savanna biome in thier structure
 
 
@@ -121,12 +137,14 @@ Can be found in savanna biome in thier structure
 
 ![IMG_20250101_195859](https://github.com/user-attachments/assets/60354e28-5fa2-4c9a-8aa6-832eb5b0ed55)
 
-The mighty warrior of the hellish flames.none shall pass.
+The mighty warrior of the hellish flames.Thou none shall pass.
 
 **Information - General**
 
 Type - Boss
+
 Heath Point - 300
+
 Can be found in nether dimension in thier structure (very rare)
 
 
@@ -139,7 +157,9 @@ A legendary knight groomed in draconic armour looking for a worthy adverserry.Do
 **Information - General**
 
 Type - Boss
+
 Heath Point - 1000
+
 Can be found near 1400 ~ 1700
 
 
@@ -152,7 +172,9 @@ The pure embodiment of horror and disgust.
 **Information - General**
 
 Type - Mini Boss
+
 Heath Point - 150
+
 Spawns in nether dimension, mostly in near crimson forests.
 
 
@@ -165,5 +187,10 @@ A monster made out of flesh and blood, spawns in the deepest caves by the moment
 **Information - General**
 
 Type - Mini Boss
+
 Heath Point - 175
+
 Can not be found in survival yet
+
+
+Beat them if you can .
