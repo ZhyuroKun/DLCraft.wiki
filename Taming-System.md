@@ -113,5 +113,3 @@ Similar to their smaller cousin, Dire Wolf spends their time hunting as a pack. 
 # 
 
 _You aren't the only one who thought dire wolfs can be ridden and then found out u were wrong_
-
-***
