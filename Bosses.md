@@ -57,6 +57,9 @@ there is a mysterious creature that presents different attacks when disturbed, r
 
 ## Nekros Colossus:
 
+![the-forgotten-legends_5](https://github.com/user-attachments/assets/4d2fccdf-879b-472d-ab0a-0bc44452471d)
+
+An abomination of Bones that came to “life” they are considered as mini-bosses, so, be very careful when you find one in the darkest caves of Minecraft.
 
 ## Wither Colossus:
 
