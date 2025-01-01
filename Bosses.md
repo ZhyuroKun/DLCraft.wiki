@@ -69,3 +69,11 @@ there is a mysterious creature that presents different attacks when disturbed, r
 
 ## Warboss:
 
+
+## Flaming Centurion:
+
+
+## Aornis Knight:
+
+
+## Blood Troll:
