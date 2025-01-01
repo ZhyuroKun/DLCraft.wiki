@@ -34,9 +34,11 @@ _Game difficulty modes affects the event trigger chance. Lower game difficulty m
 
 ## Event Messages:
 
-Event Start Message: The Night Siege is coming...
+**Event Start Message:**
+ * The Night Siege is coming...
 
-Event End Message: The Night Siege has ended...
+**Event End Message:** 
+* The Night Siege has ended...
 
 #
 
