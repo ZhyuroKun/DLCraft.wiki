@@ -1,21 +1,18 @@
-### Dragon:
+### Dragons:
 
+There are currently 3 types of dragons in the addonpack:
 
-There are currently 3 types of 
- dragons the addonpack:
+ 1. Pyre Drake
+ 2. Frost Drake
+ 3. Wretch Drake
 
- 1.Pyre Drake,
+**How to tame the Dragons:**
 
- 2.Frost Drake,
+If you want to tame them then you must obtain the following items:
 
- 3.Wretch Drake,
-
-
-If you want to tame them then the 
- following items:
-
- 1. Reinforced Saddle.
- 2. Drake Bones and shards.
+ 1. Reinforced Saddle
+ 2. Drake Bones
+ 3. Drake Shards
 
 Firstly you need to knock down the 
 drake which you want to. Then you should quickly feed them their corresponding drake bone or shard for a chance for it to be tamed.
@@ -27,7 +24,8 @@ drake which you want to. Then you should quickly feed them their corresponding d
 
 After being tamed you can ride them using a reinforced saddle.
 
-!We are not responsible for you're lack of taming effort!
+We are not responsible for you're lack of taming effort!
+***
 
 ### Horse:
 
@@ -40,12 +38,14 @@ You can tame horses the same way as you do in vanilla, but one thing changed has
    it to your location.
 
 !stop horsing around!
+***
 
 ## Oakenstag:
 
 These shy creatures roam the forests of the overworld, avoiding any outsiders they may encounter. If you're lucky, you may be able to ride it.they do not require saddles to be ridden.
 
 !peakabo.
+***
 
 ## Dire Wolf:
 
