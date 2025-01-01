@@ -92,5 +92,4 @@ An abomination of Bones that came to “life” they are considered as mini-boss
 
 ## Blood Troll:
 
-![the-forgotten-legends-blood-troll](https://github.com/user-attachments/assets/0eeb8fa6-3953-4f13-b846-459eacd5e9f7)
-
+![IMG_20250101_200456](https://github.com/user-attachments/assets/247e3d7e-40fa-43c7-98a8-ace684bf2eae)
