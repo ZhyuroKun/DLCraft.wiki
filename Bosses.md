@@ -37,6 +37,7 @@ Neither man nor machine, these hulking beings clad in argent armor are a force t
 **Information - General**
 
 -Spawn Location - Overworld
+
 -Health - 300
 
 ## Haunted Armor
@@ -49,5 +50,6 @@ there is a mysterious creature that presents different attacks when disturbed, r
 **Information - General**
 
 -Spawn location - briefly buried 
- structure in lowland biomes
+ structure in lowland biomes.
+
 -Health - 380
