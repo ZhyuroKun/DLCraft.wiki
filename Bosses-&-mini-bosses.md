@@ -38,11 +38,11 @@ Neither man nor machine, these hulking beings clad in argent armor are a force t
 
 **Information - General**
 
- Type - mini boss
+ * Type - mini boss
 
- Health point - 300
+*  Health point - 300
 
- Spawns in a certain overworld 
+*  Spawns in a certain overworld 
  dungeon.
 
 
@@ -54,11 +54,11 @@ There is a mysterious armour that presents different attacks when disturbed, req
 
 **Information - General**
 
- Type - mini boss
+ * Type - mini boss
 
- Health point- 380
+*  Health point- 380
 
- Spawns in a briefly buried  
+*  Spawns in a briefly buried  
  structure in lowland biomes.
 
 
@@ -70,11 +70,11 @@ An abomination of Bones that came to “life” they are considered as mini-boss
 
 **Information - General**
 
- Type - Mini Boss
+ * Type - Mini Boss
 
- Heath Point - 200
+*  Heath Point - 200
 
- Spawns in underground
+*  Spawns in underground
 
 
 ## Wither Colossus:
@@ -83,11 +83,11 @@ An abomination of Bones that came to “life” they are considered as mini-boss
 
 An withering skull giant scorching anything in its path.
 
- Type - Mini Boss
+ * Type - Mini Boss
 
- Heath Point - 300
+*  Heath Point - 300
 
- Can not be found in survival yet```
+*  Can not be found in survival yet```
 
 
 ## Amalgam:
@@ -98,11 +98,11 @@ A disgusting gore creature consisting of bones and flesh lurking in underground.
 
 **Information - General**
 
- Type - Mini Boss
+ * Type - Mini Boss
 
- Heath Point - 250
+*  Heath Point - 250
 
- Spawns in underground
+*  Spawns in underground
 
 
 ## Lich:
@@ -113,11 +113,11 @@ An abominable summoner who calls out the wretched souls from the grave
 
 **Information - General**
 
- Type - Boss
+ * Type - Boss
 
- Heath Point - 350
+*  Heath Point - 350
 
- Can be found in plains biome in 
+*  Can be found in plains biome in 
  thier structure (very rare)
 
 
@@ -130,12 +130,12 @@ Can anyone even survive after facing its brutal attacks?
 
 **Information - General**
 
- Type - Boss
+ * Type - Boss
 
- Heath Point - 300
+*  Heath Point - 300
 
- Can be found in savanna biome in 
- thier structure
+*  Can be found in savanna biome in 
+*  thier structure
 
 
 ## Flaming Centurion:
@@ -146,12 +146,11 @@ The mighty warrior of the hellish flames.Thou none shall pass.
 
 **Information - General**
 
- Type - Boss
+ * Type - Boss
 
- Heath Point - 300
+*  Heath Point - 300
 
- Can be found in nether dimension in 
- thier structure (very rare)
+*  Can be found in nether dimension in thier structure (very rare)
 
 
 ## Aornis Knight:
@@ -162,11 +161,11 @@ A legendary knight groomed in draconic armour looking for a worthy adverserry.Do
 
 **Information - General**
 
- Type - Boss
+ * Type - Boss
 
- Heath Point - 1000
+*  Heath Point - 1000
 
- Can be found near 1400 ~ 1700
+*  Can be found near 1400 ~ 1700
 
 
 ## Blood Troll:
@@ -177,12 +176,11 @@ The pure embodiment of horror and disgust.
 
 **Information - General**
 
- Type - Mini Boss
+ * Type - Mini Boss
 
- Heath Point - 150
+*  Heath Point - 150
 
- Spawns in nether dimension, mostly 
- in near crimson forests.
+*  Spawns in nether dimension, mostly in near crimson forests.
 
 
 ## Juggernaut:
@@ -193,11 +191,11 @@ A monster made out of flesh and blood, spawns in the deepest caves by the moment
 
 **Information - General**
 
- Type - Mini Boss
+ * Type - Mini Boss
 
- Heath Point - 175
+*  Heath Point - 175
 
- Can not be found in survival yet
+*  Can not be found in survival yet
 
 
 Beat them if you can .
