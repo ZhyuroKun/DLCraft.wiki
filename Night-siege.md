@@ -17,7 +17,7 @@ Each nights there's an 1/100 chance that this event will trigger
 -5% Zombie Villager
 -2% Witch
 -1% Phantom
-.
+#
 
 ## Event Location:
 
@@ -27,9 +27,9 @@ This event only triggers aboveground. It doesn't occur underground
 
 ## Event Difficulty:
 
-Game difficulty modes affects the event trigger chance. Lower game difficulty modes means lower event trigger chance & Higher game difficulty modes means higher event trigger chance
+_Game difficulty modes affects the event trigger chance. Lower game difficulty modes means lower event trigger chance & Higher game difficulty modes means higher event trigger chance_
 
-.
+#
 
 ## Event Messages:
 
@@ -37,8 +37,8 @@ Event Start Message: The Night Siege is coming...
 
 Event End Message: The Night Siege has ended...
 
-.
+#
 
 ## Event Mechanic:
 
-This event disables the ability to sleep on the bed. It's impossible to skip the event by sleeping
+_This event disables the ability to sleep on the bed. It's impossible to skip the event by sleeping_
