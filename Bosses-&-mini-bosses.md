@@ -134,8 +134,7 @@ Can anyone even survive after facing its brutal attacks?
 
 *  Heath Point - 300
 
-*  Can be found in savanna biome in 
-*  thier structure
+*  Can be found in savanna biome in thier structure
 
 
 ## Flaming Centurion:
