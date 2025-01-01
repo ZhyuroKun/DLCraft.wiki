@@ -2,12 +2,12 @@
 
 An event that only triggers at night which spawns groups of hostile mobs at random locations
 
-Event Chance:
+## Event Chance:
 Each nights there's an 1/100 chance that this event will trigger
 
 .
 
-Hostile Mobs:
+## Hostile Mobs:
 
 30% Zombie
 25% Skeleton
@@ -19,22 +19,26 @@ Hostile Mobs:
 1% Phantom
 .
 
-Event Location:
+## Event Location:
+
 This event only triggers aboveground. It doesn't occur underground
 
 .
 
-Event Difficulty:
+## Event Difficulty:
+
 Game difficulty modes affects the event trigger chance. Lower game difficulty modes means lower event trigger chance & Higher game difficulty modes means higher event trigger chance
 
 .
 
-Event Messages:
+## Event Messages:
+
 Event Start Message: The Night Siege is coming...
 
 Event End Message: The Night Siege has ended...
 
 .
 
-Event Mechanic:
+## Event Mechanic:
+
 This event disables the ability to sleep on the bed. It's impossible to skip the event by sleeping
