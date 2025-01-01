@@ -89,7 +89,7 @@
 
  
 
-## ◆ _Eye of Ender_:
+## ◆ Eye of Ender:
 
 Once every eyes has been obtained/found, combine them into Eye of Ender...
 ***
@@ -101,7 +101,7 @@ Then use it to locate the stronghold & open the end portal!
 
 
 
-## ◆ _Eye of Void_:
+## ◆ Eye of Void:
 
 ![eyes-o-world_3](https://github.com/user-attachments/assets/177c4aa7-9427-43ea-9f4a-8c7d28e3a105)
 
