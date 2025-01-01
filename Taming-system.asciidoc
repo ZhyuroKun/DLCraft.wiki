@@ -5,13 +5,13 @@ There are currently 3 types of
  dragons the addonpack:
 
  Pyre Drake,
-![IMG_20250101_173410](https://github.com/user-attachments/assets/004efb58-b9b7-413d-8a93-5b72d6c4aca9)
+![image](https://github.com/user-attachments/assets/004efb58-b9b7-413d-8a93-5b72d6c4aca9)
 
  Frost Drake,
-![IMG_20250101_173425](https://github.com/user-attachments/assets/488bc73c-23c1-4125-9f5f-3e6bbd479085)
+![image](https://github.com/user-attachments/assets/488bc73c-23c1-4125-9f5f-3e6bbd479085)
 
  Wretch Drake,
-![IMG_20250101_173437](https://github.com/user-attachments/assets/8b0f13b6-85ca-42f9-9226-39610271a5d6)
+![image](https://github.com/user-attachments/assets/8b0f13b6-85ca-42f9-9226-39610271a5d6)
 
 
 If you want to tame them then the 
@@ -23,7 +23,7 @@ If you want to tame them then the
 Firstly you need to knock down the 
 drake which you want to. Then you should quickly feed them their corresponding drake bone or shard for a chance for it to be tamed.
 
-!Pyre Drake will need Pyre Shards
+ Pyre Drake will need Pyre Shards
  Wretch will need Galva Shards and
  Glacis Drake will need Glacis 
  Shards.
@@ -44,7 +44,7 @@ You can tame horses the same way as you do in vanilla, but one thing changed has
 Special note:stop horsing around!
 
 ## Oakenstag:
-![spry-conquest-draconic-update_10](https://github.com/user-attachments/assets/772a779d-2fee-4587-b857-28a8669991c9)
+![image](https://github.com/user-attachments/assets/772a779d-2fee-4587-b857-28a8669991c9)
 
 
 These shy creatures roam the forests of the overworld, avoiding any outsiders they may encounter. If you're lucky, you may be able to ride it.they do not require saddles to be ridden.
