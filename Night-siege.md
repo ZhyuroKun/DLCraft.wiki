@@ -22,7 +22,7 @@ Each nights there's an 1/100 chance that this event will trigger
 
 ## Event Location:
 
-> This event only triggers aboveground. It doesn't occur underground
+_This event only triggers aboveground. It doesn't occur underground_
 
 #
 
@@ -44,5 +44,5 @@ Game difficulty modes affects the event trigger chance. Lower game difficulty mo
 
 ## Event Mechanic:
 
-This event disables the ability to sleep on the bed. It's impossible to skip the event by sleeping
+This event disables the ability to sleep on the bed. It's impossible to skip the event by sleeping`
 ***
