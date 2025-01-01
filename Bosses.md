@@ -21,3 +21,13 @@ Has alert messages that are random
 Has music until the Oberon appears out of it
 Causes a chunk of damage when it lands
 Lots of particles
+
+## Wrought Sentry:
+
+![spry-conquest-draconic-update_21](https://github.com/user-attachments/assets/6a8e6c8a-25e9-40fa-8edc-18bdc3cd8e2c)
+
+**Information - General**
+
+Spawn Location - Overworld
+
+Description - Neither man nor machine, these hulking beings clad in argent armor are a force to be reckoned with. They are found in dungeons, waiting for any potential challengers.
