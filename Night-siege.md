@@ -5,7 +5,7 @@ An event that only triggers at night which spawns groups of hostile mobs at rand
 ## Event Chance:
 Each nights there's an 1/100 chance that this event will trigger
 
-.
+#
 
 ## Hostile Mobs:
 
@@ -24,7 +24,7 @@ Each nights there's an 1/100 chance that this event will trigger
 
 This event only triggers aboveground. It doesn't occur underground
 
-.
+#
 
 ## Event Difficulty:
 
