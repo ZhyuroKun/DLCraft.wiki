@@ -26,8 +26,17 @@ Lots of particles
 
 ![spry-conquest-draconic-update_21](https://github.com/user-attachments/assets/6a8e6c8a-25e9-40fa-8edc-18bdc3cd8e2c)
 
+Neither man nor machine, these hulking beings clad in argent armor are a force to be reckoned with. They are found in dungeons, waiting for any potential challengers.
+
 **Information - General**
 
 Spawn Location - Overworld
 
-Description - Neither man nor machine, these hulking beings clad in argent armor are a force to be reckoned with. They are found in dungeons, waiting for any potential challengers.
+## Haunted Armor
+
+......
+
+there is a mysterious creature that presents different attacks when disturbed, requiring a certain skill to be faced, the knight also has a lot of life and causes a lot of damage.The Haunted Armor.
+
+**Information - General**
+
