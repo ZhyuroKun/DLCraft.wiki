@@ -85,9 +85,11 @@
 
 "Better to keep this away from the owner"
 
-* Can be found in Ancient City!
+* Can be found in Ancient City & crypts!
 
  
+
+## **◆ Eye of Ender:**
 
 Once every eyes has been obtained/found, combine them into Eye of Ender...
 ***
