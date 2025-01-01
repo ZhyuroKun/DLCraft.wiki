@@ -6,11 +6,11 @@ He's an alien zombie hybrid that escaped his planet as it was destroyed alongsid
 
 **Information - General**
 
- Type - Boss 
+ * Type - Boss 
 
- Health point - 2,000 health 
+*  Health point - 2,000 health 
 
- Spawns in an steroid in Mesa or 
+*  Spawns in an steroid in Mesa or 
  Desert biomes, extremely rare.
 
  (All attacks by Warden or Iron 
