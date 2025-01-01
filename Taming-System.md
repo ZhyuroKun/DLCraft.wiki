@@ -1,17 +1,26 @@
-### Dragons:
+## Dragons:
 
 There are currently 3 types of dragons in the addonpack:
 
 - Pyre Drake
+
 ![IMG_20250101_173410](https://github.com/user-attachments/assets/23ef151f-3ea1-4903-98f2-958758ba5471)
 
+#
+
 - Frost Drake
+
 ![IMG_20250101_173425](https://github.com/user-attachments/assets/079531fb-c351-4102-8ed9-42193fe9e2b3)
 
+#
+
 - Wretch Drake.
+
 ![IMG_20250101_173437](https://github.com/user-attachments/assets/6e76a7d4-26ab-4404-bbe4-822c4b1d58ff)
 
-**How to tame the Dragons:**
+#
+
+## How to tame the Dragons:
 
 If you want to tame them then you must obtain the following items:
 
