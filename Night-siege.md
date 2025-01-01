@@ -28,17 +28,17 @@ _This event only triggers aboveground. It doesn't occur underground_
 
 ## Event Difficulty:
 
-`Game difficulty modes affects the event trigger chance. Lower game difficulty modes means lower event trigger chance & Higher game difficulty modes means higher event trigger chance`
+_Game difficulty modes affects the event trigger chance. Lower game difficulty modes means lower event trigger chance & Higher game difficulty modes means higher event trigger chance_
 
 #
 
 ## Event Messages:
 
 **Event Start Message:**
- * The Night Siege is coming...
+ `The Night Siege is coming...`
 
 **Event End Message:** 
-* The Night Siege has ended...
+ `The Night Siege has ended...`
 
 #
 
