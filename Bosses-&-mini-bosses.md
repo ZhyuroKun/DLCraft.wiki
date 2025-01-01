@@ -50,7 +50,7 @@ Neither man nor machine, these hulking beings clad in argent armor are a force t
 
 ![IMG_20250101_215212](https://github.com/user-attachments/assets/e2d7bc22-a3a3-4499-8ada-870c8e3868f7)
 
-there is a mysterious creature that presents different attacks when disturbed, requiring a certain skill to be faced, the knight also has a lot of life and causes a lot of damage.
+There is a mysterious armour that presents different attacks when disturbed, requiring a certain skill to be faced, the it also has a lot of life and causes a lot of damage.maybe its haunted.
 
 **Information - General**
 
