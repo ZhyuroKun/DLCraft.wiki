@@ -1,4 +1,4 @@
-## Oberon:
+## ◆ Oberon:
 
 ![image-31](https://github.com/user-attachments/assets/638828a6-1560-4855-9f88-42eb2351d601)
 
@@ -30,7 +30,7 @@ Causes a chunk of damage when it lands
 Lots of particles
 
 
-## Wrought Sentry:
+## ◆ Wrought Sentry:
 
 ![spry-conquest-draconic-update_21](https://github.com/user-attachments/assets/6a8e6c8a-25e9-40fa-8edc-18bdc3cd8e2c)
 
@@ -46,7 +46,7 @@ Neither man nor machine, these hulking beings clad in argent armor are a force t
  dungeon.
 
 
-## Haunted Armor
+## ◆ Haunted Armor
 
 ![IMG_20250101_215212](https://github.com/user-attachments/assets/e2d7bc22-a3a3-4499-8ada-870c8e3868f7)
 
@@ -62,7 +62,7 @@ There is a mysterious armour that presents different attacks when disturbed, req
  structure in lowland biomes.
 
 
-## Nekros Colossus:
+## ◆ Nekros Colossus:
 
 ![IMG_20250101_195613](https://github.com/user-attachments/assets/ceec23f9-8333-4204-98ea-b82ba9a4c06f)
 
@@ -77,7 +77,7 @@ An abomination of Bones that came to “life” they are considered as mini-boss
 *  Spawns in underground
 
 
-## Wither Colossus:
+## ◆ Wither Colossus:
 
 ![the-forgotten-legends_6](https://github.com/user-attachments/assets/6aa2f1bc-512b-4d9c-864d-17e44c59da3d)
 
@@ -90,7 +90,7 @@ An withering skull giant scorching anything in its path.
 *  Can not be found in survival yet```
 
 
-## Amalgam:
+## ◆ Amalgam:
 
 ![IMG_20250101_195751](https://github.com/user-attachments/assets/2ef083e5-0741-48c3-88ad-66695f9e0d6a)
 
@@ -105,7 +105,7 @@ A disgusting gore creature consisting of bones and flesh lurking in underground.
 *  Spawns in underground
 
 
-## Lich:
+## ◆ Lich:
 
 ![IMG_20250101_195709](https://github.com/user-attachments/assets/b7061a4e-a9f8-4703-add3-a4bbef72ab4a)
 
@@ -121,7 +121,7 @@ An abominable summoner who calls out the wretched souls from the grave
  thier structure (very rare)
 
 
-## Orc Warlord:
+## ◆ Orc Warlord:
 
 ![IMG_20250101_195517](https://github.com/user-attachments/assets/e7638142-69d5-454a-8080-32c5e000cc56)
 
@@ -137,7 +137,7 @@ Can anyone even survive after facing its brutal attacks?
 *  Can be found in savanna biome in thier structure
 
 
-## Flaming Centurion:
+## ◆ Flaming Centurion:
 
 ![IMG_20250101_195859](https://github.com/user-attachments/assets/60354e28-5fa2-4c9a-8aa6-832eb5b0ed55)
 
@@ -152,7 +152,7 @@ The mighty warrior of the hellish flames.Thou none shall pass.
 *  Can be found in nether dimension in thier structure (very rare)
 
 
-## Aornis Knight:
+## ◆ Aornis Knight:
 
 ![the-forgotten-legends-aornis-knight](https://github.com/user-attachments/assets/ffbcff8d-b86a-4ca1-9359-0034f0274201)
 
@@ -167,7 +167,7 @@ A legendary knight groomed in draconic armour looking for a worthy adverserry.Do
 *  Can be found near 1400 ~ 1700
 
 
-## Blood Troll:
+## ◆ Blood Troll:
 
 ![IMG_20250101_200456](https://github.com/user-attachments/assets/247e3d7e-40fa-43c7-98a8-ace684bf2eae)
 
@@ -182,7 +182,7 @@ The pure embodiment of horror and disgust.
 *  Spawns in nether dimension, mostly in near crimson forests.
 
 
-## Juggernaut:
+## ◆ Juggernaut:
 
 ![IMG_20250101_210726](https://github.com/user-attachments/assets/55375bb8-1ad2-40a2-8b6b-5d121e184511)
 
