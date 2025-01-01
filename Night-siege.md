@@ -9,14 +9,14 @@ Each nights there's an 1/100 chance that this event will trigger
 
 ## Hostile Mobs:
 
-30% Zombie
-25% Skeleton
-20% Creeper
-15% Spider
-10% Enderman
-5% Zombie Villager
-2% Witch
-1% Phantom
+-30% Zombie
+-25% Skeleton
+-20% Creeper
+-15% Spider
+-10% Enderman
+-5% Zombie Villager
+-2% Witch
+-1% Phantom
 .
 
 ## Event Location:
