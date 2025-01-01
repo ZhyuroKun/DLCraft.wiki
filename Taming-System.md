@@ -3,8 +3,13 @@
 There are currently 3 types of dragons in the addonpack:
 
 - Pyre Drake
+![IMG_20250101_173410](https://github.com/user-attachments/assets/23ef151f-3ea1-4903-98f2-958758ba5471)
+
 - Frost Drake
-- Wretch Drake
+![IMG_20250101_173425](https://github.com/user-attachments/assets/079531fb-c351-4102-8ed9-42193fe9e2b3)
+
+- Wretch Drake.
+![IMG_20250101_173437](https://github.com/user-attachments/assets/6e76a7d4-26ab-4404-bbe4-822c4b1d58ff)
 
 **How to tame the Dragons:**
 
@@ -53,4 +58,6 @@ Peakabo!
 
 Similar to their smaller cousins, Dire Wolves spend their time hunting as a pack. You can tame them with a bone, and they will protect you until the end. Depending on what temperature they spawn in, they will either have white fur or brown fur. 
 
-You aren't the only one who thought dire wolfs can be ridden and then found out u were wrong.
+!You aren't the only one who thought dire wolfs can be ridden and then found out u were wrong.
+
+***
