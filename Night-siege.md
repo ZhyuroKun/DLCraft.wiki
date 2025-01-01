@@ -28,7 +28,7 @@ This event only triggers aboveground. It doesn't occur underground
 
 ## Event Difficulty:
 
-_Game difficulty modes affects the event trigger chance. Lower game difficulty modes means lower event trigger chance & Higher game difficulty modes means higher event trigger chance_
+Game difficulty modes affects the event trigger chance. Lower game difficulty modes means lower event trigger chance & Higher game difficulty modes means higher event trigger chance
 
 #
 
@@ -44,4 +44,5 @@ _Game difficulty modes affects the event trigger chance. Lower game difficulty m
 
 ## Event Mechanic:
 
-_This event disables the ability to sleep on the bed. It's impossible to skip the event by sleeping_
+This event disables the ability to sleep on the bed. It's impossible to skip the event by sleeping
+***
