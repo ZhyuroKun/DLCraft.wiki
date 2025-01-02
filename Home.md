@@ -1,4 +1,10 @@
+![Untitled_design png](https://github.com/user-attachments/assets/48de35eb-8541-4806-8739-b7755dd7da29)
+**Thumbnail made by:** [Kosmos]()
 
-![IMG_20250102_121507](https://github.com/user-attachments/assets/ea89701f-4351-4fef-92ce-f59f47cbfcab)
+### We will cover everything you need to know about the addonpack!
 
-Welcome to the DLCraft wiki!
+**Written by:**
+- [Kira](https://www.curseforge.com/members/deadlite/projects) (Addonpack Creator)
+- [Qoffie](https://github.com/ZhyuroKun) (Partner)
+- [Imperial]() (Contributor)
+- [Legend]() (Contributor)
