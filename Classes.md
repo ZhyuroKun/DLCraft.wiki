@@ -20,7 +20,7 @@ Here, let's break down each classes including their unique set of starter equipm
     - Boots: `N/A`
 
 - Skills:
-  - Vitality: `0`
+  - Vitality: `10`
   - Husbandry: `0`
   - Combat: `4`
   - Defense: `4`
