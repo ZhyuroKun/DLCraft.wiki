@@ -13,14 +13,22 @@ These are the hostile mobs inside the game that has chances to spawn as tartarea
 
 ## Ranks:
 
-Tartareans are divided by 3 ranks that resembles their danger level. The highest rank on the list below is the weakest rank & vice versa
+Tartareans are divided by 3 ranks that resembles their danger level. The highest rank on the list below is the weakest rank & vice versa.
 
 * `Elite`
 * `Ultra`
 * `Infernal`
-.
 
-**Identifiers:**
+**Notes:**
+
+Tartarean ranks increases the multiplier, fastens the period duration & multiplies the effect duration (if possible)
+Tartarean abilities are granted to tartareanable mobs based on their attack type (melee or ranged or magic), so tartareanable mobs can't have the tartarean abilities that other tartareanable mobs that has different attack type can have. And there are universal tartarean abilities that every tartareanable mobs can have regardless their attack type.
+
+
+
+**
+
+## Identifiers:
 
 Tartareans has particles, boss bar that appears in certain radius from the player
 
@@ -28,11 +36,12 @@ Tartareans has particles, boss bar that appears in certain radius from the playe
 
 * Ultra has Yellow-colored particles and boss title & boss bar that appears 20 blocks away from the player
 
-* Infernal has Red-colored particles and boss title & boss bar that appears 30 blocks away from the player
+* Infernal has Red-colored particles and boss title & boss bar that appears 30 blocks away from the player.
 
-.
 
-**Statistics:**
+
+## Statistics:
+
 Tartarean's statistics when compared to non-tartarean's statistics
 
 * Elite has 2x the non-tartarean's health points & attack damage
@@ -41,11 +50,6 @@ Tartarean's statistics when compared to non-tartarean's statistics
 
 * Infernal has 6x the non-tartarean's health points & attack damage
 
-**Notes:**
-
-Tartarean ranks increases the multiplier, fastens the period duration & multiplies the effect duration (if possible)
-Tartarean abilities are granted to tartareanable mobs based on their attack type (melee or ranged or magic), so tartareanable mobs can't have the tartarean abilities that other tartareanable mobs that has different attack type can have. And there are universal tartarean abilities that every tartareanable mobs can have regardless their attack type
-.
 
 ## Loots:
 
@@ -62,6 +66,10 @@ Tartarean abilities are granted to tartareanable mobs based on their attack type
 * 2x the non-tartarean's loot amount
 
 * 4x the non-tartarean's experience points
+
+* nx trinkets 
+
+* nx rings
 
 **Ultra:**
 
@@ -81,6 +89,10 @@ Tartarean abilities are granted to tartareanable mobs based on their attack type
 
 * 8x the non-tartarean's experience points
 
+* nx trinkets 
+
+* nx rings
+
 **Infernal:**
 
 * 60% 1-3 Diamond
@@ -97,6 +109,10 @@ Tartarean abilities are granted to tartareanable mobs based on their attack type
 
 * 12x the non-tartarean's experience points
 
+* nx trinkets 
+
+* nx rings
+
 **Note:**
 
 The enchantment quality of the enchanted equipment & enchanted book is based on the tartarean rank level, meaning the higher the tartarean rank the better the enchantment quality
@@ -110,10 +126,10 @@ Ra
 ## Miscellaneous Informations:
 
 Tartarean is `immune to fire & lava`
-Tartarean's `despawn range is 2x` the non-tartarean's despawn range
-.
+Tartarean's `despawn range is 2x` the non-tartarean's despawn range.
+
 
 ## Additional Features:
 
-Zombie/Husk can spawn holding Sword/Axe/Pickaxe/Shovel/Hoe/better weaponry weapons. 
+Zombie/Husk can spawn holding Sword/Axe/Pickaxe/Shovel/Hoe/better weaponry weapons.
 Piglin can spawn holding Sword/Pickaxe/Shovel/Hoe/better weaponry wepons.
