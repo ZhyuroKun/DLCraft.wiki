@@ -24,11 +24,11 @@ Tartareans are divided by 3 ranks that resembles their danger level. The highest
 
 Tartareans has particles, boss bar that appears in certain radius from the player
 
-* Elite has Blue-colored particles and boss title & boss bar that appears 10 blocks away from the player
+* `Elite has Blue-colored` particles and boss title & boss bar that appears 10 blocks away from the player
 
-* Ultra has Yellow-colored particles and boss title & boss bar that appears 20 blocks away from the player
+* `Ultra has Yellow-colored` particles and boss title & boss bar that appears 20 blocks away from the player
 
-* Infernal has Red-colored particles and boss title & boss bar that appears 30 blocks away from the player.
+* `Infernal has Red-colored` particles and boss title & boss bar that appears 30 blocks away from the player.
 
 
 **Statistics:**
@@ -116,7 +116,6 @@ Tartarean abilities are granted to tartareanable mobs based on their attack type
 
 The enchantment quality of the enchanted equipment & enchanted book is based on the tartarean rank level, meaning the higher the tartarean rank the better the enchantment quality
 Abilities:
-These are the abilities that tartarean has when they spawns
 
 
 ## Abilities:
