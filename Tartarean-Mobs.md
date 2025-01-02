@@ -119,8 +119,14 @@ The enchantment quality of the enchanted equipment & enchanted book is based on 
 Abilities:
 These are the abilities that tartarean has when they spawns
 
-Ra
-.....
+
+## Abilities:
+
+These are the abilities that tartarean has when they spawns
+
+![IMG_20250102_222756](https://github.com/user-attachments/assets/d8cea61e-2173-43d4-9973-5add7d24bc45)
+![IMG_20250102_222717](https://github.com/user-attachments/assets/752c175f-be99-4e43-975f-0eba0b705446)
+
 
 
 ## Miscellaneous Informations:
