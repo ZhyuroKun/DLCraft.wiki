@@ -3,37 +3,37 @@
 There are `7` types of skills in the addonpack:
 
 - **Vitality:** Increases Health Points/Hearts
-  - `2 HP/1 Heart per 1 Level`
+  - `2` HP/`1` Heart per `1` Level
 
 # 
 
 - **Husbandy:** Unlocks lumbering & farming-related tools
-  - F.e Axe, Pickaxe, Hoe, ...
+  - This includes `Axe & Hoe`
 
 # 
 
 - **Combat:** Unlocks tiers of weapons
-  - F.e Wooden, Stone, Copper, Iron, Golden, Diamond, Netherite, ...
+  - F.e: `Wooden, Stone, Copper, Iron, Golden, Diamond, Netherite, Neptunium, ...`
 
 # 
 
 - **Defense:** Unlocks tiers of armor & protection-related equipment
-  - F.e Helmet, Chestplatez Leggings, Boots, Shield, ...
+  - F.e: `Helmet, Chestplate, Leggings, Boots, Shield, ...`
 
 # 
 
-- **Mining:** Unlocks mining & digging-related tools
-  - F.e Pickaxe, Shovel, ...
+- **Mining:** Unlocks mining/digging-related tools & ore blocks
+  - This includes: `Pickaxe, Shovel & Ores`
 
 # 
 
 - **Ender:** Unlocks magic-related items
-  - F.e Enderpearl, ...
+  - This includes: `Enderpearl, Eye of Ender, Enchanted Medkit, Staff & Tome`
 
 # 
 
 - **Weaponry:** Unlocks different types of weapon
-  - F.e Sabre
+  - This includes: `Bo, Battle Axe, Claymore, Dagger, Glaive, Battle Hammer, Katana, Longsword, Nunchaku, Rapier & Sabre`
 
 ***
 
