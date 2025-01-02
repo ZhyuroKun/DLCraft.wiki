@@ -130,13 +130,14 @@ These are the abilities that tartarean has when they spawns
 ![IMG_20250102_222717](https://github.com/user-attachments/assets/752c175f-be99-4e43-975f-0eba0b705446)
 
 
-## Miscellaneous Informations:
+## Miscellaneous Info & Features:
+
+**Information:**
 
 Tartarean is `immune to fire & lava`
 Tartarean's `despawn range is 2x` the non-tartarean's despawn range.
 
-
-## Additional Features:
+**Features:**
 
 Zombie/Husk can spawn holding Sword/Axe/Pickaxe/Shovel/Hoe/better weaponry weapons.
 Piglin can spawn holding Sword/Pickaxe/Shovel/Hoe/better weaponry wepons.
