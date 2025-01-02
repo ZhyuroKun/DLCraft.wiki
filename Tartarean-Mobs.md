@@ -19,16 +19,8 @@ Tartareans are divided by 3 ranks that resembles their danger level. The highest
 * `Ultra`
 * `Infernal`
 
-**Notes:**
-
-Tartarean ranks increases the multiplier, fastens the period duration & multiplies the effect duration (if possible)
-Tartarean abilities are granted to tartareanable mobs based on their attack type (melee or ranged or magic), so tartareanable mobs can't have the tartarean abilities that other tartareanable mobs that has different attack type can have. And there are universal tartarean abilities that every tartareanable mobs can have regardless their attack type.
-
-
-
-**
-
-## Identifiers:
+ 
+**Identifiers:**
 
 Tartareans has particles, boss bar that appears in certain radius from the player
 
@@ -39,8 +31,7 @@ Tartareans has particles, boss bar that appears in certain radius from the playe
 * Infernal has Red-colored particles and boss title & boss bar that appears 30 blocks away from the player.
 
 
-
-## Statistics:
+**Statistics:**
 
 Tartarean's statistics when compared to non-tartarean's statistics
 
@@ -49,6 +40,11 @@ Tartarean's statistics when compared to non-tartarean's statistics
 * Ultra has 4x the non-tartarean's health points & attack damage
 
 * Infernal has 6x the non-tartarean's health points & attack damage
+
+**Notes:**
+
+Tartarean ranks increases the multiplier, fastens the period duration & multiplies the effect duration (if possible)
+Tartarean abilities are granted to tartareanable mobs based on their attack type (melee or ranged or magic), so tartareanable mobs can't have the tartarean abilities that other tartareanable mobs that has different attack type can have. And there are universal tartarean abilities that every tartareanable mobs can have regardless their attack type.
 
 
 ## Loots:
@@ -67,9 +63,10 @@ Tartarean's statistics when compared to non-tartarean's statistics
 
 * 4x the non-tartarean's experience points
 
-* nx trinkets 
+* n% trinket 
 
-* nx rings
+* nx% ring
+
 
 **Ultra:**
 
@@ -89,9 +86,10 @@ Tartarean's statistics when compared to non-tartarean's statistics
 
 * 8x the non-tartarean's experience points
 
-* nx trinkets 
+* n% trinket 
 
-* nx rings
+* n% ring
+
 
 **Infernal:**
 
@@ -109,9 +107,10 @@ Tartarean's statistics when compared to non-tartarean's statistics
 
 * 12x the non-tartarean's experience points
 
-* nx trinkets 
+* n% trinket
 
-* nx rings
+* n% ring
+
 
 **Note:**
 
@@ -126,7 +125,6 @@ These are the abilities that tartarean has when they spawns
 
 ![IMG_20250102_222756](https://github.com/user-attachments/assets/d8cea61e-2173-43d4-9973-5add7d24bc45)
 ![IMG_20250102_222717](https://github.com/user-attachments/assets/752c175f-be99-4e43-975f-0eba0b705446)
-
 
 
 ## Miscellaneous Informations:
