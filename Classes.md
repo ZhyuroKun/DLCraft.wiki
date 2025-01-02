@@ -103,7 +103,7 @@ Here, let's break down each classes including their unique set of starter equipm
 
 #
 
-### Solder:
+### Soldier:
 <details>
 <summary>[Expand]</summary>
 
@@ -122,5 +122,5 @@ Here, let's break down each classes including their unique set of starter equipm
   - Defense: `2`
   - Mining: `0`
   - Ender: `0`
-  - Weaponry: `0`
+  - Weaponry: `2`
 </details>
