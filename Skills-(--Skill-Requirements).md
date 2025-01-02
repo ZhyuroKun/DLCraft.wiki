@@ -1,5 +1,19 @@
 ## Skills:
-**If you don't meet the required skill levels...** some armor can't be equipped, some weapons/tools can't be used & some blocks can't be mined (In other word, Locked).
+
+There are `7` types of skills in the addonpack:
+
+- **Vitality:** Increases Health Points/Hearts. `2 HP/1 Heart per 1 Level`
+- **Husbandy:** Unlocks lumbering & farming-related tools (F.e Axe, Pickaxe, Hoe, ...)
+- **Combat:** Unlocks tiers of weapons (F.e Wooden, Stone, Copper, Iron, Golden, Diamond, Netherite, ...)
+- **Defense:** Unlocks tiers of armor & protection-related equipment (F.e Helmet, Chestplatez Leggings, Boots, Shield, ...)
+- **Mining:** Unlocks mining & digging-related tools (F.e Pickaxe, Shovel, ...)
+- **Ender:** Unlocks magic-related items (F.e Enderpearl, ...)
+- **Weaponry:** Unlocks different types of weapon (F.e Sabre)
+
+***
+
+## Skill Requirement:
+**If you don't meet the required skill levels...** Some armor can't be equipped, some weapons/tools can't be used & some blocks can't be mined (_In other word, Locked_).
 
 `You can unlock those locked equipments & blocks by levelling up your skills by comsuming certain amount of experience levels.`
 ***
@@ -7,9 +21,9 @@
 # 
 
 ## ATTENTION!!
-**Considering the length of the list below, we highly don't recommend you to scroll up & down this page to find the locked equipments/blocks that you're looking for!**
+**Considering the length of the list below**... We highly don't recommend you to scroll up & down this page to find the locked equipments/blocks that you're looking for!
 
-We instead recommended you to utilize the "Find in Page" feature in your web browser (If available)!
+We instead recommended you to utilize the **"Find in Page"** feature in your web browser (If available)!
 
 `If you're a Chrome user, you can find the feature in the "More" menu that you can open by interacting with the "⋮" button on the top-right-corner of your screen.`
 ***
