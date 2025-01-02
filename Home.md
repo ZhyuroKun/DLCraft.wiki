@@ -1,2 +1,4 @@
+
+![IMG_20250102_121507](https://github.com/user-attachments/assets/ea89701f-4351-4fef-92ce-f59f47cbfcab)
+
 Welcome to the DLCraft wiki!
-![IMG_20250102_111739](https://github.com/user-attachments/assets/da1ac246-31c6-4e17-8ef6-67e573184a39)
