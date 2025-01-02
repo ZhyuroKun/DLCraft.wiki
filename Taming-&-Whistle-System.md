@@ -1,6 +1,6 @@
-## Dragons:
+## Drakes:
 
-There are currently 3 types of dragons in the addonpack:
+There are currently `3` types of drakes in the addonpack:
 
 - Pyre Drake
 
@@ -20,13 +20,16 @@ There are currently 3 types of dragons in the addonpack:
 
 #
 
-## How to tame the Dragons:
+## How to tame the Drakes:
 
 **Preparation:**
 
 If you want to tame them then you must obtain the following items:
 
 - Drake Shards. `Make sure it matches the type of drake you want to tame`
+  - **Pyre Drake** requires Pyre Shards
+  - **Glacis Drake** requires Glacis Shards
+  - **Wretch** requires Galva Shards
 - Reinforced Saddle
 
 <img src="https://github.com/user-attachments/assets/080e87f0-84fd-456c-8ba0-d7ae2099d7fe" width="333" height="189">
@@ -35,60 +38,15 @@ If you want to tame them then you must obtain the following items:
 
 **To-Do-s:**
 
-1. Knock down the drake
-2. Quickly feed the drake with their corresponding Drake Shards, explanation:
+1. Attack the drake until it reach the "knockdown" state. `This will happen when the drake only have 30 HP left & This state will last for 15 Seconds`
 
-- Pyre Drake requires Pyre Shards
-- Glacis Drake requires Glacis Shards
-- Wretch requires Galva Shards
+2. Feed the drake with their corresponding Drake Shards. `There's a 5% chance for the drake to be tamed`
 
-`By doing the 2nd step, there's a chance for the drake to be tamed`
-
-3. Successfully taming the drake will allow you to put Reinforced Saddle on them that'll let you to ride them
+3. Successfully taming the drake will allow you to put **Reinforced Saddle** on them that'll let you to ride them
 
 #
 
 _We are not responsible for your lack of taming effort!_
-
-***
-
-### Whistle:
-
-This is an item that allows you to summon your mount to your location, `so long as you follow these steps:`
-
-# 
-
-**Preparations:**
-
-The mount mobs that you can be bind with the whistle, including their requirements:
-- **Horse** (Requires taming)
-- **Donkey** (Requires taming + Chest)
-- **Mule** (Requires taming + Chest)
-- **Llama** (Requires taming + Chest)
-- **Strider** (Requires taming + Saddle)
-- **Pig** (Requires taming)
-- **Pyre Drake** (Requires taming + Reinforced Saddle)
-- **Glacis Drake** (Requires taming + Reinforced Saddle)
-- **Wretch** (Requires taming + Reinforced Saddle)
-
-# 
-
-**Actions:**
-
-1. Craft the Whistle item. `Undyed`
-
-<img src="https://github.com/user-attachments/assets/c8bedd39-aaf0-4008-9ae3-29c77fc249ff" width="215" height="101">
-
-2. Dye the whistle. `It's available in all 16 vanilla dyes`
-
-<img src="https://github.com/user-attachments/assets/309c15f6-605f-4abb-baca-acf73aedcb46" width="289" height="124">
-
-4. Sneak + Interact the mount with the whistle. `Completing this step will bind the mount with the used whistle item`
-5. Interact the whistle again to summon (teleport) the mount to your location
-
-# 
-
-_Stop horsing around!_
 
 ***
 
@@ -113,3 +71,43 @@ Similar to their smaller cousin, Dire Wolf spends their time hunting as a pack. 
 # 
 
 _You aren't the only one who thought dire wolfs can be ridden and then found out u were wrong_
+
+***
+
+### Whistle:
+
+This is an item that allows you to summon your mount to your location, `so long as you follow these steps:`
+
+# 
+
+**Preparations:**
+
+The mount mobs that you can be bind with the whistle, including their requirements:
+- **Horse** (Requires taming)
+- **Donkey** (Requires taming + Chest)
+- **Mule** (Requires taming + Chest)
+- **Llama** (Requires taming + Chest)
+- **Strider** (Requires taming + Saddle)
+- **Pig** (Requires taming)
+- **Pyre Drake** (Requires taming + Reinforced Saddle)
+- **Glacis Drake** (Requires taming + Reinforced Saddle)
+- **Wretch** (Requires taming + Reinforced Saddle)
+
+# 
+
+**To-Do-s:**
+
+1. Craft the Whistle item. `Undyed`
+
+<img src="https://github.com/user-attachments/assets/c8bedd39-aaf0-4008-9ae3-29c77fc249ff" width="215" height="101">
+
+2. Dye the whistle. `It's available in all 16 vanilla dyes`
+
+<img src="https://github.com/user-attachments/assets/309c15f6-605f-4abb-baca-acf73aedcb46" width="289" height="124">
+
+4. Sneak + Interact the mount with the whistle. `Completing this step will bind the mount with the used whistle item`
+5. Interact the whistle again to summon (teleport) the mount to your location
+
+# 
+
+_Stop horsing around!_
