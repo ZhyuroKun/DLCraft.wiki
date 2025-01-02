@@ -30,6 +30,8 @@ Tartareans has particles, boss bar that appears in certain radius from the playe
 
 * `Infernal has Red-colored` particles and boss title & boss bar that appears 30 blocks away from the player.
 
+`**Example:**`
+
 ![tartarean-mobs-v5-hordes-of-raiders_3](https://github.com/user-attachments/assets/bec59f14-d116-430a-8718-c904347a017c)
 
 
