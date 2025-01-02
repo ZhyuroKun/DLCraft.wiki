@@ -1,5 +1,5 @@
 ## Skills:
-**If you don't meet the required skill levels... some armor can't be equipped, some weapons/tools can't be used & some blocks can't be mined (In other word, Locked).**
+**If you don't meet the required skill levels...** some armor can't be equipped, some weapons/tools can't be used & some blocks can't be mined (In other word, Locked).
 
 `You can unlock those locked equipments & blocks by levelling up your skills by comsuming certain amount of experience levels.`
 ***
