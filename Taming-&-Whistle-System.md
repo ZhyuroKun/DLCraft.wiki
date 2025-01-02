@@ -1,3 +1,27 @@
+## Oakenstag:
+
+<img src="https://github.com/user-attachments/assets/680b0541-5b1e-4dc9-bb81-c8139f62140a" width="163" height="189">
+
+Shy creature that roams the forest in the overworld & avoids any outsiders they may encounter. If you're lucky, you may be able to ride them. They do not require saddle to be ridden
+
+# 
+
+_Peakabo!_
+
+***
+
+## Dire Wolf:
+
+<img src="https://github.com/user-attachments/assets/649e2070-1031-47e0-b0fe-582d0ae55b3e" width="350" height="152">
+
+Similar to their smaller cousin, Dire Wolf spends their time hunting as a pack. You can tame them with a Bone & they will protect you until the end. Depends on what temperature they spawned in, they will either have white fur or brown fur
+
+# 
+
+_You aren't the only one who thought dire wolfs can be ridden and then found out u were wrong_
+
+***
+
 ## Drakes:
 
 There are currently `3` types of drakes in the addonpack:
@@ -47,30 +71,6 @@ If you want to tame them then you must obtain the following items:
 #
 
 _We are not responsible for your lack of taming effort!_
-
-***
-
-## Oakenstag:
-
-<img src="https://github.com/user-attachments/assets/680b0541-5b1e-4dc9-bb81-c8139f62140a" width="163" height="189">
-
-Shy creature that roams the forest in the overworld & avoids any outsiders they may encounter. If you're lucky, you may be able to ride them. They do not require saddle to be ridden
-
-# 
-
-_Peakabo!_
-
-***
-
-## Dire Wolf:
-
-<img src="https://github.com/user-attachments/assets/649e2070-1031-47e0-b0fe-582d0ae55b3e" width="350" height="152">
-
-Similar to their smaller cousin, Dire Wolf spends their time hunting as a pack. You can tame them with a Bone & they will protect you until the end. Depends on what temperature they spawned in, they will either have white fur or brown fur
-
-# 
-
-_You aren't the only one who thought dire wolfs can be ridden and then found out u were wrong_
 
 ***
 
