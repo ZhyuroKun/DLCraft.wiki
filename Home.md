@@ -2,6 +2,7 @@
 **Thumbnail made by:** [Kosmos]()
 
 ### We will cover everything you need to know about the addonpack!
+Currently, it's under construction! So stay tune!
 
 **Written by:**
 - [Kira](https://www.curseforge.com/members/deadlite/projects) (Addonpack Creator)
