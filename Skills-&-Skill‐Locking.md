@@ -12,8 +12,8 @@ There are `7` types of skills in the addonpack:
 
 ***
 
-## Skill Requirement:
-**If you don't meet the required skill levels...** Some armor can't be equipped, some weapons/tools can't be used & some blocks can't be mined (_In other word, Locked_).
+## Skill-Locking:
+**If you don't meet the required skill levels...** Some armor can't be equipped, some weapons/tools can't be used & some blocks can't be mined (_In other word, Skill-Locked_).
 
 `You can unlock those locked equipments & blocks by levelling up your skills by comsuming certain amount of experience levels.`
 ***
