@@ -9,7 +9,7 @@ The Trinkets:
 ◆ Blindfold, Immunes to Blindness & Darkness
 Can be obtained as loot in Dungeon/Mineshaft/Ancient, by killing Warden & It's craftable in Tinkerer's Workshop
 
-
+![terraria-trinkets-be_2](https://github.com/user-attachments/assets/87fe2eec-76ee-4143-95bf-0b3958b053e0)
  
 ◆ Bonnet, Allows to Breath underwater
 Can be obtained as loot in Underwater Ruins/by killing Shark/Whale from Azureculture
@@ -18,10 +18,8 @@ Can be obtained as loot in Underwater Ruins/by killing Shark/Whale from Azurecul
 ◆ Obsidian Skull, Immunes to Burning
 It's craftable in Tinkerer's Workshop
 
+![terraria-trinkets-be_3](https://github.com/user-attachments/assets/f022cb8a-e3ce-47bd-a485-072ebe35fa51)
 
- 
-
- 
 ◆ Phantom Eye, Enhances visibility in Darkness
 Can be obtained by killing Phantom
 
@@ -32,10 +30,10 @@ It's craftable in Tinkerer's Workshop by combining Obsidian Skull & Phantom Eye
 
 
 ◆ Aglet, Increases movement speed by 20%
-Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
+Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop.
 
+![terraria-trinkets-be_4](https://github.com/user-attachments/assets/f32abe31-72fc-4554-9c1c-afa7f3cb68d0)
 
- 
 
 ◆ Anklet of the Wind, Increases movement speed by 40%
 Can be found in Jungle Temple
@@ -46,16 +44,13 @@ Can be found in Jungle Temple
 Can be found in Desert Temple
 
  
-
 ◆ Ice Skates, Increases movement speed on Ice
 Can be found in Igloo
 
  
-
 ◆ Flipper, Increases swimming speed
 Can be found in Underwater Ruins
-
- 
+  
 
 ◆ Frog Leg, Increases jump height
 Can be obtained by Fishing
@@ -75,8 +70,7 @@ Can be found in Jungle Temple
 ◆ Lucky Horseshoe, Increases jump height
 Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
 
-
- 
+![terraria-trinkets-be_10](https://github.com/user-attachments/assets/2545dbcc-fd23-434c-992b-f0e5c981598d)
 
 ◆ Obsidian Horseshoe, Increases jump height & immunes to Burning
 It's craftable in Tinkerer's Workshop by combining Lucky Horseshoe & Obsidian Skull
@@ -86,7 +80,6 @@ It's craftable in Tinkerer's Workshop by combining Lucky Horseshoe & Obsidian Sk
 Can be found in Dungeon/Mineshaft 
 
 
- 
 
 ◆ Ancient Chisel, Increases mining speed
 Can be found in Desert Temple
@@ -106,8 +99,7 @@ Can be found in Igloo
 ◆ Shackle, Reduces incoming damage
 Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
 
-
- 
+![terraria-trinkets-be_10](https://github.com/user-attachments/assets/0336b51c-f214-4f27-b671-6279d021ef98)
 
 ◆ Treasure Magnet, Increases item pickup range
 Can be found in Ancient City
@@ -122,8 +114,7 @@ Can be obtained by trading with Wandering Trader
 ◆ Shiny Red Balloon, Slows falling
 Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
 
-
- 
+![terraria-trinkets-be_7 (1)](https://github.com/user-attachments/assets/2c7046a1-33f6-4222-8374-6c0168ff287b)
 
 ◆ Lucky Horseshoe Balloon, Slows falling & Increases jump height
  
@@ -144,7 +135,7 @@ Can be obtained as loot in Underwater Ruins/by killing Jellyfish from Advanced F
 ◆ Magiluminescence, Increases movement speed by 60%
 It's craftable in Tinkerer's Workshop
 
-
+![terraria-trinkets-be_8 (1)](https://github.com/user-attachments/assets/42abc25c-25c8-4740-8e9e-7126793e88a9)
 
 ◆ Bezoar, Immunes to Poison
 Can be obtained by killing Cave Spider
@@ -198,14 +189,12 @@ Can be obtained by killing Pillager/Raiders during Raid Event
 ◆ Neptune's Shell, Increases swimming speed, Breathes underwater & Improves underwater vision
 It's craftable in Tinkerer's Workshop
 
-
- 
+![terraria-trinkets-be_2 (1)](https://github.com/user-attachments/assets/4db26eb8-619c-4d61-86f1-d7cfbf77fb77)
 
 ◆ Cobalt Shield, Reduces incoming damage
 Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
 
-
- 
+![terraria-trinkets-be_12](https://github.com/user-attachments/assets/25d88c75-a70b-48a6-953d-b10e0342b672)
 
 ◆ Obsidian Shield, Reduces incoming damage & Immunes to Burning
 It's craftable in Tinkerer's Workshop by combining Cobalt Shield & Obsidian Skull
@@ -242,13 +231,15 @@ If you do it, the previous trinket will be Deactivated regardless the mode [Swit
 
 "Tinkerer's Workshop"
 
+
 The Function is to Craft the Craftable Trinkets...
 
 
 
 Obtain it by trading with Cleric in Master Level
 
- 
+ ![357050517-39225dc2-ce3b-4ed1-8e78-40b7e89a264c](https://github.com/user-attachments/assets/e0ff17fc-5005-474d-b014-56fc279be912)
+
 
 "Extra"
 ◆ Forbidden Fruit, Chorus Heart, Chorus Clock, Lucky Horsehoe Balloon, Phantom Eye & Midnight Skull are Extra Trinkets that didin't come from Terraria
