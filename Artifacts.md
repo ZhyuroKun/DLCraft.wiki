@@ -276,6 +276,8 @@ Obtained by trading with Cleric - Master
 ![357049866-1a4c02eb-60d6-468e-bdbb-841f0a717ad9](https://github.com/user-attachments/assets/e33536f8-e09f-4983-b72f-7ee1d84c5651)
 
 
+## ◆ Crafting mechanics:
+
 ◆ Sparkling Dust:
 
 If you have unused trinket, cut it on stonecutter into this item. The amount depends on the trinket rarity
@@ -290,13 +292,10 @@ If you have unused trinket, cut it on stonecutter into this item. The amount dep
 ![IMG_20250103_154224](https://github.com/user-attachments/assets/2f693d3a-ede2-468e-9766-09acb83b94db)
 
 
-## ◆ Rings:
+## ◆ Beacon Rings:
 
-◆ Beacon Rings:
+This is an addon extension that adds Rings with Gems that grants the effects of a Beacon. Effects does stacks!
 
-This is an addon extension that adds Rings with Gems that grants the effects of Beacon. Effects does stacks!
-
- 
 
 • Basic Items:
 
@@ -305,8 +304,7 @@ This is an addon extension that adds Rings with Gems that grants the effects of 
 Golden Ring | Empty Gem
 
 
- 
-• Gems:
+* Gems:
 
 ![terraria-trinkets-be_3](https://github.com/user-attachments/assets/d6f1e1bd-c4fb-4a09-bf25-7e8e8b114e04)
 
@@ -316,8 +314,8 @@ Gem of Resistance | Gem of Speed
 Gem of Fire Resistance
 
 
-• Combine the Golden Ring with the Gems to make the Beacon Rings!
+• `Combine the Golden Ring with the Gems to make the Beacon Rings!`
 
-• Beacon Rings has the same equipping technique as the Terraria Trinkets
+• `Beacon Rings has the same equipping technique as the Terraria Trinkets`
  
 ***
