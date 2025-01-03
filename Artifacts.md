@@ -59,6 +59,7 @@ Can be found in Underwater Ruins
 
 ◆ Frog Leg, Increases jump height
 Can be obtained by Fishing
+
 ![IMG_20250103_163957](https://github.com/user-attachments/assets/d0ebc9bf-f492-4482-85a0-431b9dc04e2d)
 
  
