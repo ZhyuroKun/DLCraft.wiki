@@ -60,6 +60,7 @@ Can be found in Underwater Ruins
 
 ◆ Frog Leg, Increases jump height
 Can be obtained by Fishing
+
 ![IMG_20250103_163957](https://github.com/user-attachments/assets/d0ebc9bf-f492-4482-85a0-431b9dc04e2d)
 
  
@@ -92,9 +93,10 @@ Can be found in Desert Temple
 
 ![IMG_20250103_163112](https://github.com/user-attachments/assets/92a56c2c-abf6-473a-9d69-102dfd5f2c75)
 
-◆ Feral Claws, Increases melee damage
+◆ Feral Claws, Increases melee damage.
+Can be found in Jungle Temple
 
-Can be found in Jungle Temple![IMG_20250103_162937](https://github.com/user-attachments/assets/8a304db3-5808-4e75-a72c-75654a7840c6)
+![IMG_20250103_162937](https://github.com/user-attachments/assets/8a304db3-5808-4e75-a72c-75654a7840c6)
 
 ◆ Handwarmer, +1 Cooling (Only works if playing with Tough As Bedrock)
 Can be found in Igloo
@@ -125,7 +127,6 @@ Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
 It's craftable in Tinkerer's Workshop by combining Shiny Red Balloon & Lucky Horseshoe
 
  
-
 ◆ Obsidian Horseshoe Balloon, Slows falling, Increases jump height & Immunes to Burning
 It's craftable in Tinkerer's Workshop by combining Shiny Red Balloon & Obsidian Horseshoe / Lucky Horseshoe Balloon & Obsidian Skull
 
