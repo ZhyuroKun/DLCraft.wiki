@@ -56,7 +56,7 @@ Can be found in Igloo
 ◆ Flipper, Increases swimming speed
 Can be found in Underwater Ruins
   
-             ![IMG_20250103_163309](https://github.com/user-attachments/assets/12a99668-de08-47b1-a9ca-77fd5dac0769)
+![IMG_20250103_163309](https://github.com/user-attachments/assets/12a99668-de08-47b1-a9ca-77fd5dac0769)
 
 ◆ Frog Leg, Increases jump height
 Can be obtained by Fishing
@@ -93,10 +93,8 @@ Can be found in Desert Temple
 ![IMG_20250103_163112](https://github.com/user-attachments/assets/92a56c2c-abf6-473a-9d69-102dfd5f2c75)
 
 ◆ Feral Claws, Increases melee damage
-Can be found in Jungle Temple
-![IMG_20250103_162937]
 
-(https://github.com/user-attachments/assets/8a304db3-5808-4e75-a72c-75654a7840c6)
+Can be found in Jungle Temple![IMG_20250103_162937](https://github.com/user-attachments/assets/8a304db3-5808-4e75-a72c-75654a7840c6)
 
 ◆ Handwarmer, +1 Cooling (Only works if playing with Tough As Bedrock)
 Can be found in Igloo
