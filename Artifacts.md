@@ -285,18 +285,26 @@ Obtained by trading with Cleric - Master
 
 
  
+## ◆ Rings:
 
-## ◆ Beacon Rings
+◆ Beacon Rings:
+
 This is an addon extension that adds Rings with Gems that grants the effects of Beacon. Effects does stacks!
 
  
 
 • Basic Items:
+
+![terraria-trinkets-be_5](https://github.com/user-attachments/assets/a3cdb4e4-5bae-4e28-b16f-2f8f8cf06edd)
+
 Golden Ring | Empty Gem
 
 
  
 • Gems:
+
+![terraria-trinkets-be_3](https://github.com/user-attachments/assets/d6f1e1bd-c4fb-4a09-bf25-7e8e8b114e04)
+
 Gem of Haste | Gem of Jump Boost
 Gem of Night Vision | Gem of Regeneration
 Gem of Resistance | Gem of Speed
@@ -306,34 +314,22 @@ Gem of Fire Resistance
  
 
 • Combine the Golden Ring with the Gems to make the Beacon Rings!
+
 • Beacon Rings has the same equipping technique as the Terraria Trinkets
  
 
-◆ What's the Potion Rings?
-This is an addon extension that adds Rings that grants the effects of Potions. Effects doesn't stack!
+**◆ Potion Rings:**
 
-
+This adds Rings that grants the effects of Potions. Effects doesn't stack!
+ 
+![terraria-trinkets-be_2](https://github.com/user-attachments/assets/49e12c3c-0d51-4037-9c12-86255014ede1)
+ 
 [Fire Resistance, Haste, Invisibility, Jump Boost, Night Vision, Regeneration, Resistance, Speed, Strength & Water Breathing]
 
- 
-
- 
-
- 
- 
 
 • Recipes:
 
-
- 
-
- 
-
- 
-
- 
-
- 
+![terraria-trinkets-be_4](https://github.com/user-attachments/assets/96c32daf-d5f7-4560-819e-f21ba737b8ef)
 
 • Hold it in your main hand/off hand to activate it!
  
