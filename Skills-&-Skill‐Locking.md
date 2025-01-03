@@ -12,8 +12,8 @@ There are `7` types of skills in the addonpack:
 
 # 
 
-- **Combat:** Unlocks tiers of weapons
-  - F.e: `Wooden, Stone, Copper, Iron, Golden, Diamond, Netherite, Neptunium, ...`
+- **Combat:** Unlocks tiers of weapons & equipments
+  - F.e: `Wooden, Leader, Stone, Chainmail, Copper, Iron, Golden, Diamond, Netherite, Neptunium, ...`
 
 # 
 
