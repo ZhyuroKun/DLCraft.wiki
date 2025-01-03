@@ -9,7 +9,7 @@ Currently, it's under construction! So stay tune!
 # 
 
 **Written by:**
-- [Kira](https://www.curseforge.com/members/deadlite/projects) (Addonpack Creator & Overseer)
-- [Qoffie](https://github.com/ZhyuroKun) (Partner & Supervisor)
-- [Imperial]() (Contributor & Author)
-- [Legend]() (Contributor & Author)
+- [Kira](https://www.curseforge.com/members/deadlite/projects) (Overseer)
+- [Qoffie](https://github.com/ZhyuroKun) (Supervisor)
+- [Imperial]() (Author)
+- [Legend]() (Author)
