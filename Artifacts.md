@@ -266,16 +266,19 @@ If you have unused trinket, cut it on stonecutter into this item. The amount dep
 • Used for crating the craftable trinkets & combining trinkets
 • Insert this item into the Extractinator to turn this item into treasures
 
- 
+![357049433-ca930fba-4f15-4460-b0a4-9a5046c94a80](https://github.com/user-attachments/assets/63ba31d1-463b-4832-95b1-ba17a75eb2b5)
+
+**Amount:**
+
 
 ◆ Extractinator:
 
 Used for turning the Sparkling Dust into treasures
 Obtained by trading with Cleric - Master
 
+![357049866-1a4c02eb-60d6-468e-bdbb-841f0a717ad9](https://github.com/user-attachments/assets/e33536f8-e09f-4983-b72f-7ee1d84c5651)
 
 
- 
 ## ◆ Rings:
 
 ◆ Beacon Rings:
