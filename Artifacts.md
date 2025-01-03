@@ -87,7 +87,7 @@ It's craftable in Tinkerer's Workshop by combining Lucky Horseshoe & Obsidian Sk
 ◆ Band of Regeneration, Increases the wearer health
 Can be found in Dungeon/Mineshaft 
 
-![IMG_20250103_203509](https://github.com/user-attachments/assets/f23b9483-05eb-45b5-91eb-00e9778fd32a)
+![IMG_20250103_204201](https://github.com/user-attachments/assets/86655dc1-e4a0-40bf-8cc3-0e523401824f)
 
 ◆ Ancient Chisel, Increases mining speed
 Can be found in Desert Temple
@@ -234,14 +234,11 @@ You're Unable to wear more than one trinkets with the same type at the same time
 
 If you do it, the previous trinket will be Deactivated regardless the mode [Switch the trinket mode into Off then Switch it again into On to Reactivated it]
 
- 
 
 * Switch the trinket mode into On to Activated it [Off to Deactivated it]
  
 * Put it in your inventory [Not hotbar] & the trinket will Working!
 
-
- 
 
 **Tinkerer's Workshop**
 
@@ -267,7 +264,7 @@ It's a Weak Tool but Able to breaks Any Types of block
 
 ◆ Whoppie Cushion:
 
-![IMG_20250103_184126](https://github.com/user-attachments/assets/fc15c17e-63f0-462d-b115-1a8be37f02ff)
+![357054727-aedfd52b-0766-4b42-b007-fb24fbc6d83d (1)](https://github.com/user-attachments/assets/ea7b2e4c-ba8a-459b-b029-43c7da2e2ed8)
 
 *FART*
 
