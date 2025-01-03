@@ -1,7 +1,8 @@
 ## Classes
 
 When you load into the game, you will have the option to select a class. `DO NOT CLOSE THE SELECTION SCREEN.` If you close the class selection screen, it can not be reopened until death. See the classes page on the wiki for more information.
-https://github.com/ZhyuroKun/DLCraft/wiki/Classes
+
+[Classes ](https://github.com/ZhyuroKun/DLCraft/wiki/Classes)
 
 ## Getting a Good Spawn
 
@@ -41,5 +42,9 @@ If you're not playing hardcore and followed the "Getting a Good Spawn" section a
 * Craft shears.
 * Shear sheep, as they no longer drop wool on death.
 * Craft a bed with 3 wool of the same color and 3 planks.
+
+## Light source:
+
+==========
 
 This guide is NOT FINISHED and will continue to be edited over time. Thank you for understanding.
