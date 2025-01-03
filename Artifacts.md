@@ -15,6 +15,8 @@ Can be obtained as loot in Dungeon/Mineshaft/Ancient, by killing Warden & It's c
 Can be obtained as loot in Underwater Ruins/by killing Shark/Whale from Azureculture
 
  
+![IMG_20250103_162723](https://github.com/user-attachments/assets/920e9b35-feda-4c2f-a5bf-2e7fc962409c)
+
 ◆ Obsidian Skull, Immunes to Burning
 It's craftable in Tinkerer's Workshop
 
@@ -24,6 +26,7 @@ It's craftable in Tinkerer's Workshop
 Can be obtained by killing Phantom
 
  
+![IMG_20250103_163404](https://github.com/user-attachments/assets/a73278ae-9a81-4ed5-9468-c097647ab0a8)
 
 ◆ Midnight Skull, Immunes to Burning & Enhances visibility in Darkness
 It's craftable in Tinkerer's Workshop by combining Obsidian Skull & Phantom Eye
@@ -37,26 +40,29 @@ Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop.
 
 ◆ Anklet of the Wind, Increases movement speed by 40%
 Can be found in Jungle Temple
-
  
+![IMG_20250103_164107](https://github.com/user-attachments/assets/23403e03-be7b-4dfa-ac47-af0f978d55cb)
 
 ◆ Dunerider Boots, Increases movement speed on Sand
 Can be found in Desert Temple
 
- 
+![IMG_20250103_163236](https://github.com/user-attachments/assets/ecf62e44-0edb-4d0f-a08b-fb2b1db16d40)
+
 ◆ Ice Skates, Increases movement speed on Ice
 Can be found in Igloo
 
- 
+![IMG_20250103_163502](https://github.com/user-attachments/assets/63a0cb81-5ccb-4e74-b0e5-73470f696dc4)
+
 ◆ Flipper, Increases swimming speed
 Can be found in Underwater Ruins
   
+![IMG_20250103_163309](https://github.com/user-attachments/assets/12a99668-de08-47b1-a9ca-77fd5dac0769)
 
 ◆ Frog Leg, Increases jump height
 Can be obtained by Fishing
+![IMG_20250103_163957](https://github.com/user-attachments/assets/d0ebc9bf-f492-4482-85a0-431b9dc04e2d)
 
  
-
 ◆ Frog Flipper, Increases swimming speed & jump height
 It's craftable in Tinkerer's Workshop by combining Flipper & Frog Leg
 
@@ -65,7 +71,7 @@ It's craftable in Tinkerer's Workshop by combining Flipper & Frog Leg
 ◆ Flower Boots, Grows flower on Grass
 Can be found in Jungle Temple
 
- 
+![IMG_20250103_164132](https://github.com/user-attachments/assets/96183844-f171-4ad2-8ddd-3e587b9a89a2)
 
 ◆ Lucky Horseshoe, Increases jump height
 Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
@@ -84,17 +90,18 @@ Can be found in Dungeon/Mineshaft
 ◆ Ancient Chisel, Increases mining speed
 Can be found in Desert Temple
 
- 
+![IMG_20250103_163112](https://github.com/user-attachments/assets/92a56c2c-abf6-473a-9d69-102dfd5f2c75)
 
 ◆ Feral Claws, Increases melee damage
 Can be found in Jungle Temple
+![IMG_20250103_162937]
 
- 
+(https://github.com/user-attachments/assets/8a304db3-5808-4e75-a72c-75654a7840c6)
 
 ◆ Handwarmer, +1 Cooling (Only works if playing with Tough As Bedrock)
 Can be found in Igloo
 
- 
+![IMG_20250103_162910](https://github.com/user-attachments/assets/99e8b732-10a2-46be-a7f1-75228fedc159)
 
 ◆ Shackle, Reduces incoming damage
 Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
@@ -104,7 +111,7 @@ Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
 ◆ Treasure Magnet, Increases item pickup range
 Can be found in Ancient City
 
- 
+![IMG_20250103_162829](https://github.com/user-attachments/assets/8dc33ada-9b6d-42d6-a2da-76a9103d67ef)
 
 ◆ Valentine Ring, Increases the wearer health & Increases jump height
 Can be obtained by trading with Wandering Trader
@@ -117,8 +124,6 @@ Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
 ![terraria-trinkets-be_7 (1)](https://github.com/user-attachments/assets/2c7046a1-33f6-4222-8374-6c0168ff287b)
 
 ◆ Lucky Horseshoe Balloon, Slows falling & Increases jump height
- 
-
 It's craftable in Tinkerer's Workshop by combining Shiny Red Balloon & Lucky Horseshoe
 
  
@@ -141,29 +146,31 @@ It's craftable in Tinkerer's Workshop
 Can be obtained by killing Cave Spider
 
  
+![IMG_20250103_163803](https://github.com/user-attachments/assets/34222976-97c6-462e-abc2-6f2a8d794e63)
 
 ◆ Adhesive Bandage, Immunes to Wither
 Can be obtained by killing Wither Skeleton
 
  
-
 ◆ Fast Clock, Immunes to Slowness
 Can be obtained by killing Stray
 
- 
+![IMG_20250103_164244](https://github.com/user-attachments/assets/5c4a45ad-a75c-434e-9d64-172a89b1787f)
+
 ◆ Chorus Heart, Immunes to Levitation
 Can be obtained by killing Shulker
 
- 
+![IMG_20250103_164317](https://github.com/user-attachments/assets/3c7b77f0-1a15-428c-aa2e-91f09853089e)
 
 ◆ Forbidden Fruit, Immunes to Hunger
 Can be obtained by killing Husk
 
  
+![IMG_20250103_164356](https://github.com/user-attachments/assets/e7496f6d-5d91-45c6-927e-ec2330a57f6e)
 
 ◆ Vitamins, Immunes to Weakness & Mining Fatigue
 Can be obtained by killing Elder Guardian
-
+ 
  
 
 ◆ Medicated Bandage, Immunes to Wither & Poison
@@ -179,7 +186,7 @@ It's craftable in Tinkerer's Workshop by combining Fast Clock & Chorus Heart
 ◆ Ankh Charm, Immunes to Most Debuffs
 It's craftable in Tinkerer's Workshop
 
-
+![356850284-2aef8fe8-7f33-4484-b76c-43452e23c92e](https://github.com/user-attachments/assets/2052408d-c54a-43b4-85b4-768790efb78b)
 
 ◆ Discount Card, Decreases villager trading price
 Can be obtained by killing Pillager/Raiders during Raid Event
