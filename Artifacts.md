@@ -177,12 +177,13 @@ Can be obtained by killing Elder Guardian
 ◆ Medicated Bandage, Immunes to Wither & Poison
 It's craftable in Tinkerer's Workshop by combining Adhesive Bandage & Bezoar
 
- 
+![IMG_20250103_181550](https://github.com/user-attachments/assets/e925e9a7-f9f4-438d-94e4-c1fba9639219)
 
 ◆ Chorus Clock, Immunes to Slowness & Levitation
 It's craftable in Tinkerer's Workshop by combining Fast Clock & Chorus Heart
 
  
+![IMG_20250103_184504](https://github.com/user-attachments/assets/e3eeed11-1544-4ebd-ad37-ccbc9f0b593c)
 
 ◆ Ankh Charm, Immunes to Most Debuffs
 It's craftable in Tinkerer's Workshop
