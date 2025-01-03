@@ -322,5 +322,5 @@ Gem of Fire Resistance
 • Combine the Golden Ring with the Gems to make the Beacon Rings!
 
 • Beacon Rings has the same equipping technique as the Terraria Trinkets
- ![Helm](https://github.com/user-attachments/assets/49e12c3c-0d51-4037-9c12-86255014ede1)
+ 
 ***
