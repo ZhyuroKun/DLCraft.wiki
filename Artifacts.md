@@ -87,7 +87,7 @@ It's craftable in Tinkerer's Workshop by combining Lucky Horseshoe & Obsidian Sk
 ◆ Band of Regeneration, Increases the wearer health
 Can be found in Dungeon/Mineshaft 
 
-![IMG_20250103_182057](https://github.com/user-attachments/assets/55866b4c-9d84-47aa-b032-6af330c12b72)
+![IMG_20250103_203509](https://github.com/user-attachments/assets/f23b9483-05eb-45b5-91eb-00e9778fd32a)
 
 ◆ Ancient Chisel, Increases mining speed
 Can be found in Desert Temple
