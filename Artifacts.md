@@ -15,8 +15,7 @@ Can be obtained as loot in Dungeon/Mineshaft/Ancient, by killing Warden & It's c
 Can be obtained as loot in Underwater Ruins/by killing Shark/Whale from Azureculture
 
  
-![IMG_20250103_170532](https://github.com/user-attachments/assets/6c88ddd3-d5ec-4a9f-a588-92dbd0c968f6)
-
+![IMG_20250103_162723](https://github.com/user-attachments/assets/920e9b35-feda-4c2f-a5bf-2e7fc962409c)
 
 ◆ Obsidian Skull, Immunes to Burning
 It's craftable in Tinkerer's Workshop
@@ -27,7 +26,7 @@ It's craftable in Tinkerer's Workshop
 Can be obtained by killing Phantom
 
  
-![IMG_20250103_170604](https://github.com/user-attachments/assets/6d7c53c5-78a4-4c1f-b18a-61bc23eb5d20)
+![IMG_20250103_163404](https://github.com/user-attachments/assets/a73278ae-9a81-4ed5-9468-c097647ab0a8)
 
 ◆ Midnight Skull, Immunes to Burning & Enhances visibility in Darkness
 It's craftable in Tinkerer's Workshop by combining Obsidian Skull & Phantom Eye
@@ -42,26 +41,25 @@ Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop.
 ◆ Anklet of the Wind, Increases movement speed by 40%
 Can be found in Jungle Temple
  
-![IMG_20250103_164107](https://github.com/user-attachments/assets/231949bc-7bae-4063-a70c-f2db0161221e)
+![IMG_20250103_164107](https://github.com/user-attachments/assets/23403e03-be7b-4dfa-ac47-af0f978d55cb)
 
 ◆ Dunerider Boots, Increases movement speed on Sand
 Can be found in Desert Temple
 
-![IMG_20250103_170743](https://github.com/user-attachments/assets/cacda466-bcf6-431f-8ce2-49a2b97d7b38)
+![IMG_20250103_163236](https://github.com/user-attachments/assets/ecf62e44-0edb-4d0f-a08b-fb2b1db16d40)
 
 ◆ Ice Skates, Increases movement speed on Ice
 Can be found in Igloo
 
-![IMG_20250103_170804](https://github.com/user-attachments/assets/4973fa77-883d-4acb-bf2d-840cbafb6b7d)
+![IMG_20250103_163502](https://github.com/user-attachments/assets/63a0cb81-5ccb-4e74-b0e5-73470f696dc4)
 
 ◆ Flipper, Increases swimming speed
 Can be found in Underwater Ruins
   
-![IMG_20250103_170753](https://github.com/user-attachments/assets/d71e78f2-970a-435e-aa82-bd6b3931d912)
+![IMG_20250103_163309](https://github.com/user-attachments/assets/12a99668-de08-47b1-a9ca-77fd5dac0769)
 
 ◆ Frog Leg, Increases jump height
 Can be obtained by Fishing
-
 ![IMG_20250103_163957](https://github.com/user-attachments/assets/d0ebc9bf-f492-4482-85a0-431b9dc04e2d)
 
  
@@ -73,7 +71,7 @@ It's craftable in Tinkerer's Workshop by combining Flipper & Frog Leg
 ◆ Flower Boots, Grows flower on Grass
 Can be found in Jungle Temple
 
-![IMG_20250103_164132](https://github.com/user-attachments/assets/03a00b32-d4fa-4496-8615-3c24ab9bac73)
+![IMG_20250103_164132](https://github.com/user-attachments/assets/96183844-f171-4ad2-8ddd-3e587b9a89a2)
 
 ◆ Lucky Horseshoe, Increases jump height
 Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
@@ -92,27 +90,26 @@ Can be found in Dungeon/Mineshaft
 ◆ Ancient Chisel, Increases mining speed
 Can be found in Desert Temple
 
-![IMG_20250103_170727](https://github.com/user-attachments/assets/17ddd941-055f-4c19-861a-a7bd2532271b)
+![IMG_20250103_163112](https://github.com/user-attachments/assets/92a56c2c-abf6-473a-9d69-102dfd5f2c75)
 
-◆ Feral Claws, Increases melee damage.
-Can be found in Jungle Temple
+◆ Feral Claws, Increases melee damage
 
-![IMG_20250103_162937](https://github.com/user-attachments/assets/8a304db3-5808-4e75-a72c-75654a7840c6)
+Can be found in Jungle Temple![IMG_20250103_162937](https://github.com/user-attachments/assets/8a304db3-5808-4e75-a72c-75654a7840c6)
 
 ◆ Handwarmer, +1 Cooling (Only works if playing with Tough As Bedrock)
 Can be found in Igloo
 
-![IMG_20250103_170702](https://github.com/user-attachments/assets/90d3938b-61fc-44b7-b11a-4692976b0e55)
+![IMG_20250103_162910](https://github.com/user-attachments/assets/99e8b732-10a2-46be-a7f1-75228fedc159)
 
 ◆ Shackle, Reduces incoming damage
 Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
 
-![terraria-trinkets-be_6 (1)](https://github.com/user-attachments/assets/d124d0e6-11d9-4e5a-be20-3e48b1ca6c3d)
+![terraria-trinkets-be_10](https://github.com/user-attachments/assets/0336b51c-f214-4f27-b671-6279d021ef98)
 
 ◆ Treasure Magnet, Increases item pickup range
 Can be found in Ancient City
 
-![IMG_20250103_170635](https://github.com/user-attachments/assets/859ff011-9789-4d11-abd1-d1f5820b5069)
+![IMG_20250103_162829](https://github.com/user-attachments/assets/8dc33ada-9b6d-42d6-a2da-76a9103d67ef)
 
 ◆ Valentine Ring, Increases the wearer health & Increases jump height
 Can be obtained by trading with Wandering Trader
@@ -128,6 +125,7 @@ Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
 It's craftable in Tinkerer's Workshop by combining Shiny Red Balloon & Lucky Horseshoe
 
  
+
 ◆ Obsidian Horseshoe Balloon, Slows falling, Increases jump height & Immunes to Burning
 It's craftable in Tinkerer's Workshop by combining Shiny Red Balloon & Obsidian Horseshoe / Lucky Horseshoe Balloon & Obsidian Skull
 
@@ -135,6 +133,7 @@ It's craftable in Tinkerer's Workshop by combining Shiny Red Balloon & Obsidian 
 ◆ Jellyfish Necklace, Improves underwater vision
 Can be obtained as loot in Underwater Ruins/by killing Jellyfish from Advanced Fishing/Azureculture
 
+ 
 
 ◆ Magiluminescence, Increases movement speed by 60%
 It's craftable in Tinkerer's Workshop
@@ -164,12 +163,13 @@ Can be obtained by killing Shulker
 ◆ Forbidden Fruit, Immunes to Hunger
 Can be obtained by killing Husk
 
+ 
 ![IMG_20250103_164356](https://github.com/user-attachments/assets/e7496f6d-5d91-45c6-927e-ec2330a57f6e)
 
 ◆ Vitamins, Immunes to Weakness & Mining Fatigue
 Can be obtained by killing Elder Guardian
  
-![IMG_20250103_164425](https://github.com/user-attachments/assets/e215f070-1712-4e58-a2ff-e25904e7d8ac)
+ 
 
 ◆ Medicated Bandage, Immunes to Wither & Poison
 It's craftable in Tinkerer's Workshop by combining Adhesive Bandage & Bezoar
