@@ -56,7 +56,7 @@ Can be found in Igloo
 ◆ Flipper, Increases swimming speed
 Can be found in Underwater Ruins
   
-![IMG_20250103_163309](https://github.com/user-attachments/assets/12a99668-de08-47b1-a9ca-77fd5dac0769)
+             ![IMG_20250103_163309](https://github.com/user-attachments/assets/12a99668-de08-47b1-a9ca-77fd5dac0769)
 
 ◆ Frog Leg, Increases jump height
 Can be obtained by Fishing
