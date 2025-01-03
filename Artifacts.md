@@ -92,7 +92,7 @@ Can be found in Dungeon/Mineshaft
 ◆ Ancient Chisel, Increases mining speed
 Can be found in Desert Temple
 
-![IMG_20250103_163112](https://github.com/user-attachments/assets/92a56c2c-abf6-473a-9d69-102dfd5f2c75)
+![IMG_20250103_202234](https://github.com/user-attachments/assets/10dc1ca6-2eee-426c-a47d-e1e4f0f821ee)
 
 ◆ Feral Claws, Increases melee damage
 
