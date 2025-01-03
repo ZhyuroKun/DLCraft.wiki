@@ -319,29 +319,8 @@ Gem of Resistance | Gem of Speed
 Gem of Fire Resistance
 
 
- 
-
 • Combine the Golden Ring with the Gems to make the Beacon Rings!
 
 • Beacon Rings has the same equipping technique as the Terraria Trinkets
- 
-
-**◆ Potion Rings:**
-
-This adds Rings that grants the effects of Potions. Effects doesn't stack!
- 
-![terraria-trinkets-be_2](https://github.com/user-attachments/assets/49e12c3c-0d51-4037-9c12-86255014ede1)
- 
-[Fire Resistance, Haste, Invisibility, Jump Boost, Night Vision, Regeneration, Resistance, Speed, Strength & Water Breathing]
-
-
-• Recipes:
-
-![terraria-trinkets-be_4](https://github.com/user-attachments/assets/96c32daf-d5f7-4560-819e-f21ba737b8ef)
-
-• Hold it in your main hand/off hand to activate it!
- 
-
-• `Add 2 Nether Stars to enchant it into the Enchanted version`
-This version grants the second level of potion effect & put them inside your inventory to activate them
-
+ ![Helm](https://github.com/user-attachments/assets/49e12c3c-0d51-4037-9c12-86255014ede1)
+***
