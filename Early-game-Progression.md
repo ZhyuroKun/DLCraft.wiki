@@ -1,6 +1,6 @@
 ## Classes
 
-When you load into the game, you will have the option to select a class. `DO NOT CLOSE THE SELECTION SCREEN.` If you close the class selection screen, it can not be reopened until death. See the [Classes ](https://github.com/ZhyuroKun/DLCraft/wiki/Classes) page on the wiki for more information.
+When you load into the game, you will have the option to select a class. `DO NOT CLOSE THE SELECTION SCREEN.` If you close the class selection screen, it can not be reopened until death. See the [Classes ](https://github.com/ZhyuroKun/DLCraft/wiki/Classes)  page on the wiki for more information.
 
 ## Getting a Good Spawn
 
