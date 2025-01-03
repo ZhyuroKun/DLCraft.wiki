@@ -1,7 +1,7 @@
 ### Early Game
 
 ## Classes
-When you load into the game, you will have the option to select a class. According to a poll, most people claim the "Knight" class to be the strongest. DO NOT CLOSE THE SELECTION SCREEN. If you close the class selection screen, it can not be reopened until death. See the "classes" page on the wiki for more information.
+When you load into the game, you will have the option to select a class. DO NOT CLOSE THE SELECTION SCREEN. If you close the class selection screen, it can not be reopened until death. See the "classes" page on the wiki for more information.
 
 ## Getting a Good Spawn
 Sometimes you spawn in a bad spawn. Luckily (or unluckily) for you, whenever you die without a bed having your spawn point set elsewhere, you respawn somewhere random. Unless you are playing in hardcore, i recommend dying until you end up with a spawn near a village.
