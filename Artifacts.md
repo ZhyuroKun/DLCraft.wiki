@@ -241,7 +241,8 @@ Obtain it by trading with Cleric in Master Level
  ![357050517-39225dc2-ce3b-4ed1-8e78-40b7e89a264c](https://github.com/user-attachments/assets/e0ff17fc-5005-474d-b014-56fc279be912)
 
 
-"Extra"
+**"Extra"**
+
 ◆ Forbidden Fruit, Chorus Heart, Chorus Clock, Lucky Horsehoe Balloon, Phantom Eye & Midnight Skull are Extra Trinkets that didin't come from Terraria
 
 I made them to complete the... Trinkets Lore
@@ -252,6 +253,12 @@ I made them to complete the... Trinkets Lore
 
 It's a Weak Tool but Able to breaks Any Types of block
 
+![357051461-a8534545-8fa6-41a5-b275-ad46e2c37e3a](https://github.com/user-attachments/assets/5be52e6c-a832-42d4-b957-6302b6a89d41)
+
+**Upgrade:** 
+
+![357051453-f1363858-76c7-42e2-bab3-639182b8fb06](https://github.com/user-attachments/assets/02c7c878-007c-4a98-bcd3-9afb0ea20eb9)
+
  
 
 ◆ Whoppie Cushion:
@@ -259,6 +266,14 @@ It's a Weak Tool but Able to breaks Any Types of block
 *FART*
 
  
+
+◆ Extractinator:
+
+Used for turning the Sparkling Dust into treasures
+Obtained by trading with Cleric - Master
+
+![357049866-1a4c02eb-60d6-468e-bdbb-841f0a717ad9](https://github.com/user-attachments/assets/e33536f8-e09f-4983-b72f-7ee1d84c5651)
+
 
 ◆ Sparkling Dust:
 
@@ -270,13 +285,8 @@ If you have unused trinket, cut it on stonecutter into this item. The amount dep
 
 **Amount:**
 
-
-◆ Extractinator:
-
-Used for turning the Sparkling Dust into treasures
-Obtained by trading with Cleric - Master
-
-![357049866-1a4c02eb-60d6-468e-bdbb-841f0a717ad9](https://github.com/user-attachments/assets/e33536f8-e09f-4983-b72f-7ee1d84c5651)
+![IMG_20250103_154331](https://github.com/user-attachments/assets/d5c8dc3b-4b3e-4bdf-aa8a-d9e7ba8938eb)
+![IMG_20250103_154224](https://github.com/user-attachments/assets/2f693d3a-ede2-468e-9766-09acb83b94db)
 
 
 ## ◆ Rings:
