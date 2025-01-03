@@ -334,6 +334,6 @@ This adds Rings that grants the effects of Potions. Effects doesn't stack!
 • Hold it in your main hand/off hand to activate it!
  
 
-• Add 2 Nether Stars to enchant it into the Enchanted version
+• `Add 2 Nether Stars to enchant it into the Enchanted version`
 This version grants the second level of potion effect & put them inside your inventory to activate them
 
