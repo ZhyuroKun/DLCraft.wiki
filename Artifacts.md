@@ -14,8 +14,7 @@ Can be obtained as loot in Dungeon/Mineshaft/Ancient, by killing Warden & It's c
 ◆ Bonnet, Allows to Breath underwater
 Can be obtained as loot in Underwater Ruins/by killing Shark/Whale from Azureculture
 
- 
-![IMG_20250103_170532](https://github.com/user-attachments/assets/41118bad-810e-4f19-9ebe-2793e57798dd)
+![IMG_20250103_201156](https://github.com/user-attachments/assets/402fd0bc-b37b-479b-8d98-9609d46075ee)
 
 ◆ Obsidian Skull, Immunes to Burning
 It's craftable in Tinkerer's Workshop
