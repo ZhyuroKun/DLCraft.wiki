@@ -11,7 +11,7 @@ Sometimes you spawn in a bad spawn. Luckily (or unluckily) for you, whenever you
 
 You can now longer get wood normally. Instead, you must follow these steps:
 
-`Method One: Flint Tier`
+**Method One: Flint Tier**
 
 * Find gravel and obtain flint.
 * Interact with the flint on the top of a stone block for a chance to get a flint shard (you need at least 2).
@@ -25,7 +25,7 @@ You can now longer get wood normally. Instead, you must follow these steps:
 * Place the stripped wood on the chopping block and interact with it using the flint axe to obtain planks.
 * (optional) Place planks on the chopping block and interact with it using an axe to obtain sticks.
 
-`Method Two: Break DLCraft's Progression`
+**Method Two: Break DLCraft's Progression**
 
 * Pick up sticks (you need atleast 2)
 * Pick up stones (you need atleast 12)
