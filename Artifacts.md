@@ -24,7 +24,7 @@ It's craftable in Tinkerer's Workshop
 ◆ Phantom Eye, Enhances visibility in Darkness
 Can be obtained by killing Phantom
 
-![IMG_20250103_170604](https://github.com/user-attachments/assets/b24d2486-e7dc-48d2-989f-18f90ff58426)
+![IMG_20250103_201534](https://github.com/user-attachments/assets/172bcbc9-72aa-4911-a581-9a4e1bd75bb5)
 
 ◆ Midnight Skull, Immunes to Burning & Enhances visibility in Darkness
 It's craftable in Tinkerer's Workshop by combining Obsidian Skull & Phantom Eye
@@ -40,22 +40,22 @@ Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop.
 ◆ Anklet of the Wind, Increases movement speed by 40%
 Can be found in Jungle Temple
  
-![IMG_20250103_164107](https://github.com/user-attachments/assets/23403e03-be7b-4dfa-ac47-af0f978d55cb)
+![IMG_20250103_201807](https://github.com/user-attachments/assets/0a0bf315-24b4-4c3a-a95d-b21efbca4302)
 
 ◆ Dunerider Boots, Increases movement speed on Sand
 Can be found in Desert Temple
 
-![IMG_20250103_163236](https://github.com/user-attachments/assets/ecf62e44-0edb-4d0f-a08b-fb2b1db16d40)
+![IMG_20250103_202153](https://github.com/user-attachments/assets/fe5d8e06-689e-42e0-a9ea-c63b4d79d353)
 
 ◆ Ice Skates, Increases movement speed on Ice
 Can be found in Igloo
 
-![IMG_20250103_163502](https://github.com/user-attachments/assets/63a0cb81-5ccb-4e74-b0e5-73470f696dc4)
+![IMG_20250103_202011](https://github.com/user-attachments/assets/379bf806-f6d5-4333-8034-0cd5fbaaf2cb)
 
 ◆ Flipper, Increases swimming speed
 Can be found in Underwater Ruins
   
-![IMG_20250103_163309](https://github.com/user-attachments/assets/12a99668-de08-47b1-a9ca-77fd5dac0769)
+![IMG_20250103_201725](https://github.com/user-attachments/assets/b7efa263-1c88-47ac-bd0a-8287cd65ce5c)
 
 ◆ Frog Leg, Increases jump height
 Can be obtained by Fishing
@@ -72,7 +72,7 @@ It's craftable in Tinkerer's Workshop by combining Flipper & Frog Leg
 ◆ Flower Boots, Grows flower on Grass
 Can be found in Jungle Temple
 
-![IMG_20250103_164132](https://github.com/user-attachments/assets/96183844-f171-4ad2-8ddd-3e587b9a89a2)
+![IMG_20250103_202043](https://github.com/user-attachments/assets/ace823c4-c377-4e32-9051-a92002b66d1a)
 
 ◆ Lucky Horseshoe, Increases jump height
 Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
@@ -96,12 +96,14 @@ Can be found in Desert Temple
 
 ◆ Feral Claws, Increases melee damage
 
-Can be found in Jungle Temple![IMG_20250103_162937](https://github.com/user-attachments/assets/8a304db3-5808-4e75-a72c-75654a7840c6)
+Can be found in Jungle Temple
+
+![IMG_20250103_202329](https://github.com/user-attachments/assets/92fd8e10-dd50-4bb6-93d3-151cf9571ca7)
 
 ◆ Handwarmer, +1 Cooling (Only works if playing with Tough As Bedrock)
 Can be found in Igloo
 
-![IMG_20250103_162910](https://github.com/user-attachments/assets/99e8b732-10a2-46be-a7f1-75228fedc159)
+![IMG_20250103_202421](https://github.com/user-attachments/assets/7ba2e3d4-3b8c-4242-8c0d-0be61679e971)
 
 ◆ Shackle, Reduces incoming damage
 Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
@@ -111,7 +113,7 @@ Can be found in Dungeon/Mineshaft & It's craftable in Tinkerer's Workshop
 ◆ Treasure Magnet, Increases item pickup range
 Can be found in Ancient City
 
-![IMG_20250103_162829](https://github.com/user-attachments/assets/8dc33ada-9b6d-42d6-a2da-76a9103d67ef)
+![IMG_20250103_202459](https://github.com/user-attachments/assets/5e4fa920-57d1-4400-a248-8f22040fb399)
 
 ◆ Valentine Ring, Increases the wearer health & Increases jump height
 Can be obtained by trading with Wandering Trader
@@ -136,7 +138,6 @@ It's craftable in Tinkerer's Workshop by combining Shiny Red Balloon & Obsidian 
 ◆ Jellyfish Necklace, Improves underwater vision
 Can be obtained as loot in Underwater Ruins/by killing Jellyfish from Advanced Fishing/Azureculture
 
- 
 ![IMG_20250103_163550](https://github.com/user-attachments/assets/bde6e563-09e5-4007-9f7d-eae6c5a6862c)
 
 ◆ Magiluminescence, Increases movement speed by 60%
@@ -153,7 +154,7 @@ Can be obtained by killing Cave Spider
 ◆ Adhesive Bandage, Immunes to Wither
 Can be obtained by killing Wither Skeleton
 
-![IMG_20250103_183329](https://github.com/user-attachments/assets/10febbd8-b6c2-4ac7-ab9f-8c9e6e6b137d)
+![IMG_20250103_202546](https://github.com/user-attachments/assets/ec07e8b7-ce85-4c20-8264-7245af1ee52f)
 
 ◆ Fast Clock, Immunes to Slowness
 Can be obtained by killing Stray
