@@ -23,9 +23,7 @@ It's craftable in Tinkerer's Workshop
 
 ◆ Phantom Eye, Enhances visibility in Darkness
 Can be obtained by killing Phantom
-
- 
-![IMG_20250103_163404](https://github.com/user-attachments/assets/a73278ae-9a81-4ed5-9468-c097647ab0a8)
+![IMG_20250103_170604](https://github.com/user-attachments/assets/b24d2486-e7dc-48d2-989f-18f90ff58426)
 
 ◆ Midnight Skull, Immunes to Burning & Enhances visibility in Darkness
 It's craftable in Tinkerer's Workshop by combining Obsidian Skull & Phantom Eye
