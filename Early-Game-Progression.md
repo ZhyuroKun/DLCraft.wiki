@@ -19,16 +19,9 @@ You can now longer get wood normally. Instead, you must follow these steps:
 * Interact with the flint on the top of a stone block for a chance to get a flint shard (you need at least 2).
 * Pick up a stick off the ground or obtain it from tree leaves (you need at least 4).
 * Craft a Flint Knife with 1 stick and 1 flint shard.
-
-![image](https://github.com/user-attachments/assets/9f6e1be0-8943-4f67-bd84-5fc2c5266a28)
-
 * Cut grass with the Flint Knife for a chance to get Plant Fiber (You need at least 3)
 * Craft 1 plant string with 3 plant fiber.
 * Craft 1 flint axe with 1 flint shard, 1 stick and 1 plant fiber.
-
-![image](https://github.com/user-attachments/assets/fd4b18d5-127c-40f3-9e69-2107b47aa8f8)
-
-
 * Chop down 1 piece of wood and craft it into a chopping block.
 * Obtain stripped wood.
 * Place the stripped wood on the chopping block and interact with it using the flint axe to obtain planks.
