@@ -22,9 +22,9 @@ Jellyfish: Obtained by fishing in the ocean, used for Potion of Poison.
 
 * Potion of Blindness (Blindness 0:15): Brew a ink sac with an Awkward Potion.
 * Potion of Hunger (Hunger 0:30): Brew rotten flesh with an Awkward Potion.
-* Potion of Levitation (0:15): Brew a fermented spider eye with a Slow Falling Potion.
-* Potion of Mining Fatigue (0:30): Brew a fermented spider eye with a Potion of Haste.
+* Potion of Levitation (Levitation 0:15): Brew a fermented spider eye with a Slow Falling Potion.
+* Potion of Mining Fatigue (Mining Fatigue 0:30): Brew a fermented spider eye with a Potion of Haste.
 * Potion of Poison (Poison 0:45): Brew a jellyfish with an awkward potion. Alternatively, brew a poisonous potato with a Long Mundane Potion.
 * Dispel Potion (Removes all positive effects): Brew a fermented spider eye with a Milky Potion.
 * Ender Warp Potion (Randomly teleports you a few times): Brew chorus fruit with an Awkward Potion.
-* Potion of Decay (Wither II (0:40): Brew a fermented spider eye with a Potion of Regeneration.
+* Potion of Decay (Wither II 0:40): Brew a fermented spider eye with a Potion of Regeneration.
