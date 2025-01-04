@@ -242,7 +242,7 @@ If you do it, the previous trinket will be Deactivated regardless the mode [Swit
 
 **Tinkerer's Workshop**
 
-![IMG_20250104_171212](https://github.com/user-attachments/assets/5eea26c3-187d-43f3-97ae-9ff730003afb)
+![terraria-trinkets-be-magical-accessories_2](https://github.com/user-attachments/assets/70116bf9-eaaa-461a-b251-d008648a5f25)
 
 The Function is to Craft the Craftable Trinkets...
 
