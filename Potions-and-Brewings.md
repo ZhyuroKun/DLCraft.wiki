@@ -1,7 +1,9 @@
 ## New Potion Materials
 
 Silverfish Powder: Obtained by killing silverfish, used for Potion of Haste.
+
 Leech: Obtained by fishing in a swamp, used for Potion of Healing.
+
 Jellyfish: Obtained by fishing in the ocean, used for Potion of Poison.
 
 ## Positive Brewing Recipes
