@@ -103,13 +103,6 @@
 * Attack Delay: 2 Seconds
 * It's attack does Sweep Attack which deals 100% of it's base damage
 
-**Poison-Tipped Weapons:**
-
-Sword & Katana can be tipped with Poison potion, it's attack will inflict Poison 0:08. The poison-inflicting attack will last for 32 attacks
-
-How to tip Poison on the weapons:
-
-![357261845-5bafd81c-1f95-4d5d-ac8c-7640eae84b5b](https://github.com/user-attachments/assets/35252075-6bc6-4d27-a6cd-a2c44b1e5289)
 
 
 ## Lost weaponry:
