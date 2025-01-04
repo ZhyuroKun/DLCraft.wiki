@@ -1,6 +1,12 @@
 ## Better weaponry:
+ 
+* With the exception of Club all the weapons featured below are categorised in the mentioned tire:
+
+`Wood, stone, copper, iron, silver, diamond, argnet. `
 
 **Club:**
+
+![354198493-db092c80-3916-482a-89cb-6c568c38e408](https://github.com/user-attachments/assets/e80f495e-6dc6-45be-9504-8c53198cd161)
 
 * Damage: +4
 * Durability: 45
@@ -9,20 +15,28 @@
 
 **Dagger:**
 
-Lower damage & Half the durability of it's sword counterpart
+![354198576-3a811caa-f471-45a1-a3f5-0674d35511b5 (1)](https://github.com/user-attachments/assets/60096b3a-62b5-44e4-a74e-c328bab2bfab)
+
+* Lower damage & Half the durability of it's sword counterpart
 
 **Nunchaku:**
 
-Same damage & durability as it's sword counterpart
-25% chance to increase the damage of the next attack by +3 on hit
+![354198635-c003c3b5-7200-45e0-9a3b-5ffb596bbb93](https://github.com/user-attachments/assets/404ee639-eccc-4930-b261-98519e85fa7b)
+
+* Same damage & durability as it's sword counterpart
+* 25% chance to increase the damage of the next attack by +3 on hit
 
 **Battle Axe:**
 
-Double the damage & durability of it's axe counterpart
-Attack Delay: 2 Seconds
-25% chance to delay enemy's attack for 3 Seconds
+![354198682-ecca8566-bbd1-4dbc-9349-09c2d8c5f219](https://github.com/user-attachments/assets/6df3ce0b-fc7e-4d02-a0d2-53da6cafc8a3)
+
+* Double the damage & durability of it's axe counterpart
+* Attack Delay: 2 Seconds
+* 25% chance to delay enemy's attack for 3 Seconds
 
 **Battle Hammer:**
+
+![354198726-b316b736-fe1d-4ff9-8bc6-d73cbab6233e](https://github.com/user-attachments/assets/2d4bce74-b201-461f-8590-0d348e67bfc3)
 
 * High damage & durability
 * Attack Delay: 2 Seconds
@@ -33,36 +47,49 @@ Attack Delay: 2 Seconds
 
 **Longsword:**
 
+![354198782-d35da450-1a63-45a2-a191-5fbf9e1bdb88](https://github.com/user-attachments/assets/521f8b03-4a82-4bde-9fee-ec32942b7b72)
+
 * Higher damage & durability than it's sword counterpart
 * Attack Delay: 1 Second
 * It's attack does Sweep Attack which deals 25% of it's base damage
 
 **Katana:**
 
+![354198817-5d9a547b-6c40-49cf-952d-1abffc94b692](https://github.com/user-attachments/assets/9f666ac1-d0bb-4377-9707-dc484925938a)
+
 * Same durability but Higher damage than it's sword counterpart
 * Attack Delay: 1 Second
-* Enchantable with Education, Fling & Vampirism
 
 **Rapier:**
+
+![354198878-da8c9866-6d26-4601-9537-b00c7d0c8f04](https://github.com/user-attachments/assets/7ac6258b-9e3d-49ee-8b00-a6439ca6afd6)
 
 * Same durability but Lower damage than it's sword counterpart
 * Holding the weapon reduces incoming damage by 20%
 
 **Sabre:**
 
+![354198909-4ca5b431-03f9-4df0-9bcc-7b3d4a4e55b8](https://github.com/user-attachments/assets/f9f23405-f17e-4637-bbe4-67cbce1a9da4)
+
 * Same durability but Lower damage than it's sword counterpart
 * It's attack does Sweep Attack which deals 25% of it's base damage
 
 **Pole:**
 
+![354876834-14fd0296-e9ed-43f5-90dc-c850e5689bb1](https://github.com/user-attachments/assets/7b9a7b1f-b0b3-43c5-8fd2-1b1a31dfeafd)
+
  `Used for crafting the Bo, Fauchard & Claymore`
 
 **Bo:**
+
+![354198989-ddea27bd-8917-49c3-8ada-4ee604854005](https://github.com/user-attachments/assets/7c7ad31b-5cd7-45f6-9916-f29e0f824a0e)
 
 * Same durability but Lower damage than it's sword counterpart
 * It's attack does Sweep Attack which deals 50% of it's base damage
 
 **Glaive:**
+
+![354199030-fe535185-0b7b-487c-bd2d-41e0764a222e](https://github.com/user-attachments/assets/f55e6819-b4ba-4718-a99e-daa8786d5d28)
 
 * Same damage & durability as it's sword counterpart
 * Attack Delay: 1 Second
@@ -70,15 +97,14 @@ Attack Delay: 2 Seconds
 
 **Claymore:**
 
+![354199069-2ab4c730-cb46-44e8-9094-0e747533d9fe](https://github.com/user-attachments/assets/857f430b-d1e5-4d78-8d13-e109eaa8b12c)
+
 * High damage & durability
 * Attack Delay: 2 Seconds
 * It's attack does Sweep Attack which deals 100% of it's base damage
 
 
-
-
-
-## New tier:
+## Extra tier:
 Copper:
 Argnet:
 Silver:
@@ -91,7 +117,7 @@ Silver:
 
  Orc:
 
-## special equipments & features:
+## Extra features:
 
 Explosive Charge:
 
