@@ -13,6 +13,7 @@ Jellyfish: Obtained by fishing in the ocean, used for Potion of Poison.
 * Potion of Instant Health: Brew a leech with an Awkward Potion.
 * Milky Potion (Removes all effects and fills some hunger): Milk a cow but rather than a bucket, use a glass bottle.
 * Cure Potion (Removes all negative effects): Brew a golden apple with a Milky Potion.
+* Flavored Cake (Fire Resistance, Haste, Jump Boost, Night Vision, Regeneration, Resistance, Slow Falling, Speed, Strength or Water Breathing) Brewed the same way as the normal potion, but replacing the awkward potion or other that goes in that slot with cake.
 
 
 ## Negative Brewing Recipes
@@ -21,6 +22,7 @@ Jellyfish: Obtained by fishing in the ocean, used for Potion of Poison.
 * Potion of Hunger (Hunger 0:30): Brew rotten flesh with an Awkward Potion.
 * Potion of Levitation (0:15): Brew a fermented spider eye with a Slow Falling Potion.
 * Potion of Mining Fatigue (0:30): Brew a fermented spider eye with a Potion of Haste.
-* Potion of Poison (0:45): Brew a jellyfish with an awkward potion.
+* Potion of Poison (Poison 0:45): Brew a jellyfish with an awkward potion. Alternatively, brew a poisonous potato with a Long Mundane Potion.
 * Dispel Potion (Removes all positive effects): Brew a fermented spider eye with a Milky Potion.
 * Ender Warp Potion (Randomly teleports you a few times): Brew chorus fruit with an Awkward Potion.
+* Potion of Decay (Wither II (0:40): Brew a fermented spider eye with a Potion of Regeneration.
