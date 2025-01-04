@@ -1,10 +1,10 @@
 ## Better weaponry:
 
 
-## Spry conquest:
+## New tier:
 
 
-## Forgotten legend's:
+## special equipments:
 
 
 ## Lost weaponry:
