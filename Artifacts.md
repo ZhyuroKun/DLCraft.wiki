@@ -242,6 +242,8 @@ If you do it, the previous trinket will be Deactivated regardless the mode [Swit
 
 **Tinkerer's Workshop**
 
+![IMG_20250104_171212](https://github.com/user-attachments/assets/5eea26c3-187d-43f3-97ae-9ff730003afb)
+
 The Function is to Craft the Craftable Trinkets...
 
 Obtain it by trading with Cleric in Master Level
@@ -269,6 +271,8 @@ It's a Weak Tool but Able to breaks Any Types of block
 *FART*
 
 ◆ Extractinator:
+
+![terraria-trinkets-be_14](https://github.com/user-attachments/assets/e404621f-d944-4ba0-b983-58e4a0a180cb)
 
 Used for turning the Sparkling Dust into treasures
 Obtained by trading with Cleric - Master
