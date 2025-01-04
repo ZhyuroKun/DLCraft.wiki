@@ -270,21 +270,39 @@ This pickaxe gives experiences when breaking ores!
 
 ## Special weapons tier:
 
- Drake:
+Drake bone:
 
- Knight:
+![spry-conquest-draconic-update_27](https://github.com/user-attachments/assets/87533d51-5ba7-4456-9b8b-a2e58c2af229)
 
- Orc:
+Uses - Creating Armor and Weapons
+
+Description - Upon killing a Drake, it will drop Drake Bones and Drake Bone Shards. If you combine two Drake Bone Shards you can make a single Drake Bone. From there, you can can use the Drake Bones to create powerful armor and a devastating greatsword.
+
+Knight:
+
+Orc:
  
 Copper:
 
 Neptunium:
 
-Argnet:
+Argent:
+
+![spry-conquest-draconic-update_26 (1)](https://github.com/user-attachments/assets/c11e692a-4dc5-458f-9037-7bb315fc41d6)
+
+Uses - Creating Armor and Weapons
+
+Description - When the ore is mined, it drops raw argent. When smelted, the raw argent forms into an argent ingot. From there, you can craft them into some fairly powerful equipment.
 
 Silver:
 
-Mythiril:
+Mithril:
+
+![spry-conquest-draconic-update_28](https://github.com/user-attachments/assets/7ac0a074-2792-4830-b128-aefd5dd0c1f4)
+
+Uses - Creating Armor and Weapons
+
+Description - When the ore is mined, it drops a few raw nuggets. When smelted, the raw nuggets turn into mithril nuggets. From there, you can craft them into ingots so you can create equipment more powerful than diamond.
 
 Ravan:
 
