@@ -149,7 +149,6 @@ This item can be used for 3 things!
 * Knocks mobs away
 * Movements Boost [e.g Jump Boost]
 * Elytra Boost
-
 * Cooldown: 5 Seconds
 * Durability: 128
 * Repairable with Fire Charge
@@ -285,23 +284,35 @@ Silver:
 
 ## Extra features:
 
-Explosive Charge:
+**New recipes:**
+
+* Craftable Chainmail:
+
+![ccawcp_2](https://github.com/user-attachments/assets/5dc02b0d-4ea3-4290-aba8-dd12ec9818a4)
+
+* Explosive Charge:
+
+![354877233-847d7ba5-1410-4a70-820c-db9feb899ed2](https://github.com/user-attachments/assets/6052d04d-b217-4fbb-98bd-466af431af2f)
 
 Used for crafting the TNT & Dynamite
 
 Can also be found in Buried Treasure & Shipwreck
 
-Dynamite:
+* Dynamite:
+
+![354877149-807bb09f-e56d-461c-8e20-7726a3105509](https://github.com/user-attachments/assets/74737628-ff0e-4564-ab76-fe1a10b7d8ee)
 
 Weaker than TNT, but it's the throwable version of it
 
-Rewritten Recipes:
-Crossbow Recipe:
+**Rewritten Recipes:**
 
+* Crossbow Recipe:
 
-TNT Recipe:
+![IMG_20250104_185950](https://github.com/user-attachments/assets/0fb373db-2d7e-4a32-898d-af457b8a4d3a)
 
+* TNT Recipe:
 
+![IMG_20250104_190004](https://github.com/user-attachments/assets/9f90dc13-ffe0-4e12-a122-a7e0cd2208cb)
 
 
 Work in progress...
