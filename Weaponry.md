@@ -2,7 +2,7 @@
  
 * With the exception of Club all the weapons featured below are categorised in the mentioned tire:
 
-`Wood, stone, copper, iron, silver, diamond, argnet. `
+`Wood, stone, copper, iron, silver, diamond, argnet.netherite`
 
 **Club:**
 
