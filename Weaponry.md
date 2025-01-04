@@ -104,7 +104,168 @@
 * It's attack does Sweep Attack which deals 100% of it's base damage
 
 
+## Lost weaponry:
+
+Introducing the Lost Items!
+`These special items can be found all throughout your world's different structure and occasionally in battle towers.`
+
+**◆ Remnant Pickaxe:**
+
+"Once used by piglins to mine every netherite ores ever existed, leaving the debris behind"
+
+This pickaxe is an upgraded version of golden pickaxe!
+• Increased mining speed [Efficiency makes it insta-mine blocks]
+• Mining level remains the same
+• Increased durability [547]
+• Repairable with Gold Block
+• Can be found in Dungeon, Ruined Portal & Bastion Remnant
+
+ 
+
+**◆ Reinforced Pickaxe:**
+
+"Once used by an ancient race to mine their own cave, in order to build the city"
+
+This pickaxe mines obsidians as fast it was mining stone!
+• Mining level: Same as Iron Pickaxe
+• Durability: 780
+• Repairable with Iron Block
+• Can be found in Dungeon, Abandoned Mineshaft & Ancient City
+
+ 
+**◆ Boostwork Ball:**
+
+"Not a ball of fireworks"
+
+This item can be used for 3 things!
+• Knocks mobs away
+• Movements Boost [e.g Jump Boost]
+• Elytra Boost
+
+• Cooldown: 5 Seconds
+• Durability: 128
+• Repairable with Fire Charge
+• Can be found in Dungeon & End City
+
+**◆ Ancient Pearl:**
+
+"Once was a core of an interdimensioal portal"
+
+This item can be used as reusable ender pearl!
+• Cooldown: 25 Seconds
+• Durability: 128
+• Repairable with Ender Pearl
+• Can be found in Dungeon & Ancient City
+
+**◆ Unholy Dagger:**
+
+"Holy materials but sinful uses"
+
+This dagger regenerates health points on hit!
+• Interact to stab yourself as exchange of stronger regeneration for 5 secs
+• Durability: 125
+• Can be found in Dungeon
+
+ 
+**◆ Fiery Katana:**
+
+"The soul of it's former owner still burns in the blade"
+
+This katana burns the mob on hit!
+• Immune to Burning when held
+• Durability: 251
+• Can be found in Dungeon & Nether Fortress
+
+ 
+**◆ Frost Fauchard:**
+
+"The weapon of the snowy shelter's resident"
+
+This fauchard slows the mob on hit!
+• Immune to Slowness when held
+• Durability: 251
+• Can be found in Dungeon & Igloo
+
+ 
+**◆ Shadow Longsword:**
+
+"Waga nawa-"
+
+This longsword blinds the mob on hit!
+• Immune to Blindness when held
+• Durability: 251
+• Can be found in Dungeon & End City
+
+
+**◆ Sweet Rapier:**
+
+"As sweet as poison"
+
+This rapier poisons the mob on hit!
+• Immune to Poison & Wither when held
+• Durability: 251
+• Can be found in Dungeon & Jungle Temple
+
+ 
+
+**◆ Storm Hammer:**
+
+"Mallet of 300 million volts"
+
+This hammer stuns the mob on hit!
+• Interact to slam the ground & summon lightning on the mobs within 4 blocks range
+• Durability: 502
+• Can be found in Dungeon & End City
+
+ 
+
+**◆ Corros Claymore:**
+
+"Casually ignores armor's damage reduction mechanic"
+
+This claymore has armor-piercing sweep!
+• Durability: 502
+• Can be found in Dungeon & End City
+
+ 
+
+**◆ Blazer Pickaxe:**
+
+"Made of 2 Blaze's pieces"
+
+This pickaxe smelts the ores!
+• Mining level: Same as Iron Pickaxe
+• Durability: 547
+• Repairable with Blaze Rod
+• Can be found in Dungeon & Nether Fortress
+
+ 
+
+**◆ Withered Sword:**
+
+"The true sword owned by wither skeleton"
+
+This sword withers the mob on hit!
+• Immune to Wither when held
+• Durability: 251
+• Repairable with Inspirations BE's Withered Bone
+• Can be found in Dungeon & Nether Fortress
+
+ 
+
+**◆ Echoes Pickaxe:**
+
+"Glows dimly"
+
+This pickaxe gives experiences when breaking ores!
+• Mining level: Same as Iron Pickaxe
+• Durability: 273
+• Repairable with Echo Shard
+• Can be found in Dungeon & Ancient City
+
+
 ## Extra tier:
+
 Copper:
 Argnet:
 Silver:
@@ -133,7 +294,6 @@ Rewritten Recipes:
 Crossbow Recipe:
 
 
-.
 
 TNT Recipe:
 
@@ -142,6 +302,6 @@ Sword & Katana can be tipped with Poison potion, it's attack will inflict Poison
 
 How to tip Poison on the weapons:
 
-## Lost weaponry:
+
 
 Work in progress...
