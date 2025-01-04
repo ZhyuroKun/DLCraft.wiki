@@ -268,19 +268,27 @@ This pickaxe gives experiences when breaking ores!
 * Can be found in Dungeon & Ancient City
 
 
-## Extra tier:
-
-Copper:
-Argnet:
-Silver:
-
-## Special weapons:
+## Special weapons tier:
 
  Drake:
 
  Knight:
 
  Orc:
+ 
+Copper:
+
+Neptunium:
+
+Argnet:
+
+Silver:
+
+Mythiril:
+
+Ravan:
+
+Neckros:
 
 ## Extra features:
 
