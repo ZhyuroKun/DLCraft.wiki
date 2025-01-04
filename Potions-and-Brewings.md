@@ -1,10 +1,9 @@
 ## New Potion Materials
 
-Silverfish Powder: Obtained by killing silverfish, used for Potion of Haste.
-
-Leech: Obtained by fishing in a swamp, used for Potion of Healing.
-
-Jellyfish: Obtained by fishing in the ocean, used for Potion of Poison.
+* Silverfish Powder: Obtained by killing silverfish, used for Potion of Haste.
+* Leech: Obtained by fishing in a swamp, used for Potion of Healing.
+* Jellyfish: Obtained by fishing in the ocean, used for Potion of Poison.
+* Specular Fish: Obtained by fishing, used for Recall Potions.
 
 ## Positive Brewing Recipes
 
@@ -16,6 +15,8 @@ Jellyfish: Obtained by fishing in the ocean, used for Potion of Poison.
 * Milky Potion (Removes all effects and fills some hunger): Milk a cow but rather than a bucket, use a glass bottle.
 * Cure Potion (Removes all negative effects): Brew a golden apple with a Milky Potion.
 * Flavored Cake (Fire Resistance, Haste, Jump Boost, Night Vision, Regeneration, Resistance, Slow Falling, Speed, Strength or Water Breathing) Brewed the same way as the normal potion, but replacing the awkward potion or other that goes in that slot with cake.
+* Recall Potion (Teleports you to your spawn point): Brewed with one specular fish and one Dandelion Potion.
+* Dandelion Potion (Used for making recall potions): Brewed with one dandelion and one Water Bottle.
 
 
 ## Negative Brewing Recipes
