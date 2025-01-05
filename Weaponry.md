@@ -271,11 +271,11 @@ Uses - Creating Armor and Weapons
 
 Description - Upon killing a Drake, it will drop Drake Bones and Drake Bone Shards. If you combine two Drake Bone Shards you can make a single Drake Bone. From there, you can can use the Drake Bones to create powerful armor and a devastating greatsword.
 
-* Aornis Knight::
+* Aornis Knight:
 
 ![IMG_20250105_094922](https://github.com/user-attachments/assets/549e95d5-2b7c-44f6-8154-fff703ddb8dc)
 
-[Aornis Knight:](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-aornis-knight)
+Equipment drop after defeating the great fallen knight also known as [Aornis Knight:](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-aornis-knight).
 
 * Orc:
 
@@ -302,9 +302,15 @@ Description - When the ore is mined, it drops raw argent. When smelted, the raw 
 
 ![IMG_20250105_094600](https://github.com/user-attachments/assets/87cdfd8d-318b-4614-b9cd-c98f9a53e187)
 
+Uses - Creating Armor and Weapons
+
+Mine & smelt ebony ore which can be found in underground in order to obtain the ebony ingot by using Which ebony weaponry is made.
+
 * Silver:
 
 ![IMG_20250105_094819](https://github.com/user-attachments/assets/09cd76cc-6206-4f92-8481-2e674bc526cd)
+
+
 
 * Mithril:
 
@@ -317,6 +323,8 @@ Description - When the ore is mined, it drops a few raw nuggets. When smelted, t
 * Raven:
 
 ![IMG_20250105_095149](https://github.com/user-attachments/assets/ebff7219-f525-4e1f-bfe8-4f7dca6e2f39)
+
+Uses - Creating Armor
 
 * Neckros:
 
