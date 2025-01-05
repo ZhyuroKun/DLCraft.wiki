@@ -344,7 +344,7 @@ Description - Find raven ore's in the deepslate level to craft the raven armour 
 
 ![IMG_20250105_094400](https://github.com/user-attachments/assets/8c4a5b28-d016-4084-b834-ca49838a0030)
 
-Description: basic iron level armour droped by soldier and lich gear obtained after defeating [Lich](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-lich).
+Description - basic iron level armour droped by soldier and lich gear obtained after defeating [Lich](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-lich).
 
 * Singular head piece:
 
