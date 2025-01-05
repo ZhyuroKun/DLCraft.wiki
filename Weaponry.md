@@ -275,20 +275,30 @@ Description - Upon killing a Drake, it will drop Drake Bones and Drake Bone Shar
 
 ![IMG_20250105_094922](https://github.com/user-attachments/assets/549e95d5-2b7c-44f6-8154-fff703ddb8dc)
 
-Equipment drop after defeating the great fallen knight also known as [Aornis Knight:](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-aornis-knight).
+Description - Equipment drop after defeating the great fallen knight also known as [Aornis Knight:](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-aornis-knight).
 
 * Orc:
 
 ![IMG_20250105_095017](https://github.com/user-attachments/assets/832d9214-c883-4c3b-b6bb-8c240fc802de)
 
+Description - The helmet and sword are obtained via defeating [Orc warlord ](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-orc-warlord) and the battle axe is obtained by defeating orc ring leader.
+
 * Copper:
 
 ![better-weaponry-better-way-to-stay-alive_22](https://github.com/user-attachments/assets/2102b29a-d6f7-4dbb-8d87-5bb6f0e69fc3)
 
-This Tier is Great for Early-Game Protection when mining at stone age
+Uses - Creating Armor and Weapons
 
+Description - This Tier is Great for Early-Game Protection when mining at stone age
 The armor is Trimmable...
+
 Neptunium:
+
+![IMG_20250105_094711](https://github.com/user-attachments/assets/4999af0e-7ea7-4568-83b4-15f73a250600)
+
+Uses - Creating Armor and Weapons
+
+Description - Neptunium can obtain by fishing and used to create weaponry as powerful as diamond.
 
 * Argent:
 
@@ -304,21 +314,23 @@ Description - When the ore is mined, it drops raw argent. When smelted, the raw 
 
 Uses - Creating Armor and Weapons
 
-Mine & smelt ebony ore which can be found in underground in order to obtain the ebony ingot by using Which ebony weaponry is made.
+Description - Mine & smelt ebony ore which can be found in underground in order to obtain the ebony ingot by using Which ebony weaponry is made.
 
 * Silver:
 
 ![IMG_20250105_094819](https://github.com/user-attachments/assets/09cd76cc-6206-4f92-8481-2e674bc526cd)
 
+Uses - Creating Armor and Weapons
 
+Description - When the ore is mined, it drops a few raw nuggets. When smelted, the raw nuggets turn into mithril nuggets. From there, you can craft them into ingots so you can create equipment more powerful than diamond.
 
 * Mithril:
 
 ![spry-conquest-draconic-update_28](https://github.com/user-attachments/assets/7ac0a074-2792-4830-b128-aefd5dd0c1f4)
 
-* Uses - Creating Armor and Weapons
+Uses - Creating Armor and Weapons
 
-Description - When the ore is mined, it drops a few raw nuggets. When smelted, the raw nuggets turn into mithril nuggets. From there, you can craft them into ingots so you can create equipment more powerful than diamond.
+Description - When the ore is mined, it drops a few raw ingots. When smelted, the raw ingots turn into silver ingots so you can create equipment more powerful than Iron.
 
 * Raven:
 
@@ -326,13 +338,25 @@ Description - When the ore is mined, it drops a few raw nuggets. When smelted, t
 
 Uses - Creating Armor
 
+Description - Find raven ore's in the deepslate level to craft the raven armour set.
+
 * Neckros:
 
 ![IMG_20250105_094400](https://github.com/user-attachments/assets/8c4a5b28-d016-4084-b834-ca49838a0030)
 
+Description: basic iron level armour droped by soldier and lich gear obtained after defeating [Lich](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-lich).
+
 * Singular head piece:
 
 ![IMG_20250105_094317](https://github.com/user-attachments/assets/b2200e9d-aeca-40ab-8628-4c70d07410ba)
+
+Description - single head pieces droped by [ Wrought Sentry](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-wrought-sentry),[Flaming Centurion](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-flaming-centurion) and tradede from druid.
+
+* Necromantic: 
+
+![IMG_20250105_094229](https://github.com/user-attachments/assets/e2b59097-e275-4101-8852-3c41d4a16105)
+
+Description - powerful weapons crafted in the nekromatic table.
 
 
 ## Extra features:
