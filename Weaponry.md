@@ -263,7 +263,7 @@ This pickaxe gives experiences when breaking ores!
 
 ## Special weapons tier:
 
-Drake bone:
+* Drake bone:
 
 ![spry-conquest-draconic-update_27](https://github.com/user-attachments/assets/87533d51-5ba7-4456-9b8b-a2e58c2af229)
 
@@ -271,11 +271,15 @@ Uses - Creating Armor and Weapons
 
 Description - Upon killing a Drake, it will drop Drake Bones and Drake Bone Shards. If you combine two Drake Bone Shards you can make a single Drake Bone. From there, you can can use the Drake Bones to create powerful armor and a devastating greatsword.
 
-Knight:
+* Knight:
 
-Orc:
- 
-Copper:
+![IMG_20250105_094922](https://github.com/user-attachments/assets/549e95d5-2b7c-44f6-8154-fff703ddb8dc)
+
+* Orc:
+
+![IMG_20250105_095017](https://github.com/user-attachments/assets/832d9214-c883-4c3b-b6bb-8c240fc802de)
+
+* Copper:
 This Tier is Great for Early-Game Protection when mining at stone age
 
 ![better-weaponry-better-way-to-stay-alive_22](https://github.com/user-attachments/assets/2102b29a-d6f7-4dbb-8d87-5bb6f0e69fc3)
@@ -283,7 +287,7 @@ This Tier is Great for Early-Game Protection when mining at stone age
 The armor is Trimmable...
 Neptunium:
 
-Argent:
+* Argent:
 
 ![spry-conquest-draconic-update_26 (1)](https://github.com/user-attachments/assets/c11e692a-4dc5-458f-9037-7bb315fc41d6)
 
@@ -291,19 +295,34 @@ Uses - Creating Armor and Weapons
 
 Description - When the ore is mined, it drops raw argent. When smelted, the raw argent forms into an argent ingot. From there, you can craft them into some fairly powerful equipment.
 
-Silver:
+* Ebony:
 
-Mithril:
+![IMG_20250105_094600](https://github.com/user-attachments/assets/87cdfd8d-318b-4614-b9cd-c98f9a53e187)
+
+* Silver:
+
+![IMG_20250105_094819](https://github.com/user-attachments/assets/09cd76cc-6206-4f92-8481-2e674bc526cd)
+
+* Mithril:
 
 ![spry-conquest-draconic-update_28](https://github.com/user-attachments/assets/7ac0a074-2792-4830-b128-aefd5dd0c1f4)
 
-Uses - Creating Armor and Weapons
+* Uses - Creating Armor and Weapons
 
 Description - When the ore is mined, it drops a few raw nuggets. When smelted, the raw nuggets turn into mithril nuggets. From there, you can craft them into ingots so you can create equipment more powerful than diamond.
 
-Ravan:
+* Raven:
 
-Neckros:
+![IMG_20250105_095149](https://github.com/user-attachments/assets/ebff7219-f525-4e1f-bfe8-4f7dca6e2f39)
+
+* Neckros:
+
+![IMG_20250105_094400](https://github.com/user-attachments/assets/8c4a5b28-d016-4084-b834-ca49838a0030)
+
+* Singular head piece:
+
+![IMG_20250105_094317](https://github.com/user-attachments/assets/b2200e9d-aeca-40ab-8628-4c70d07410ba)
+
 
 ## Extra features:
 
