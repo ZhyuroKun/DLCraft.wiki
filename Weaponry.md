@@ -271,18 +271,21 @@ Uses - Creating Armor and Weapons
 
 Description - Upon killing a Drake, it will drop Drake Bones and Drake Bone Shards. If you combine two Drake Bone Shards you can make a single Drake Bone. From there, you can can use the Drake Bones to create powerful armor and a devastating greatsword.
 
-* Knight:
+* Aornis Knight::
 
 ![IMG_20250105_094922](https://github.com/user-attachments/assets/549e95d5-2b7c-44f6-8154-fff703ddb8dc)
+
+[Aornis Knight:](https://github.com/ZhyuroKun/DLCraft/wiki/Bosses-&-mini-bosses#-aornis-knight)
 
 * Orc:
 
 ![IMG_20250105_095017](https://github.com/user-attachments/assets/832d9214-c883-4c3b-b6bb-8c240fc802de)
 
 * Copper:
-This Tier is Great for Early-Game Protection when mining at stone age
 
 ![better-weaponry-better-way-to-stay-alive_22](https://github.com/user-attachments/assets/2102b29a-d6f7-4dbb-8d87-5bb6f0e69fc3)
+
+This Tier is Great for Early-Game Protection when mining at stone age
 
 The armor is Trimmable...
 Neptunium:
