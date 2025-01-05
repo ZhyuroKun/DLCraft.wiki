@@ -276,7 +276,11 @@ Knight:
 Orc:
  
 Copper:
+This Tier is Great for Early-Game Protection when mining at stone age
 
+![better-weaponry-better-way-to-stay-alive_22](https://github.com/user-attachments/assets/2102b29a-d6f7-4dbb-8d87-5bb6f0e69fc3)
+
+The armor is Trimmable...
 Neptunium:
 
 Argent:
@@ -304,6 +308,12 @@ Neckros:
 ## Extra features:
 
 **New recipes:**
+
+* Copper Plate:
+
+![better-weaponry-better-way-to-stay-alive_22](https://github.com/user-attachments/assets/27d6e90f-53eb-4625-b3c2-a9cd237eb507)
+
+Better than Chainmail/Stone, But Worse than Iron.Used for crafting the copper equipment.
 
 * Craftable Chainmail:
 
