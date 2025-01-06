@@ -2,7 +2,7 @@
 
 ## Spells: 
 
-Spells comes in the form of spells and staffs.
+Spells comes in the form of spell scrolls and spell staffs.
 
 **Spell Table:** 
 
@@ -183,3 +183,90 @@ Ingredients:
 ## Conjuration: 
 
 Magic comes in many forms, such as the art of summoning. In order to summon some creatures, you will need a Conjure Table
+
+
+Conjure Table - Used to create tomes.
+
+Ingredients:
+
+1 Candle
+
+2 Bones
+
+4 Polished Andesite
+
+
+Blank Tome - The basis for magical tomes.
+
+Ingredients:
+
+3 Blank Scrolls
+
+6 Leather
+
+
+Tome of Decay - Summons 4 Zombies to fight for you.
+
+Ingredients:
+
+1 Blank Tome
+
+4 Rotten Flesh
+
+4 Necroplasm
+
+
+Tome of Marrow - Summons 4 Skeletons to fight for you.
+
+Ingredients:
+
+1 Blank Tome
+
+4 Bones
+
+4 Necroplasm
+
+
+Tome of Embers - Summons 4 Ashborne to fight for you.
+
+Ingredients:
+
+1 Blank Tome
+
+4 Pyre Shards
+
+4 Necroplasm
+
+
+Tome of Frostbite - Summons 4 Frostfire to fight for you.
+
+Ingredients:
+
+1 Blank Tome
+
+4 Glacis Shards
+
+4 Necroplasm
+
+
+Tome of Arachnids - Summons 4 Alpha Spiders to fight for you.
+
+Ingredients:
+
+1 Blank Tome
+
+4 Spider Queen Hearts
+
+4 Necroplasm
+
+
+Tome of Soulbinding - Upon use, every skeleton within a 10-block radius will bend to your will.
+
+Ingredients:
+
+1 Blank Tome
+
+4 Chains
+
+4 Necroplasm
+
