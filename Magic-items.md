@@ -17,7 +17,9 @@ Ingredients:
 4 Crying Obsidian
 
 
-Blank Scroll: - The basis for magic scrolls.
+**Blank Scroll:**
+
+The basis for magic scrolls.
 
 Ingredients:
 
@@ -26,7 +28,9 @@ Ingredients:
 2 Sticks
 
 
-Fireball Scroll: - Shoots a burst of fireballs that burn the environment.
+**Fireball Scroll:**
+
+Shoots a burst of fireballs that burn the environment.
 
 Ingredients:
 
@@ -35,7 +39,9 @@ Ingredients:
 8 Pyre Shards
 
 
-Frostbringer Scroll: - Shoots a Glacis Snowball that creates powdered snow on impact.
+**Frostbringer Scroll:**
+
+Shoots a Glacis Snowball that creates powdered snow on impact.
 
 Ingredients:
 
@@ -44,7 +50,9 @@ Ingredients:
 8 Glacis Shards
 
 
-Thunderstrike Scroll: - Shoots bursts of lightning at the given target.
+**Thunderstrike Scroll:**
+
+Shoots bursts of lightning at the given target.
 
 Ingredients:
 
@@ -53,7 +61,9 @@ Ingredients:
 8 Galva Shards
 
 
-Soulburst Scroll: - Summons a group of Imp Souls to aid you in battle.
+**Soulburst Scroll:**
+
+Summons a group of Imp Souls to aid you in battle.
 
 Ingredients:
 
@@ -62,7 +72,9 @@ Ingredients:
 8 Necroplasm
 
 
-Soaring Scroll: - Grants the user with Jump Boost and Slow Falling for 25 seconds.
+**Soaring Scroll:**
+
+Grants the user with Jump Boost and Slow Falling for 25 seconds.
 
 Ingredients:
 
@@ -71,7 +83,9 @@ Ingredients:
 8 Phantom Membrane
 
 
-Webfire Scroll: - Shoots a burst of cobwebs that stick on impact.
+**Webfire Scroll:**
+
+Shoots a burst of cobwebs that stick on impact.
 
 Ingredients:
 
@@ -80,7 +94,9 @@ Ingredients:
 8 Spider Eggs
 
 
-Fireball Staff: - Used to cast fire upon any given target.
+**Fireball Staff:**
+
+Used to cast fire upon any given target.
 
 Ingredients:
 
@@ -91,7 +107,9 @@ Ingredients:
 4 Mithril Nuggets
 
 
-Frostbringer Staff: - Used to cast Glacis Snowballs upon any given target.
+**Frostbringer Staff:**
+
+Used to cast Glacis Snowballs upon any given target.
 
 Ingredients:
 
@@ -102,7 +120,9 @@ Ingredients:
 4 Mithril Nuggets
 
 
-Thunderstrike Staff: - Used to hurl lightning upon any given target.
+**Thunderstrike Staff:**
+
+Used to hurl lightning upon any given target.
 
 Ingredients:
 
@@ -113,7 +133,9 @@ Ingredients:
 4 Mithril Nuggets
 
 
-Druid Staff: - Used to hurl summon 3 Stumplings to aid you in combat. While the Druid Hood is equipped, you can summon 6.
+**Druid Staff:**
+
+Used to hurl summon 3 Stumplings to aid you in combat. While the Druid Hood is equipped, you can summon 6.
 
 Ingredients:
 
@@ -124,7 +146,9 @@ Ingredients:
 4 Logs
 
 
-Pyre Blade: - A sword of pure flame. Use the alternate attack to perform a "fire slash."
+**Pyre Blade:**
+
+A sword of pure flame. Use the alternate attack to perform a "fire slash."
 
 Ingredients:
 
@@ -133,7 +157,9 @@ Ingredients:
 1 Iron Ingot
 
 
-Glacis Blade: - A sword of pure frost. Use the alternate attack to shoot a burst of Glacis Shards.
+**Glacis Blade:**
+
+A sword of pure frost. Use the alternate attack to shoot a burst of Glacis Shards.
 
 Ingredients:
 
@@ -142,7 +168,9 @@ Ingredients:
 1 Iron Ingot
 
 
-Galva Blade: - A sword imbued with lightning. Use the alternate attack to perform a "Galva slash," which has a small chance to create a lightning strike on impact. During a thunderstorm, the chances of a lightning strike increase.
+**Galva Blade:**
+
+A sword imbued with lightning. Use the alternate attack to perform a "Galva slash," which has a small chance to create a lightning strike on impact. During a thunderstorm, the chances of a lightning strike increase.
 
 Ingredients:
 
@@ -151,4 +179,7 @@ Ingredients:
 1 Iron Ingot
 
 
-Conjuration: - Magic comes in many forms, such as the art of summoning. In order to summon some creatures, you will need a Conjure Table
+
+## Conjuration: 
+
+Magic comes in many forms, such as the art of summoning. In order to summon some creatures, you will need a Conjure Table
