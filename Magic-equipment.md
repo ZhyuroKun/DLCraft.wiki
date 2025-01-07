@@ -237,6 +237,31 @@ Upon use, every skeleton within a 10-block radius will bend to your will.
 
 ## Necromancy:
 
+**Hemomancy table:**
+
+![IMG_20250107_215728](https://github.com/user-attachments/assets/87dbe8a2-6aaf-4ccb-ad4b-60a66f681365)
+
+**Necromancy table**
+
+![IMG_20250107_215657](https://github.com/user-attachments/assets/d4a526a8-c87b-4694-ab15-672f52796353)
+
+## Magical objects 
+
+
+**Magical objects table:**
+
+![IMG_20250107_215817](https://github.com/user-attachments/assets/5816991f-3b13-4bed-a6a8-a2160c552822)
+
+
+Used for creating totemss.
+
+**Totem of protection:**
+
+![IMG_20250107_215853](https://github.com/user-attachments/assets/3115b79f-4589-4e14-a0c8-6e1a6ec94dd3)
+
+**Totem of regeneration:**
+
+![IMG_20250107_215928](https://github.com/user-attachments/assets/dffc6b3a-d335-455b-a19e-3dfa785eb460)
 
 
 ## Magic mirror:
