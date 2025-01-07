@@ -310,6 +310,9 @@ The Magic Mirror is the best Magic Mirror in the Add-On.
 * Experience Usage: 1
 
 
+## Waystones 
+
+
 ## Experience Tome
 
 ◆ This item is used for Experience Storage
