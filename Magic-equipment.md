@@ -312,7 +312,7 @@ The Magic Mirror is the best Magic Mirror in the Add-On.
 
 ## Experience Tome
 
-* This item is used for Experience Storage
+◆ This item is used for Experience Storage
 
 ![experience-tome_2](https://github.com/user-attachments/assets/5cdbca4b-0cc5-40ed-9174-35c46f1a5ee8)
 
@@ -328,14 +328,14 @@ The Magic Mirror is the best Magic Mirror in the Add-On.
 
 This item has 5 Capacity Modes:
 
-◆ 3 Levels
-◆ 6 Levels
-◆ 10 Levels
-◆ 15 Levels
-◆ 30 Levels
+* 3 Levels
+* 6 Levels
+* 10 Levels
+* 15 Levels
+* 30 Levels
 
 
-It can be changed in the crafting menu
+◆ It can be changed in the crafting menu
 
 ![experience-tome_8](https://github.com/user-attachments/assets/ec9a7982-882d-4af0-a5b7-67c70183e9a7)
 
@@ -345,7 +345,7 @@ It can be changed in the crafting menu
 
 ![experience-tome_9](https://github.com/user-attachments/assets/b536cfc0-f214-4417-9ba7-09e27d4047ce)
 
-Only if you have the Required Amount of levels
+◆ Only if you have the Required Amount of levels
  
 ![experience-tome_10](https://github.com/user-attachments/assets/2ff28715-02dd-40ac-a6e5-e0d05a830363)
 
