@@ -241,56 +241,70 @@ Upon use, every skeleton within a 10-block radius will bend to your will.
 
 ## Magic mirror:
 
-Golden Magic Mirror
+**Golden Magic Mirror**
 
 The Golden Magic Mirror is the lowest tier of the Magic Mirror.
 
-
+![description_dc21f0b9-260b-4488-af48-365b1d97d969](https://github.com/user-attachments/assets/56f37872-623e-4c03-88cd-e7f32ac4f3f4)
 
 It can be crafted using this recipe:
+
+![description_b8a6dd74-fa0f-48ad-9c9a-812b5c35b3ba](https://github.com/user-attachments/assets/03467036-5058-4344-a303-ac36fd366cc6)
+
 Experience Usage: 15
 
-Iron Magic Mirror
+**Iron Magic Mirror**
 
 The Iron Magic Mirror is an upgrade to the Golden Magic Mirror, but it is still not the best.
 
-
+![description_e5972f95-ae3a-4460-a28a-9ddad08c89ee](https://github.com/user-attachments/assets/10b90ecb-27ff-417c-997e-6a1b62b692c6)
 
 It can be crafted using this recipe:
+
+![description_b4ea931f-093f-4cca-87ec-414b35bf674e](https://github.com/user-attachments/assets/503eec44-8585-4533-9532-a03caf105f15)
+
 Experience Usage: 7
 
-Diamond Magic Mirror
+**Diamond Magic Mirror**
 
 The Diamond Magic Mirror is an upgrade to the Iron Magic Mirror, but it is still not the best.
 
-
+![description_4d75276b-2e9d-4aea-a567-0f11aa4ed79e](https://github.com/user-attachments/assets/49ba91cc-b6b0-4da9-8426-416d0de1c78a)
 
 It can be crafted using this recipe:
+
+![description_2fd8c53e-c125-4e5b-80c8-66923a00df75](https://github.com/user-attachments/assets/2660aef8-03c9-4bcb-8dfd-c06ccc0720ed)
+
 Experience Usage: 5
 
-Netherite Magic Mirror
+**Netherite Magic Mirror**
 
 The Netherite Magic Mirror is one of the best Magic Mirrors in the Add-On!
 
-
+![description_4615b438-bdc3-4263-a2e2-8636b2525565](https://github.com/user-attachments/assets/4a304264-37f5-428e-ad4b-d8cb5926e5e9)
 
 It can be crafted by upgrading a Diamond Magic Mirror in the smithing table.
+
 Experience Usage: 2
 
-Ice Mirror
+**Ice Mirror**
 
 The Ice Mirror is the ice version of the Magic Mirror.
 
-
+![description_638e9102-b10d-4430-9ce4-0bcc4b057968](https://github.com/user-attachments/assets/9074c8f9-aac6-4e2d-b2bb-29ea84658447)
 
 It is an extremely rare drop by the Stray.
+
 Experience Usage: 3
 
-Magic Mirror
+**Magic Mirror**
 
 The Magic Mirror is the best Magic Mirror in the Add-On. 
 
-
+![description_9917194d-15df-4d5d-89ea-2b1a4eb6cc23](https://github.com/user-attachments/assets/410ee5ab-430a-4801-9f23-dc55cc951241)
 
 It can be crafted using this recipe:
+
+![description_76647201-2d30-47fd-a267-7650111cf20d](https://github.com/user-attachments/assets/14d426c3-24b9-43cf-9368-d0c54d738d79)
+
 Experience Usage: 1
