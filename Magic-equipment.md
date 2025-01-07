@@ -308,3 +308,49 @@ The Magic Mirror is the best Magic Mirror in the Add-On.
 ![description_76647201-2d30-47fd-a267-7650111cf20d](https://github.com/user-attachments/assets/14d426c3-24b9-43cf-9368-d0c54d738d79)
 
 * Experience Usage: 1
+
+
+## Experience Tome
+
+* This item is used for Experience Storage
+
+![experience-tome_2](https://github.com/user-attachments/assets/5cdbca4b-0cc5-40ed-9174-35c46f1a5ee8)
+
+**Crafting:**
+
+![experience-tome_7](https://github.com/user-attachments/assets/9f45f91e-2d53-45dd-a9e1-0117de5e9ead)
+
+◆ Full Experience Tome can be found in Shipwreck, Stronghold & Ancient City and battle towers.
+
+ 
+
+**Capacity Modes:**
+
+This item has 5 Capacity Modes:
+
+◆ 3 Levels
+◆ 6 Levels
+◆ 10 Levels
+◆ 15 Levels
+◆ 30 Levels
+
+
+It can be changed in the crafting menu
+
+![experience-tome_8](https://github.com/user-attachments/assets/ec9a7982-882d-4af0-a5b7-67c70183e9a7)
+
+**Usage Requirement**
+
+◆ Interact the item to Store the levels
+
+![experience-tome_9](https://github.com/user-attachments/assets/b536cfc0-f214-4417-9ba7-09e27d4047ce)
+
+Only if you have the Required Amount of levels
+ 
+![experience-tome_10](https://github.com/user-attachments/assets/2ff28715-02dd-40ac-a6e5-e0d05a830363)
+
+◆ Interact the item again to Retrieve the stored levels
+
+![experience-tome_11](https://github.com/user-attachments/assets/000a9e12-a71f-4146-a630-f22ce44bc629)
+
+
