@@ -241,11 +241,20 @@ Upon use, every skeleton within a 10-block radius will bend to your will.
 
 ![IMG_20250107_215728](https://github.com/user-attachments/assets/87dbe8a2-6aaf-4ccb-ad4b-60a66f681365)
 
+Used for creating cursed weapons 
+
+![IMG_20250107_215448](https://github.com/user-attachments/assets/899f2658-88f1-4c5c-81d9-f793e2bc6139)
+
+
 **Necromancy table**
 
 ![IMG_20250107_215657](https://github.com/user-attachments/assets/d4a526a8-c87b-4694-ab15-672f52796353)
 
 Used for creating necromantic tomes 
+
+![IMG_20250107_215534](https://github.com/user-attachments/assets/a9caacb3-e02b-4f7b-ae80-791d7c71e141)
+
+![IMG_20250107_215627](https://github.com/user-attachments/assets/acce086c-da67-4341-8dd0-7a47c06ec152)
 
 
 ## Magical objects 
@@ -342,6 +351,24 @@ The Magic Mirror is the best Magic Mirror in the Add-On.
 
 
 ## Waystones 
+
+* Waystone's are a way of fast traveling throughout your world.
+
+* They can be found scattered throughout your Minecraft world and specifically in villages.
+
+**Crafting**
+
+![description_36eb5359-2aa9-41f4-b5a7-2bb74ea93220](https://github.com/user-attachments/assets/e9c3fed7-d7fc-4b62-b8fb-64af1eca1844)
+![description_6371c325-1459-4417-9985-aa081c4db7bd](https://github.com/user-attachments/assets/690253f7-a237-4796-a499-72181339971c)
+![description_9306e778-3f22-424b-966b-a1dc37991d56](https://github.com/user-attachments/assets/4d3c089a-c8b7-4547-95e8-ed890d6b26e7)
+
+* Waystone's can be crafted using stone, deepslate, end stone, netherrack,or sand stone.
+
+**Gate Tokens**
+
+![description_d308819f-90d1-434f-90d0-322542f3a837](https://github.com/user-attachments/assets/a9a97edd-1ff0-48d6-b465-9ee1894acf35)
+
+* These tokens are used for directly teleporting to a wayston without interacting with another waystone.
 
 
 ## Experience Tome
