@@ -185,7 +185,8 @@ Ingredients:
 Magic comes in many forms, such as the art of summoning. In order to summon some creatures, you will need a Conjure Table
 
 
-Conjure Table - Used to create tomes.
+Conjure Table -
+ Used to create tomes.
 
 Ingredients:
 
@@ -196,7 +197,8 @@ Ingredients:
 4 Polished Andesite
 
 
-Blank Tome - The basis for magical tomes.
+Blank Tome - 
+The basis for magical tomes.
 
 Ingredients:
 
@@ -205,7 +207,8 @@ Ingredients:
 6 Leather
 
 
-Tome of Decay - Summons 4 Zombies to fight for you.
+Tome of Decay - 
+Summons 4 Zombies to fight for you.
 
 Ingredients:
 
@@ -216,7 +219,8 @@ Ingredients:
 4 Necroplasm
 
 
-Tome of Marrow - Summons 4 Skeletons to fight for you.
+Tome of Marrow -
+ Summons 4 Skeletons to fight for you.
 
 Ingredients:
 
@@ -227,7 +231,8 @@ Ingredients:
 4 Necroplasm
 
 
-Tome of Embers - Summons 4 Ashborne to fight for you.
+Tome of Embers - 
+Summons 4 Ashborne to fight for you.
 
 Ingredients:
 
@@ -238,7 +243,8 @@ Ingredients:
 4 Necroplasm
 
 
-Tome of Frostbite - Summons 4 Frostfire to fight for you.
+Tome of Frostbite -
+ Summons 4 Frostfire to fight for you.
 
 Ingredients:
 
@@ -249,7 +255,8 @@ Ingredients:
 4 Necroplasm
 
 
-Tome of Arachnids - Summons 4 Alpha Spiders to fight for you.
+Tome of Arachnids - 
+Summons 4 Alpha Spiders to fight for you.
 
 Ingredients:
 
@@ -260,7 +267,8 @@ Ingredients:
 4 Necroplasm
 
 
-Tome of Soulbinding - Upon use, every skeleton within a 10-block radius will bend to your will.
+Tome of Soulbinding
+ - Upon use, every skeleton within a 10-block radius will bend to your will.
 
 Ingredients:
 
