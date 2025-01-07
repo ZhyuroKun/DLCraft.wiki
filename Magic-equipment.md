@@ -240,3 +240,57 @@ Upon use, every skeleton within a 10-block radius will bend to your will.
 
 
 ## Magic mirror:
+
+Golden Magic Mirror
+
+The Golden Magic Mirror is the lowest tier of the Magic Mirror.
+
+
+
+It can be crafted using this recipe:
+Experience Usage: 15
+
+Iron Magic Mirror
+
+The Iron Magic Mirror is an upgrade to the Golden Magic Mirror, but it is still not the best.
+
+
+
+It can be crafted using this recipe:
+Experience Usage: 7
+
+Diamond Magic Mirror
+
+The Diamond Magic Mirror is an upgrade to the Iron Magic Mirror, but it is still not the best.
+
+
+
+It can be crafted using this recipe:
+Experience Usage: 5
+
+Netherite Magic Mirror
+
+The Netherite Magic Mirror is one of the best Magic Mirrors in the Add-On!
+
+
+
+It can be crafted by upgrading a Diamond Magic Mirror in the smithing table.
+Experience Usage: 2
+
+Ice Mirror
+
+The Ice Mirror is the ice version of the Magic Mirror.
+
+
+
+It is an extremely rare drop by the Stray.
+Experience Usage: 3
+
+Magic Mirror
+
+The Magic Mirror is the best Magic Mirror in the Add-On. 
+
+
+
+It can be crafted using this recipe:
+Experience Usage: 1
