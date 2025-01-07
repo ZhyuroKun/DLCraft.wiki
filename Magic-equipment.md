@@ -245,6 +245,9 @@ Upon use, every skeleton within a 10-block radius will bend to your will.
 
 ![IMG_20250107_215657](https://github.com/user-attachments/assets/d4a526a8-c87b-4694-ab15-672f52796353)
 
+Used for creating necromantic tomes 
+
+
 ## Magical objects 
 
 
@@ -252,16 +255,19 @@ Upon use, every skeleton within a 10-block radius will bend to your will.
 
 ![IMG_20250107_215817](https://github.com/user-attachments/assets/5816991f-3b13-4bed-a6a8-a2160c552822)
 
-
 Used for creating totemss.
 
 **Totem of protection:**
 
 ![IMG_20250107_215853](https://github.com/user-attachments/assets/3115b79f-4589-4e14-a0c8-6e1a6ec94dd3)
 
+Gives player resistance for 1 minute & has a cooldown time.
+
 **Totem of regeneration:**
 
 ![IMG_20250107_215928](https://github.com/user-attachments/assets/dffc6b3a-d335-455b-a19e-3dfa785eb460)
+
+Gives player regen for 1 minute & has a cooldown time.
 
 
 ## Magic mirror:
