@@ -201,7 +201,7 @@ A monster made out of flesh and blood, spawns in the deepest caves by the moment
 
 ![IMG_20250204_001755](https://github.com/user-attachments/assets/99fa4ae7-e531-4f7a-a70f-cb5f7771109b)
 
-The ruler of spiders .
+The ruler of spiders:
 
 **Information - General**
 
