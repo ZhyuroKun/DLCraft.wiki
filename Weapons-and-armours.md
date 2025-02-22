@@ -322,7 +322,7 @@ Description - Mine & smelt ebony ore which can be found in underground in order 
 
 Uses - Creating Armor and Weapons
 
-Description - When the ore is mined, it drops a few raw nuggets. When smelted, the raw nuggets turn into mithril nuggets. From there, you can craft them into ingots so you can create equipment more powerful than diamond.
+Description - When the ore is mined, it drops a few raw ingots. When smelted, the raw ingots turn into silver ingots so you can create equipment more powerful than Iron.
 
 * Mithril:
 
@@ -330,7 +330,7 @@ Description - When the ore is mined, it drops a few raw nuggets. When smelted, t
 
 Uses - Creating Armor and Weapons
 
-Description - When the ore is mined, it drops a few raw ingots. When smelted, the raw ingots turn into silver ingots so you can create equipment more powerful than Iron.
+Description - When the ore is mined, it drops a few raw nuggets. When smelted, the raw nuggets turn into mithril nuggets. From there, you can craft them into ingots so you can create equipment more powerful than diamond.
 
 * Raven:
 
