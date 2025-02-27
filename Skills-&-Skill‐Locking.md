@@ -892,5 +892,5 @@ Now, let's break down each locked equipments & blocks including their skill leve
   - Mining: `16`
 
 - Deepslate Mithril Ore:
-  - Mining: `16
+  - Mining: `16`
 </details>
