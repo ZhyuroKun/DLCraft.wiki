@@ -7,7 +7,7 @@ There are `7` types of skills in the addonpack:
 
 # 
 
-- **Husbandy:** Unlocks lumbering & farming-related tools
+- **Husbandry:** Unlocks lumbering & farming-related tools
   - This includes `Axe & Hoe`
 
 # 
