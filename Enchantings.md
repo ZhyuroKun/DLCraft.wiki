@@ -7,79 +7,73 @@ Then pay the experience cost an voila!
 You can obtain these enchanted books via fishing, structures and librarian trades.
 
 
-## Sword/Katana
+## Unspecific Weapons:
 
-* Vampirism: Restores health when you attack a mob.
+- Vampirism: Restores health when you attack a mob.
 
-* Education: Multiplies the amount of xp a mob drops.
+- Education: Multiplies the amount of xp a mob drops.
 
-* Fling: Throws a mob in the air when attacked.
+- Fling: Throws a mob in the air when attacked.
 
+- Penetration: Attacks pierce armor.
 
-## Incompatible Sword/Katana
+- Atomic Deconstructor: Very low chance to insta kill.
 
-* Penetration: Attacks pierce armor.
-* Atomic Deconstructor: Very low chance to insta kill.
+- Envenomed: Poisons and withers mobs that do not have immunities.
 
-* Envenomed: Poisons and withers mobs that do not have immunities.
+- Freezing: Inflicts mining fatigue and slowness.
 
-* Freezing: Inflicts mining fatigue and slowness.
+- Purging: Chance to clear enemies effects.
 
-* Purging: Chance to clear enemies effects.
+- Science: Chance to create an explosion.
 
-* Science: Chance to create an explosion.
-
-
-## Other Weaponry
-
-* Assassinate: Increases dagger stabbing damage.
-
-* Bash: Increases battle hammer's chance to stun enemies when slamming.
-
-* Combo: Increases nunchaku's bonus damage.
-
-* Disarm: Increases battle axe's chance to disarm a mob.
+- Swifter: Decreases attack cooldown.
 
 
-## Incompatible Other Weaponry
+## Specific Weapons:
 
-* Swifter: Decreases attack cooldown for axe/claymore/fauchard/battle hammer/katana/longsword.
+- Assassinate: Increases dagger stabbing damage.
 
+- Bash: Increases battle hammer's chance to stun enemies when slamming.
 
-## Pickaxe
+- Combo: Increases nunchaku's bonus damage.
 
-* Diamonds Everywhere: Small chance to turn some ores into 1-4 diamonds when mined.
-
-* Smelting: Auto smelts ores when mined.
-
-* Collection: Pulls dropped items into your inventory.
+- Disarm: Increases battle axe's chance to disarm a mob.
 
 
-## Pickaxe/Shovel
+## Pickaxe:
 
-* Reinforced: Increases attack damage.
+- Diamonds Everywhere: Small chance to turn some ores into 1-4 diamonds when mined.
 
+- Smelting: Auto smelts ores when mined.
 
-## Hoe
-
-* Jagged Rake: Increases hoe attack damage.
-
-
-## Chest plate
-
-Vitality: Regenerate's wearers health.
+- Collection: Pulls dropped items into your inventory.
 
 
-## Leggings
+## Pickaxe/Shovel:
 
-* Agility: Increases wearer's movement speed.
+- Reinforced: Increases attack damage.
 
 
-## Boots
+## Hoe:
 
-* High Jump: Increases the wearer's jump height.
+- Jagged Rake: Increases hoe attack damage.
 
-* Light Weight: Gives slow falling.
 
-* Aerial Affinity: Increases mining speed if there is air below.
+## Chestplate:
 
+- Vitality: Regenerate's wearers health.
+
+
+## Leggings:
+
+- Agility: Increases wearer's movement speed.
+
+
+## Boots::
+
+- High Jump: Increases the wearer's jump height.
+
+- Light Weight: Gives slow falling.
+
+- Aerial Affinity: Increases mining speed if there is air below.
