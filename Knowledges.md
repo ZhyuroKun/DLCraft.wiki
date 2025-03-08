@@ -413,6 +413,43 @@ Now, let's break down each locked equipments & blocks including their skill leve
   - Combat: `22`
   - Weaponry: `2`
 
+- Withered Sword:
+  - Combat: `8`
+
+- Holy Dagger:
+  - Combat: `8`
+
+- Fiery Katana:
+  - Combat: `8`
+
+- Corros Claymore:
+  - Combat: `8`
+  - Weaponry: `12`
+
+- Frost Glaive:
+  - Combat: `8`
+  - Weaponry: `4`
+
+- Storm Hammer:
+  - Combat: `8`
+  - Weaponry: `10`
+
+- Shadow Longsword:
+  - Combat: `8`
+  - Weaponry: `6`
+
+- Sweet Rapier:
+  - Combat: `8`
+  - Weaponry: `3`
+
+- Corros Claymore:
+  - Combat: `8`
+  - Weaponry: `12`
+
+- Corros Claymore:
+  - Combat: `8`
+  - Weaponry: `12`
+
 </details>
 
 # 
@@ -449,6 +486,18 @@ Now, let's break down each locked equipments & blocks including their skill leve
 
 - Neptunium Pickaxe:
   - Mining: `22`
+
+- Remnant Pickaxe:
+  - Mining: `8`
+
+- Reinforced Pickaxe:
+  - Mining: `8`
+
+- Echoes Pickaxe:
+  - Mining: `8`
+
+- Blazer Pickaxe:
+  - Mining: `8`
 
 - Golden Shovel:
   - Mining: `4`
@@ -893,4 +942,10 @@ Now, let's break down each locked equipments & blocks including their skill leve
 
 - Deepslate Mithril Ore:
   - Mining: `16`
+
+- Deepslate Ebony Ore:
+  - Mining: `18`
+
+- Silver Ore:
+  - Mining: `6`
 </details>
