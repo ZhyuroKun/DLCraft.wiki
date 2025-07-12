@@ -10,7 +10,7 @@ He's an alien zombie hybrid that escaped his planet as it was destroyed alongsid
 
 *  Health point - 2,000 health 
 
-*  Spawns in an steroid in Mesa or 
+*  Spawns in an asteroid in Mesa or 
  Desert biomes, extremely rare.
 
  (All attacks by Warden or Iron 
@@ -50,7 +50,7 @@ Neither man nor machine, these hulking beings clad in argent armor are a force t
 
 ![IMG_20250101_215212](https://github.com/user-attachments/assets/e2d7bc22-a3a3-4499-8ada-870c8e3868f7)
 
-There is a mysterious armour that presents different attacks when disturbed, requiring a certain skill to be faced, the it also has a lot of life and causes a lot of damage.maybe its haunted.
+There is a mysterious armour that awaits for challenge in the lowland of plains.maybe its waiting for someone to release it from it's current self.
 
 **Information - General**
 
@@ -66,7 +66,7 @@ There is a mysterious armour that presents different attacks when disturbed, req
 
 ![IMG_20250101_195613](https://github.com/user-attachments/assets/ceec23f9-8333-4204-98ea-b82ba9a4c06f)
 
-An abomination of Bones that came to “life” they are considered as mini-bosses, so, be very careful when you find one in the darkest caves of Minecraft.
+An abomination of Bones that came to “life”.be very careful when you find one in the darkest caves of Minecraft.
 
 **Information - General**
 
@@ -94,7 +94,7 @@ An withering skull giant scorching anything in its path.
 
 ![IMG_20250101_195751](https://github.com/user-attachments/assets/2ef083e5-0741-48c3-88ad-66695f9e0d6a)
 
-A disgusting gore creature consisting of bones and flesh lurking in underground.
+A disgusting gorish creature consisting of bones and flesh lurking in the depths of overworld.
 
 **Information - General**
 
@@ -109,7 +109,7 @@ A disgusting gore creature consisting of bones and flesh lurking in underground.
 
 ![IMG_20250101_195709](https://github.com/user-attachments/assets/b7061a4e-a9f8-4703-add3-a4bbef72ab4a)
 
-An abominable summoner who calls out the wretched souls from the grave 
+An abominable summoner who calls forth the wretched souls from the underworld.
 
 **Information - General**
 
@@ -186,7 +186,7 @@ The pure embodiment of horror and disgust.
 
 ![IMG_20250101_210726](https://github.com/user-attachments/assets/55375bb8-1ad2-40a2-8b6b-5d121e184511)
 
-A monster made out of flesh and blood, spawns in the deepest caves by the moment.
+A creature made of decomposing flesh and blood, spawns in the deepest caves by the moment.
 
 **Information - General**
 
@@ -201,7 +201,7 @@ A monster made out of flesh and blood, spawns in the deepest caves by the moment
 
 ![IMG_20250204_001755](https://github.com/user-attachments/assets/99fa4ae7-e531-4f7a-a70f-cb5f7771109b)
 
-The ruler of spiders:
+The ruler of the creepy crawlers:
 
 **Information - General**
 
