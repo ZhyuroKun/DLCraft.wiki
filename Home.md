@@ -12,4 +12,4 @@ Currently, it's under construction! So stay tune!
 - [Kira](https://www.curseforge.com/members/deadlite/projects) (Overseer)
 - [Qoffie](https://github.com/ZhyuroKun) (Supervisor)
 - [Imperial]() (Author)
-- [Legend]() (Author)
+- [Legend]() (Sub-Author)
